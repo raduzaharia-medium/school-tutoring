@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medii de viață – pădurea</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.nd{cursor:pointer}
+.nd:focus{outline:3px solid var(--blue);outline-offset:2px}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.mn{font-weight:800}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 3 · manual pp. 42–43</p>
+   <h1>Medii de viață – pădurea</h1>
+   <p class="lead">Mai mult de jumătate din plantele și animalele planetei trăiesc în păduri. Cum arată o pădure de foioase și una de conifere, de-a lungul anului, și cine pe cine mănâncă acolo?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#CFE8FF"/>
+   <path d="M10 180 H210 V210 H10Z" fill="#6FA86F"/>
+   <g fill="#2F6A3A"><path d="M40 180 l22 -60 l22 60Z M64 180 l26 -80 l26 80Z"/></g>
+   <g><rect x="140" y="130" width="10" height="50" fill="#6B4A2B"/><circle cx="145" cy="115" r="30" fill="#6FBF73"/><rect x="176" y="140" width="8" height="40" fill="#6B4A2B"/><circle cx="180" cy="128" r="22" fill="#E39A4A"/></g>
+   <text x="104" y="168" text-anchor="middle" font-size="26">🦌</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce este o pădure?</h2>
+  <div class="box" style="border-color:var(--yellow)"><p style="margin:0">„pădure, păduri: întindere mare de teren, acoperită de copaci; mulțime deasă de copaci crescuți în stare sălbatică.” <b>DEX</b></p></div>
+  <div class="grid g3" style="margin-top:12px">
+   <div class="box"><span class="emo">🌳</span><h3>La câmpie și deal</h3><p>Păduri de <b>foioase</b>: stejar, fag, arțar, tei.</p></div>
+   <div class="box"><span class="emo">🌲</span><h3>La munte</h3><p>Păduri de <b>conifere</b>: pin, molid, brad, și păduri de foioase.</p></div>
+   <div class="box"><span class="emo">🦊</span><h3>Pentru viețuitoare</h3><p>Pădurile oferă condiții bune pentru mai mult de <b>jumătate</b> din plantele și animalele de pe Terra.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: ce deosebește pădurile de foioase de cele de conifere, și cum se schimbă ele de-a lungul anului?</div>
+  <div class="tip y" style="margin-top:12px">📓 <b>Ce vom face:</b> un <b>Atlas</b> al plantelor și animalelor din păduri: fiecare grupă alege un animal și o plantă, scrie informații pe o coală, lipește imagini și le adună într-o mapă.</div>
+ </div>
+</section>
+
+<!-- 3 PADURE 3D -->
+<section class="slide" aria-label="Pădurea de-a lungul anului">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🧊 Model 3D · pădurea în douăsprezece luni</span>
+  <h2>Foioase și conifere, de-a lungul anului</h2>
+  <p>În stânga sunt <b>foioase</b> (frunze căzătoare), în dreapta <b>conifere</b>. Mută glisorul pe luni. Ce se întâmplă cu frunzele? Poți roti modelul cu degetul sau cu mouse-ul.</p>
+  <div id="pd3"></div>
+  <div class="ctrl"><span class="mn">📅 Luna</span><input id="pd-m" type="range" min="1" max="12" value="6" aria-label="Luna anului"><button type="button" id="pd-p" aria-pressed="false">▶ Pornește</button></div>
+  <div class="map-info" id="pd-info" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 4 STRATURI -->
+<section class="slide" aria-label="Etajele pădurii">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Studiu · etajele pădurii</span>
+  <h2>Cine trăiește la ce etaj?</h2>
+  <p>Pădurea e ca o clădire cu etaje. Apasă pe etaje ca să afli ce plante și animale trăiesc acolo.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 300" role="img" aria-label="Etajele pădurii">
+   <rect x="2" y="2" width="516" height="296" rx="10" fill="#CFE8FF"/>
+   <g class="nd" id="et-a" tabindex="0" role="button" aria-label="Coroanele copacilor"><rect x="2" y="2" width="516" height="80" fill="#3E8E4A"/><circle cx="90" cy="60" r="40" fill="#2F7A44"/><circle cx="240" cy="50" r="46" fill="#2F7A44"/><circle cx="400" cy="60" r="40" fill="#2F7A44"/><text x="14" y="22" font-size="13" font-weight="800" fill="#fff">coroanele copacilor</text><text x="290" y="48" font-size="22">🐦🐿️</text></g>
+   <g class="nd" id="et-b" tabindex="0" role="button" aria-label="Trunchiuri"><rect x="2" y="82" width="516" height="60" fill="#8DA85A"/><g fill="#6B4A2B"><rect x="70" y="82" width="14" height="140"/><rect x="230" y="82" width="14" height="140"/><rect x="390" y="82" width="14" height="140"/></g><text x="14" y="104" font-size="13" font-weight="800" fill="#1b4d2a">trunchiurile</text><text x="140" y="125" font-size="22">🐦🪵</text></g>
+   <g class="nd" id="et-c" tabindex="0" role="button" aria-label="Arbuști"><rect x="2" y="142" width="516" height="50" fill="#A8C16B"/><circle cx="130" cy="170" r="20" fill="#6FBF73"/><circle cx="320" cy="172" r="22" fill="#6FBF73"/><text x="14" y="164" font-size="13" font-weight="800" fill="#1b4d2a">arbuști (afin, zmeur)</text><text x="400" y="178" font-size="22">🦌🐗</text></g>
+   <g class="nd" id="et-d" tabindex="0" role="button" aria-label="Ierburi și ferigi"><rect x="2" y="192" width="516" height="44" fill="#C8D99A"/><text x="14" y="214" font-size="13" font-weight="800" fill="#1b4d2a">ierburi, ferigi, ciuperci</text><text x="360" y="222" font-size="22">🐇🍄</text></g>
+   <g class="nd" id="et-e" tabindex="0" role="button" aria-label="Litiera și solul"><rect x="2" y="236" width="516" height="62" fill="#6B4A2B"/><text x="14" y="262" font-size="13" font-weight="800" fill="#fff">litieră și sol: râme, melci, gândaci, ciuperci</text><text x="440" y="270" font-size="22">🪱🐌</text></g>
+  </svg></div>
+  <div class="map-info" id="et-info" aria-live="polite">Apasă pe un etaj.</div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>În pădurile de munte, feriga, mușchii, lichenii și ciupercile au nevoie de răcoare, umezeală și lumină puțină. Arbuștii sunt afinul, coacăzul, zmeurul.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Ciupercile nu sunt nici plante, nici animale: formează un grup aparte. Împreună cu bacteriile, ele descompun frunzele căzute și hrănesc solul pădurii.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 RETEA -->
+<section class="slide" aria-label="Rețeaua trofică din pădure">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Aplicare · relații de hrănire</span>
+  <h2>Cine pe cine mănâncă în pădure?</h2>
+  <p>Erbivorele mănâncă plante, <b>carnivorele</b> mănâncă alte animale, iar <b>omnivorele</b> mănâncă și plante, și animale. Apasă pe o viețuitoare.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 330" role="img" aria-label="Rețea trofică de pădure" id="wb-svg"></svg></div>
+  <div class="map-info" id="wb-info" aria-live="polite">Apasă pe un nod.</div>
+  <div class="box" style="margin-top:10px"><p style="margin:0">🥕 <b>Erbivor:</b> iepurele, căprioara · 🥩 <b>Carnivor:</b> lupul, vulpea, jderul (mănâncă și fructe și miere: e și omnivor în parte) · 🍯 <b>Omnivor:</b> ursul</p></div>
+ </div>
+</section>
+
+<!-- 6 INELE -->
+<section class="slide" aria-label="Inelele arborilor">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Investigație · cât de vârstnic e copacul?</span>
+  <h2>Inelele trunchiului</h2>
+  <p>Un copac crește în grosime, an de an, iar în trunchi apare câte un inel. Un inel <b>lat</b> înseamnă un an bun (ploaie, căldură), un inel <b>îngust</b> înseamnă un an greu. Mută glisorul.</p>
+  <div class="ctrl"><span style="font-weight:800">🌱 1 an</span><input id="ri-a" type="range" min="1" max="30" value="12" aria-label="Vârsta copacului"><span style="font-weight:800">🌳 30 ani</span></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 280" role="img" aria-label="Secțiune printr-un trunchi cu inele"><rect x="2" y="2" width="516" height="276" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/><g id="ri-g"></g></svg></div>
+  <div class="map-info" id="ri-info" aria-live="polite"></div>
+  <div class="tip y">🧮 <b>Matematică:</b> numărând inelele poți afla vârsta unui copac tăiat. Dacă numeri 25 de inele, copacul are aproximativ 25 de ani.</div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Lupii: îi protejăm sau îi vânăm?</h2>
+  <p>Lupul mănâncă iepuri, căprioare și uneori oile păstorilor. Unii oameni vor să fie protejat, alții se tem de el. Ce părere ai?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="prot">Îi protejăm</button>
+   <button type="button" aria-pressed="false" data-k="vana">Îi vânăm pentru siguranță</button>
+   <button type="button" aria-pressed="false" data-k="ind">Încă nu m-am hotărât</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, respectăm și grija păstorilor pentru turme, folosim „eu cred că... pentru că...”. La final, propunem soluții care ajută și oamenii, și lupii.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Istorie ↔ Geografie ↔ Matematică ↔ Română ↔ Civică ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Istorie: pădurea, aliat al apărătorilor</summary><p>La Rovine (1395), Mircea cel Bătrân a folosit pădurile de stejar ca să-i prindă pe turci (unitatea 2, lecția 4). „Codrul, frate cu românul” spune un proverb. Pădurile au adăpostit oameni în vremuri grele.</p></details>
+  <details class="pd"><summary>Geografie: vegetația pe forme de relief</summary><p>La geografie (lecția 6) ai sortat arborii în conifere și foioase. Foioasele sunt la deal și la câmpie, coniferele la munte. Pe hartă, pădurile se desenează cu verde închis.</p></details>
+  <details class="pd"><summary>Matematică: inelele arborilor</summary><p>Numărând inelele, obții vârsta. Dacă un copac are 60 de inele, iar altul 25, diferența e de 35 de ani. Un grafic cu lățimea inelelor arată anii buni și anii grei.</p></details>
+  <details class="pd"><summary>Română: ghicitori și poezii despre pădure</summary><p>Documentează-te și alege două ghicitori despre plante sau animale de pădure. Citește „Pădurea” sau „Codrule, codruțule” din folclor. Ce cuvinte folosesc poeții ca să descrie pădurea?</p></details>
+  <details class="pd"><summary>Educație civică: Ziua Internațională a Pădurilor</summary><p>Pe 21 martie se marchează în toată lumea Ziua Internațională a Pădurilor, ca să ne amintim cât de importante sunt. Poți planta un copac cu clasa. Incendiile și tăierile ilegale sunt fapte rele: respectă regulile.</p></details>
+  <details class="pd"><summary>Artă: toamna în pădure</summary><p>Desenează o pădure de foioase în patru anotimpuri și una de conifere. Ce culori folosești pentru frunze? Care pădure arată aproape la fel iarna ca vara?</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--green)"><span class="emo">🌳</span><p><b>Pădurile de foioase</b> sunt la câmpie și deal: arbori cu frunze căzătoare (stejar, fag, arțar, tei).</p></div>
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🌲</span><p><b>Pădurile de conifere</b> sunt la munte: pin, molid, brad, care rămân verzi și iarna.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">🦊</span><p>Între plante și animale se stabilesc <b>relații de hrănire</b>: erbivore, carnivore, omnivore.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> „Am învățat până acum” (pajiștea și pădurea) și Lecția 4, „Medii de viață – râul”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../vendor/three.min.js"></script>
+<script src="../../vendor/OrbitControls.js"></script>
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L3'],d:'Vocabular',q:'Ce este o pădure?',o:['O întindere mare de teren acoperită de copaci crescuți în stare sălbatică','O pajiște','Un lac','Un câmp arat'],a:0,h:'Din DEX.',e:'O întindere mare de teren acoperită de copaci, crescuți în stare sălbatică.'},
+   {t:'mcq',tags:['U3 L3'],d:'Tipuri',q:'Pădurile de foioase sunt specifice zonelor de...',o:['Câmpie și deal','Doar munte înalt','Doar mare','Deșert'],a:0,h:'Din „Am învățat până acum”.',e:'Câmpie și deal. La munte apar și foioase, dar și conifere.'},
+   {t:'sort',tags:['U3 L3'],d:'Conifere sau foioase?',q:'Sortează arborii: conifere sau foioase?',items:[['Brad','s'],['Stejar','n'],['Pin','s'],['Fag','n'],['Molid','s'],['Tei','n']],labels:{s:'Conifere',n:'Foioase'},h:'Ace sau frunze late.',e:'Conifere: brad, pin, molid. Foioase: stejar, fag, tei.'},
+   {t:'mcq',tags:['U3 L3'],d:'Iarna',q:'Care arbori rămân verzi și iarna?',o:['Coniferele (brad, pin, molid)','Stejarul și fagul','Teiul','Niciunul'],a:0,h:'Ace.',e:'Coniferele. Foioasele își pierd frunzele toamna.'},
+   {t:'mcq',tags:['U3 L3'],d:'Frunze',q:'Ce înseamnă „frunze căzătoare”?',o:['Frunze care cad toamna și se refac primăvara','Frunze care nu cad niciodată','Frunze mici','Frunze de ferigă'],a:0,h:'Modelul 3D.',e:'Frunze care cad toamna; copacul le face din nou primăvara. Așa sunt foioasele.'},
+   {t:'sort',tags:['U3 L3'],d:'Mod de hrănire',q:'Sortează: erbivor sau carnivor?',items:[['Iepurele','s'],['Lupul','n'],['Căprioara','s'],['Vulpea','n'],['Cerbul','s'],['Șoimul','n']],labels:{s:'Erbivor',n:'Carnivor'},h:'Plante sau carne.',e:'Erbivore: iepure, căprioară, cerb. Carnivore: lup, vulpe, șoim.'},
+   {t:'mcq',tags:['U3 L3'],d:'Mod de hrănire',q:'Ursul mănâncă și plante (fructe, rădăcini), și animale. Ce fel de animal e?',o:['Omnivor','Erbivor','Carnivor','Descompunător'],a:0,h:'Omni = toate.',e:'Omnivor.'},
+   {t:'mcq',tags:['U3 L3'],d:'Relații',q:'Care lanț de hrănire e corect într-o pădure?',o:['Plantă → iepure → lup','Lup → iepure → plantă','Iepure → plantă → lup','Plantă → lup → iepure'],a:0,h:'Săgeata arată cine e mâncat de cine.',e:'Plantă → iepure → lup: iepurele mănâncă planta, lupul mănâncă iepurele.'},
+   {t:'mcq',tags:['U3 L3'],d:'Jderul',q:'Cu ce se hrănește jderul, după manual?',o:['Șoareci, iepuri, fructe sălbatice, miere','Doar iarbă','Doar pește','Doar semințe'],a:0,h:'Teme de gândire, b.',e:'Cu șoareci și iepuri, dar și cu fructe sălbatice și miere. Lupii și vulpile sunt dușmanii lui naturali.'},
+   {t:'mcq',tags:['U3 L3'],d:'Importanță',q:'Pădurile oferă condiții bune de viață pentru...',o:['Mai mult de jumătate din plantele și animalele de pe Terra','Doar copaci','Doar oameni','Doar păsări'],a:0,h:'Teme de gândire, a.',e:'Pentru mai mult de jumătate din totalul plantelor și animalelor de pe Terra.'},
+   {t:'num',u:'ani',tags:['U3 L3','Matematică'],d:'Inele',q:'Un copac tăiat are 25 de inele în trunchi. Câți ani avea, aproximativ?',a:25,h:'Un inel = un an.',e:'Aproximativ 25 de ani.'},
+   {t:'mcq',tags:['U3 L3','Istorie'],d:'Istorie',q:'La Rovine (1395), ce ajutor a avut Mircea cel Bătrân din partea naturii?',o:['Pădurile de stejar și locul mlăștinos','Munții înzăpeziți','Deșertul','Marea'],a:0,h:'Unitatea 2, lecția 4.',e:'Pădurile de stejar și mlaștinile, care i-au încurcat pe turci.'},
+   {t:'mcq',tags:['U3 L3','Geografie'],d:'Geografie',q:'Pe harta fizică, pădurile de munte apar la altitudini...',o:['Mari, unde conifere cresc la 1 000–1 800 m','Sub 100 m','La nivelul mării','Doar în deșert'],a:0,h:'Lecția 6 de geografie.',e:'La altitudini mari (conifere la 1 000–1 800 m, aproximativ). Mai sus sunt pajiști alpine.'},
+   {t:'mcq',tags:['U3 L3','Civică'],d:'Civică',q:'Când e Ziua Internațională a Pădurilor?',o:['21 martie','1 iunie','31 octombrie','25 decembrie'],a:0,h:'Primăvara.',e:'21 martie. 31 octombrie e Ziua Mării Negre.'},
+   {t:'mcq',tags:['U3 L3'],d:'Dezbatere',q:'De ce sunt importanți prădătorii, ca lupul, într-o pădure?',o:['Ajută la menținerea echilibrului: nu lasă erbivorele să devină prea numeroase','Ca să dea de mâncare oamenilor','Nu sunt importanți','Doar ca să sperie'],a:0,h:'Relațiile de hrănire.',e:'Ajută la echilibru: dacă erbivorele ar fi prea multe, ar mânca prea multe plante.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function E(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  /* ===== pădure 3D ===== */
+  var MONTH=['ianuarie','februarie','martie','aprilie','mai','iunie','iulie','august','septembrie','octombrie','noiembrie','decembrie'];
+  var T,ctx,deci=[],coni=[],ground,groundMat,month=6,play=false,acc=0;
+  function leafInfo(m){ // 1..12
+    if(m<=2||m===12)return{col:0x8B7355,s:0,txt:'Iarnă: foioasele au rămas fără frunze, iar pe conifere stă zăpada. Coniferele rămân verzi.'};
+    if(m===3)return{col:0xB5D98A,s:.35,txt:'Martie: primăvara începe. Pe ramurile foioaselor apar mugurii și primele frunze mici.'};
+    if(m===4)return{col:0x9BD07A,s:.7,txt:'Aprilie: frunzele cresc, pădurea de foioase se îmbracă în verde deschis.'};
+    if(m<=8)return{col:0x3E8E4A,s:1,txt:'Vara: foioasele au frunze dese, verzi. Coniferele sunt verzi tot anul, dar aici nu se vede nicio schimbare.'};
+    if(m===9)return{col:0xC8B83A,s:1,txt:'Septembrie: frunzele încep să se îngălbenească.'};
+    if(m===10)return{col:0xD9832E,s:.85,txt:'Octombrie: frunzele devin galbene, portocalii și roșcate, apoi încep să cadă.'};
+    return{col:0x9A5B2C,s:.3,txt:'Noiembrie: frunzele cad. Pe jos se formează un covor de frunze, care se descompun și hrănesc solul.'};}
+  function rng(seed){return function(){seed=(seed*16807)%2147483647;return seed/2147483647;};}
+  function applyMonth(){
+    var L=leafInfo(month),snow=(month<=2||month===12),mat=groundMat;
+    deci.forEach(function(d){d.crown.visible=L.s>0;d.crown.scale.setScalar(Math.max(.01,L.s));d.crown.material.color.setHex(L.col);});
+    coni.forEach(function(c){c.snow.visible=snow;});
+    mat.color.setHex(snow?0xF2F6FA:(month===10||month===11?0xB98A4E:0x6FA86F));
+    document.getElementById('pd-info').innerHTML='📅 <b>'+MONTH[month-1].charAt(0).toUpperCase()+MONTH[month-1].slice(1)+'</b> · '+L.txt;}
+  Caiet.scena3d('pd3',{background:0xCFE8FF,camera:[0,7,13],minDistance:6,maxDistance:24,setup:function(T_,scene,cam,c){
+    T=T_;ctx=c;scene.add(new T.AmbientLight(0xffffff,.65));var L=new T.DirectionalLight(0xffffff,.8);L.position.set(5,10,6);scene.add(L);
+    groundMat=new T.MeshStandardMaterial({color:0x6FA86F,roughness:1});ground=new T.Mesh(new T.PlaneGeometry(26,14),groundMat);ground.rotation.x=-Math.PI/2;scene.add(ground);
+    var r=rng(11),trunk=new T.MeshStandardMaterial({color:0x6B4A2B}),conMat=new T.MeshStandardMaterial({color:0x1F5F36}),snowMat=new T.MeshStandardMaterial({color:0xffffff});
+    for(var i=0;i<26;i++){var x=-12+r()*11.5,z=-6+r()*12,h=1.4+r()*.8;var t=new T.Mesh(new T.CylinderGeometry(.16,.22,h,8),trunk);t.position.set(x,h/2,z);scene.add(t);
+      var cr=new T.Mesh(new T.SphereGeometry(.9+r()*.3,12,10),new T.MeshStandardMaterial({color:0x3E8E4A,roughness:1}));cr.position.set(x,h+.5,z);scene.add(cr);deci.push({crown:cr});}
+    for(var j=0;j<26;j++){var x2=1+r()*11.5,z2=-6+r()*12,h2=1.6+r()*.9;var base=new T.Mesh(new T.CylinderGeometry(.1,.14,.5,6),trunk);base.position.set(x2,.25,z2);scene.add(base);
+      var c1=new T.Mesh(new T.ConeGeometry(.85,h2,10),conMat);c1.position.set(x2,h2/2+.4,z2);scene.add(c1);
+      var cap=new T.Mesh(new T.ConeGeometry(.45,.5,10),snowMat);cap.position.set(x2,h2+.2,z2);scene.add(cap);coni.push({snow:cap});}
+    var sep=new T.Mesh(new T.BoxGeometry(.06,.2,12),new T.MeshBasicMaterial({color:0xffffff}));sep.position.set(0,.1,0);scene.add(sep);
+    cam.lookAt(0,1,0);applyMonth();
+  },tick:function(t,dt){if(play){acc+=dt;if(acc>1.1){acc=0;month=month%12+1;document.getElementById('pd-m').value=month;applyMonth();}}}});
+  document.getElementById('pd-m').oninput=function(){month=+this.value;applyMonth();};
+  var pp=document.getElementById('pd-p');pp.onclick=function(){play=!play;pp.setAttribute('aria-pressed',play);pp.textContent=play?'⏸ Oprește':'▶ Pornește';};
+  /* etaje */
+  var ET={a:'<b>Coroanele copacilor:</b> frunze, flori, fructe. Păsările își fac cuib aici, veverițele sar de pe o ramură pe alta, insectele mănâncă frunze.',b:'<b>Trunchiurile:</b> ciocănitorile caută insecte sub scoarță, mușchii și lichenii cresc pe partea umedă, iar unele păsări își fac scorburi.',c:'<b>Arbuștii:</b> afin, zmeur, coacăz. Dau fructe pentru păsări, urs și oameni. Căprioarele și mistrețul trec printre ei.',d:'<b>Ierburile și ferigile:</b> cresc la umbră și răcoare. Iepurii și șoarecii se hrănesc cu ele. Aici cresc ciuperci.',e:'<b>Litiera și solul:</b> frunzele căzute se descompun. Râme, melci, gândaci și ciuperci hrănesc solul și fac loc pentru plante noi.'};
+  ['a','b','c','d','e'].forEach(function(k){var g=document.getElementById('et-'+k),act=function(){document.getElementById('et-info').innerHTML=ET[k];};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});
+  /* rețea */
+  var NODES=[['plante','🌿','Frunze, ierburi, fructe',80,285],['soarece','🐭','Șoarece',80,170],['iepure','🐇','Iepure',200,285],['caprioara','🦌','Căprioară',320,285],['gandac','🪲','Gândac',80,60],['ciocan','🐦','Ciocănitoare',200,60],['vulpe','🦊','Vulpe',230,170],['jder','🦡','Jder',350,100],['lup','🐺','Lup',440,190],['urs','🐻','Urs',460,285]];
+  var EDG=[['plante','soarece'],['plante','iepure'],['plante','caprioara'],['plante','gandac'],['plante','urs'],['gandac','ciocan'],['soarece','vulpe'],['iepure','vulpe'],['soarece','jder'],['iepure','jder'],['plante','jder'],['iepure','lup'],['caprioara','lup'],['vulpe','lup'],['jder','lup'],['jder','vulpe']];
+  var wb=document.getElementById('wb-svg'),sel=null;
+  function nm(id){return NODES.filter(function(n){return n[0]===id;})[0];}
+  function wbDraw(){wb.innerHTML='';E('rect',{x:2,y:2,width:516,height:326,rx:10,fill:'var(--paper)',stroke:'var(--line)','stroke-width':2},wb);
+    var df=E('defs',{},wb);[['ar','#bbb'],['ar2','#E2433A']].forEach(function(m){var mk=E('marker',{id:m[0],markerWidth:10,markerHeight:10,refX:8,refY:5,orient:'auto'},df);E('path',{d:'M0 0 L10 5 L0 10Z',fill:m[1]},mk);});
+    EDG.forEach(function(e){var a=nm(e[0]),b=nm(e[1]),hi=sel&&(e[0]===sel||e[1]===sel),dx=b[3]-a[3],dy=b[4]-a[4],L=Math.sqrt(dx*dx+dy*dy)||1,ux=dx/L,uy=dy/L;
+      E('line',{x1:a[3]+ux*26,y1:a[4]+uy*26,x2:b[3]-ux*30,y2:b[4]-uy*30,stroke:hi?'#E2433A':'#bbb','stroke-width':hi?4:2,'marker-end':'url(#'+(hi?'ar2':'ar')+')',opacity:sel&&!hi?.3:1},wb);});
+    NODES.forEach(function(n){var g=E('g',{'class':'nd',tabindex:0,role:'button','aria-label':n[2]},wb);var on=sel===n[0];E('circle',{cx:n[3],cy:n[4],r:26,fill:on?'#FFF3C4':'#fff',stroke:on?'#E2433A':'#2E9D52','stroke-width':on?5:3},g);E('text',{x:n[3],y:n[4]+9,'text-anchor':'middle','font-size':'26'},g).textContent=n[1];E('text',{x:n[3],y:n[4]+42,'text-anchor':'middle','font-size':'11','font-weight':'800',fill:'var(--ink)'},g).textContent=n[2];
+      var act=function(){sel=sel===n[0]?null:n[0];wbDraw();wbInfo();};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});}
+  function wbInfo(){var i=document.getElementById('wb-info');if(!sel){i.textContent='Apasă pe un nod.';return;}var n=nm(sel),eats=EDG.filter(function(e){return e[1]===sel;}).map(function(e){return nm(e[0])[2];}),eaten=EDG.filter(function(e){return e[0]===sel;}).map(function(e){return nm(e[1])[2];});
+    i.innerHTML='<b>'+n[1]+' '+n[2]+'</b><br>Mănâncă: '+(eats.join(', ')||'<i>își face hrana din lumină (producător)</i>')+'<br>Este mâncat de: '+(eaten.join(', ')||'<i>nimeni în această rețea (la vârf)</i>');}
+  wbDraw();wbInfo();
+  /* inele */
+  var rg=document.getElementById('ri-g'),ri=document.getElementById('ri-a'),W=[];(function(){var s=5;for(var i=0;i<30;i++){s=(s*16807)%2147483647;W.push(3+(s%1000)/1000*5);}})();
+  function riSet(){var n=+ri.value;rg.innerHTML='';var cx=260,cy=140,R=(function(){var s=0;for(var i=0;i<n;i++)s+=W[i];return s;})(),sc=120/Math.max(R,40);
+    var acc=0,rad=[];for(var i=0;i<n;i++){acc+=W[i]*sc;rad.push(acc);}
+    E('circle',{cx:cx,cy:cy,r:rad[n-1]+10,fill:'#8A5A2B'},rg);for(var j=n-1;j>=0;j--){E('circle',{cx:cx,cy:cy,r:rad[j],fill:j%2?'#E7C9A0':'#DBB98A',stroke:'#8A5A2B','stroke-width':1},rg);}
+    E('circle',{cx:cx,cy:cy,r:3,fill:'#6B4A2B'},rg);
+    var wide=0,wi=0;W.slice(0,n).forEach(function(w,i){if(w>wi){wi=w;wide=i+1;}});
+    var t=E('text',{x:cx+rad[n-1]+22,y:cy-60,'font-size':'13','font-weight':'800',fill:'var(--ink)'},rg);t.textContent='centru = anul 1';var t2=E('text',{x:cx+rad[n-1]+22,y:cy-40,'font-size':'13','font-weight':'800',fill:'var(--ink)'},rg);t2.textContent='margine = anul '+n;
+    document.getElementById('ri-info').innerHTML='🌳 <b>'+n+'</b> '+(n===1?'inel':'inele')+' = aproximativ <b>'+n+' '+(n===1?'an':'ani')+'</b>. Cel mai lat inel: anul <b>'+wide+'</b> (un an cu multă ploaie și căldură). Inelele înguste arată ani secetoși sau reci.';}
+  ri.oninput=riSet;riSet();
+  /* linia valorică */
+  var ARG={
+   prot:'<b>Argumente „îi protejăm”:</b><br>• Lupul ține în echilibru populațiile de erbivore: fără el, ar fi prea multe, ar mânca prea multe plante.<br>• Face parte din pădure de mii de ani: dispariția lui schimbă toată rețeaua.<br>• Păstorii pot folosi câini de pază și garduri, ca să-și apere turmele.',
+   vana:'<b>Argumente „îi vânăm”:</b><br>• Pot ataca oile și vitele, iar păstorii pierd bani și animale.<br>• Unii oameni se tem să meargă în pădure.<br>• Un număr controlat de lupi ar fi suficient.',
+   ind:'<b>Gândește-te:</b><br>• Ce s-ar întâmpla cu iepurii și căprioarele dacă lupii ar dispărea?<br>• Cum pot fi apărate turmele fără a vâna lupii?<br>• Cine ar trebui să hotărască: păstorii, specialiștii, autoritățile? Propune o soluție.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

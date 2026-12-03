@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viața în toate mediile</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:10px 0}
+.pairs .box h3{margin-top:0}
+.pairs a{display:inline-block;margin:.15em .3em .15em 0;padding:.15em .6em;border-radius:99px;background:var(--tint-green);color:var(--ink);font-weight:800;text-decoration:none;border:2px solid var(--line);font-size:.9em}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:10px 0}
+.fc button{font:inherit;text-align:left;min-height:4.8em;cursor:pointer;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:10px 14px}
+.fc button b{display:block;font-family:var(--display)}
+.fc button[aria-pressed="true"]{background:var(--tint-yellow);border-color:#C9862A}
+.tblwrap table{width:100%;border-collapse:collapse}
+.tblwrap th,.tblwrap td{border:2px solid var(--line);padding:.4em .6em;text-align:left;vertical-align:top}
+.tblwrap th{background:var(--tint-yellow)}
+.cn{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.cn button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.35em .8em;cursor:pointer}
+.cn button[aria-pressed="true"]{background:var(--tint-red);border-color:var(--red);text-decoration:line-through}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.chain .o{border:3px solid var(--green);background:var(--paper);border-radius:14px;padding:.3em .7em;font-weight:800}
+.chain .o.low{border-color:#E39A4A;background:#FFF1DA}.chain .o.gone{border-color:var(--red);background:var(--tint-red);opacity:.7}.chain .o.up{border-color:var(--blue);background:var(--tint-blue)}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.sel button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.3em .8em;cursor:pointer}
+.sel button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.puz{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.puz button{font:inherit;font-weight:800;border:3px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.4em .8em;cursor:pointer}
+.puz button.used{opacity:.35}
+.seq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:2.6em;background:var(--tint-green);border-radius:12px;padding:.4em .6em}
+.seq span{background:var(--paper);border:2px solid var(--green);border-radius:99px;padding:.1em .7em;font-weight:700}
+.ck{display:grid;gap:8px;margin:10px 0}
+.ck label{display:flex;gap:10px;align-items:flex-start;background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:.5em .8em;cursor:pointer}
+.ck input{margin-top:.25em;width:1.2em;height:1.2em;accent-color:var(--green)}
+.ev{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;margin:10px 0}
+.ev .s{background:var(--paper);border:2px solid var(--line);border-radius:10px;padding:.35em .7em}
+.ev select{font:inherit;font-weight:700;padding:.2em .4em;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+.meter{height:16px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0}
+.meter i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+@media (prefers-reduced-motion:reduce){.meter i{transition:none}}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Recapitulare și evaluare · manual pp. 54–60</p>
+   <h1>Viața în toate mediile</h1>
+   <p class="lead">Familii și cicluri de viață, pajiște și pădure, râu, mare și deșert, plus sănătatea omului. Recapitulăm cu un cub 3D, jocuri și o evaluare finală.</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#E1F4E7"/>
+   <path d="M110 40 l60 30 v70 l-60 30 l-60 -30 v-70Z" fill="#fff" stroke="#2E9D52" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M50 70 l60 30 l60 -30 M110 100 v70" stroke="#2E9D52" stroke-width="4" fill="none"/>
+   <text x="110" y="82" text-anchor="middle" font-size="22">🌲</text><text x="78" y="130" text-anchor="middle" font-size="20">🌊</text><text x="142" y="130" text-anchor="middle" font-size="20">🏜️</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 UNITATEA PE SCURT -->
+<section class="slide" aria-label="Unitatea pe scurt">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Unitatea pe scurt</span>
+  <h2>Șapte lecții, o singură idee</h2>
+  <p>Toate viețuitoarele se nasc, cresc și mor, și fiecare își trăiește viața într-un <b>mediu</b>, cu care se leagă prin hrană și adaptări. Redeschide o lecție dacă vrei.</p>
+  <div class="pairs">
+   <div class="box" style="border-color:var(--purple)"><h3>🔄 Cicluri de viață</h3><p>Naștere, creștere, dezvoltare, moarte. Urmașii se aseamănă și se deosebesc de părinți.</p><a href="lectia-1-cicluri-de-viata.html">Lecția 1</a></div>
+   <div class="box" style="border-color:var(--green)"><h3>🌾🌳 Pajiște și pădure</h3><p>Stepă și munte; foioase și conifere. Relații de hrănire.</p><a href="lectia-2-pajistea.html">Lecția 2</a><a href="lectia-3-padurea.html">Lecția 3</a></div>
+   <div class="box" style="border-color:var(--blue)"><h3>🏞️🌊🏜️ Râu, mare, deșert</h3><p>Apă rapidă sau lentă; adâncimi; adaptări la secetă și frig.</p><a href="lectia-4-raul.html">Lecția 4</a><a href="lectia-5-marea.html">Lecția 5</a><a href="lectia-6-desertul.html">Lecția 6</a></div>
+   <div class="box" style="border-color:var(--red)"><h3>🍎🏃 Omul și sănătatea</h3><p>Alimentație, mișcare, odihnă, apă.</p><a href="lectia-7-sanatate.html">Lecția 7</a></div>
+  </div>
+  <h3>Cuvintele-cheie</h3>
+  <div class="fc" id="fc-grid"></div>
+ </div>
+</section>
+
+<!-- 3 CUB 3D -->
+<section class="slide" aria-label="Cubul mediilor de viață">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🧊 Cubul mediilor de viață · 3D</span>
+  <h2>Un cub, șase fețe</h2>
+  <p>Manualul îți cere să faci „cubul mediilor de viață”, notând exemple de plante și animale pe fiecare față. Aici îl ai în 3D. Rotește-l cu degetul sau cu mouse-ul și <b>apasă pe o față</b>.</p>
+  <div id="cb3"></div>
+  <div class="map-info" id="cb-info" aria-live="polite">Apasă pe o față a cubului.</div>
+ </div>
+</section>
+
+<!-- 4 COMPARA -->
+<section class="slide" aria-label="Compară medii de viață">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Recapitulare · compară</span>
+  <h2>Cum se deosebesc două medii de viață?</h2>
+  <p>Alege două medii și compară relieful, apa, plantele, animalele și adaptările.</p>
+  <div class="calc"><label for="cp-a" style="font-weight:800">Mediul 1</label><select id="cp-a"></select><label for="cp-b" style="font-weight:800">Mediul 2</label><select id="cp-b"></select></div>
+  <div class="tblwrap scroll"><table id="cp-t"></table></div>
+  <div class="map-info" id="cp-o" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 5 LANTURI -->
+<section class="slide" aria-label="Lanțuri de hrănire">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Cine pe cine mănâncă? · simulare</span>
+  <h2>Ce se întâmplă dacă dispare o verigă?</h2>
+  <p>Alege un mediu și apasă pe o viețuitoare ca să o „scoți”. Vezi cine rămâne fără hrană și cine nu mai este mâncat.</p>
+  <div class="sel" id="ln-env"></div>
+  <div class="cn" id="ln-btns"></div>
+  <div class="chain" id="ln-chain" aria-live="polite"></div>
+  <div class="map-info" id="ln-info" aria-live="polite"></div>
+  <div class="ctrl"><button type="button" id="ln-r">↺ Pune totul la loc</button></div>
+ </div>
+</section>
+
+<!-- 6 PUZZLE -->
+<section class="slide" aria-label="Ciclurile, puzzle">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Test 1 · puzzle de cicluri de viață</span>
+  <h2>Așază piesele în ordinea potrivită</h2>
+  <p>Alege un ciclu. Apasă pe piese, în ordinea în care se petrec etapele. Apoi „Verifică”.</p>
+  <div class="sel" id="pz-sel"></div>
+  <div class="puz" id="pz-pcs"></div>
+  <div class="seq" id="pz-seq" aria-live="polite"></div>
+  <div class="ctrl"><button type="button" id="pz-c">Verifică</button><button type="button" id="pz-r">↺ De la capăt</button></div>
+  <div class="map-info" id="pz-info" aria-live="polite"></div>
+  <div class="tip y">🍊 <b>Portocalul (Test 1):</b> descrie ciclul lui de viață folosind cuvintele <i>floare</i>, <i>fruct</i>, <i>semințe</i>. Exemplu: „Portocalul înflorește, din floare se face un fruct, iar în fruct sunt semințe din care pot crește alți portocali.”</div>
+ </div>
+</section>
+
+<!-- 7 FISA ALIMENTE -->
+<section class="slide" aria-label="Fișa alimentelor sănătoase">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Ghici ce e! · fișa alimentelor</span>
+  <h2>Fișa alimentelor sănătoase</h2>
+  <p>Ghicitoarea: „Tortul, untul, fripturica, laptele și sălățica stau frumos în frig și ger, pitulate-n...” <b>frigider</b>. Alcătuiește-ți fișa: apasă pe alimentele pe care le-ai pune într-o dietă sănătoasă, apoi vezi rezultatul.</p>
+  <div class="sel" id="fa-chips"></div>
+  <div class="box" id="fa-out" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 8 PROIECT -->
+<section class="slide" aria-label="Proiect de cercetare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Proiect de cercetare · un mediu de viață</span>
+  <h2>Posterul tău, în trei săptămâni</h2>
+  <p>Alege un mediu de viață și pregătește un poster A4 și o prezentare. Bifează ce ai făcut (nu se salvează nimic).</p>
+  <div class="calc"><label for="pj-m" style="font-weight:800">Mediul ales</label><select id="pj-m"></select></div>
+  <div class="map-info" id="pj-out" aria-live="polite"></div>
+  <div class="meter" aria-hidden="true"><i id="pj-bar"></i></div>
+  <div class="ck" id="pj-ck"></div>
+  <div class="tip y">🎤 <b>Cum prezinți:</b> enunțuri simple și clare, pregătește-te pentru întrebări, încadrează-te în timpul alocat.</div>
+ </div>
+</section>
+
+<!-- 9 AUTOEVALUARE -->
+<section class="slide" aria-label="Autoevaluare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Autoevaluare · Cum te apreciezi?</span>
+  <h2>Cum ai lucrat la unitate?</h2>
+  <p>La fiecare exercițiu din testul tău, alege câte răspunsuri sunt corecte. Pragurile sunt: ● Suficient, ●● Bine, ●●● Foarte bine.</p>
+  <div class="ev" id="ev-list"></div>
+  <div class="out" id="ev-out" aria-live="polite"></div>
+  <details class="pd"><summary>Fișa de autoevaluare a comportamentului (întotdeauna / uneori / niciodată)</summary><p>Gândește-te sincer: 1) Am avut un vocabular civilizat cu colegii. 2) Mi-am îndeplinit sarcinile și responsabilitățile. 3) Am dat dovadă de respect față de adulți. 4) Am generat conflicte între colegi. 5) Am distras atenția colegilor cu glume. 6) Am avut grijă de lucrurile din școală. Nu primești punctaj, ci te cunoști mai bine. Alege un lucru pe care îl vei îmbunătăți.</p></details>
+  <div class="tip y">😊 <b>Cum te simți?</b> nemulțumit · mulțumit · ca un învingător. Scrie un cuvânt și spune de ce.</div>
+ </div>
+</section>
+
+<!-- 10 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Ce mediu de viață ar trebui protejat primul?</h2>
+  <p>Pajiștile, pădurile, râurile, mările și deșerturile sunt amenințate, fiecare în felul ei. Resursele pentru protejare sunt limitate. Ce mediu ai alege să fie protejat <b>mai întâi</b>?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="padure">Pădurile</button>
+   <button type="button" aria-pressed="false" data-k="ape">Apele (râuri și mări)</button>
+   <button type="button" aria-pressed="false" data-k="toate">Toate la fel de important</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, ne gândim la legăturile dintre medii (pădurea ține apa, râul duce apa la mare), folosim „eu cred că... pentru că...”. La final: ce poți face tu azi?</div>
+ </div>
+</section>
+
+<!-- 11 PUNTE -->
+<section class="slide" aria-label="Legături între discipline">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · știința vieții în toate materiile</span>
+  <h2>Ce legături ai făcut?</h2>
+  <details class="pd"><summary>🏛️ Istorie</summary><p>Arbori genealogici de domnitori, păstoritul la daci, pădurile care au ajutat la Rovine, Dunărea și Delta, coloniile grecești la Marea Neagră, Hipocrate și sportul în Antichitate, caravanele din deșert.</p></details>
+  <details class="pd"><summary>🧭 Geografie</summary><p>Grupe de vârstă ale populației, vegetația pe forme de relief, altitudinea și temperatura, elementele unui râu, Dobrogea și Marea Neagră, harta deșerturilor și a continentelor.</p></details>
+  <details class="pd"><summary>🧮 Matematică</summary><p>Grafice de creștere, temperatura și altitudinea, inele de copac, viteza râului, presiunea la adâncime, diferența de temperatură zi–noapte, programul zilei.</p></details>
+  <details class="pd"><summary>📚 Română și ⚖️ Civică</summary><p>Proverbe, ghicitori, Vlahuță, Micul Prinț; ziua pădurilor, protejarea mediului, responsabilitate pentru sănătate, respect pentru toate vârstele.</p></details>
+  <details class="pd"><summary>🎨 Artă și 🏃 Educație fizică</summary><p>Portretul familiei, covorul de flori, râuri în culori, scene marine, deșerturi; mișcarea în aer liber și sportul.</p></details>
+ </div>
+</section>
+
+<!-- 12 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Quizul final al unității + testele din manual</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 13 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Unitatea 3, într-o privire</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--purple)"><span class="emo">🔄</span><p>Ființele vii au <b>cicluri de viață</b>. Urmașii se aseamănă cu părinții și se deosebesc de ei.</p></div>
+   <div class="box" style="border-color:var(--green)"><span class="emo">🌍</span><p>Fiecare <b>mediu de viață</b> (pajiște, pădure, râu, mare, deșert) are condiții proprii și viețuitoare adaptate, legate prin <b>hrănire</b>.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">❤️</span><p>Omul rămâne sănătos prin <b>hrană echilibrată, mișcare, apă, odihnă</b> și protejează mediile în care trăiește.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Unitatea 4, „Științe ale fizicii: corpuri – proprietăți”: proprietățile apei, plutirea, amestecurile, dizolvarea.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../vendor/three.min.js"></script>
+<script src="../../vendor/OrbitControls.js"></script>
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['Rec U3','Cicluri'],d:'Adevărat sau fals',q:'„Omul dă naștere la urmași.” Este...',o:['Adevărat','Fals'],a:0,h:'Recapitulare, ex. 1.',e:'Adevărat. Urmașii se aseamănă cu părinții, dar se și deosebesc de ei.'},
+   {t:'mcq',tags:['Rec U3','Cicluri'],d:'Adevărat sau fals',q:'„Între părinți și urmașii lor sunt numai deosebiri.” Este...',o:['Adevărat','Fals'],a:1,h:'Moștenire.',e:'Fals. Există și asemănări (părul, ochii, forma capului).'},
+   {t:'mcq',tags:['Rec U3','Cicluri'],d:'Adevărat sau fals',q:'„Culoarea părului, a ochilor, forma capului pot fi moștenite de la părinți.” Este...',o:['Adevărat','Fals'],a:0,h:'Teme de gândire.',e:'Adevărat. Pot fi moștenite și de la bunici.'},
+   {t:'mcq',tags:['Rec U3','Cicluri'],d:'Adevărat sau fals',q:'„Membrii aceleiași familii sunt toți asemănători.” Este...',o:['Adevărat','Fals'],a:1,h:'Fiecare e unic.',e:'Fals. Chiar în aceeași familie, fiecare se deosebește de ceilalți.'},
+   {t:'order',tags:['Rec U3','Cicluri'],d:'Ciclul broaștei',q:'Pune în ordine ciclul de viață al broaștei.',items:['Ouă în apă','Mormoloc','Broscuță','Broască adultă'],h:'Apă, ouă, mormoloc, broscuță, broască adultă.',e:'Ouă → mormoloc → broscuță → broască adultă.'},
+   {t:'order',tags:['Rec U3','Cicluri'],d:'Etapele omului',q:'Pune în ordine etapele vieții omului.',items:['Copilăria','Tinerețea','Maturitatea','Bătrânețea'],h:'De la mic la mare.',e:'Copilărie → tinerețe → maturitate → bătrânețe.'},
+   {t:'mcq',tags:['Rec U3','Cicluri'],d:'Test 2',q:'„Sămânța apare din rădăcină.” Este... (corectează dacă e fals)',o:['Adevărat','Fals: semința apare din fruct, după floare'],a:1,h:'Test 2, ex. 2.',e:'Fals. Sămânța apare în fruct, după ce planta a înflorit. Din semință încolțește o plantă nouă.'},
+   {t:'sort',tags:['Rec U3','Cicluri'],d:'Cum se înmulțesc?',q:'Sortează: nasc pui sau depun ouă?',items:[['Calul','s'],['Broasca','n'],['Câinele','s'],['Fluturele','n']],labels:{s:'Nasc pui',n:'Depun ouă'},h:'Mamifere vs alte animale.',e:'Nasc pui: calul, câinele. Depun ouă: broasca, fluturele.'},
+   {t:'mcq',tags:['Rec U3','Pajiște'],d:'Pajiște',q:'Pajiștile specifice câmpiilor și regiunilor joase se numesc pajiști de...',o:['Stepă','Munte','Deal','Pădure'],a:0,h:'Am învățat până acum.',e:'Stepă. Sunt în general lipsite de păduri.'},
+   {t:'mcq',tags:['Rec U3','Pajiște'],d:'Test 2',q:'Pajiștile de stepă pot fi întâlnite în zonele...',o:['De câmpie','De munte','Cu păduri','Din deșert'],a:0,h:'Test 2, ex. 3.',e:'De câmpie.'},
+   {t:'mcq',tags:['Rec U3','Pajiște'],d:'Test 2',q:'Pasărea pe care o putem întâlni în zonele cu pajiști de munte este...',o:['Vulturul','Ciocârlia','Potârnichea','Rața'],a:0,h:'Test 2, ex. 3.',e:'Vulturul. Ciocârlia și potârnichea sunt păsări de stepă.'},
+   {t:'mcq',tags:['Rec U3','Pajiște'],d:'Adaptare',q:'De ce au plantele de pe pajiștile de munte flori viu colorate?',o:['Din cauza luminii puternice','Din cauza apei','Din cauza solului','Din întâmplare'],a:0,h:'Am învățat până acum, ex. 1c.',e:'Din cauza luminii puternice. Sunt și de talie mică, din cauza frigului și vântului.'},
+   {t:'mcq',tags:['Rec U3','Pădure'],d:'Pădure',q:'Pădurile de foioase sunt specifice zonelor de...',o:['Câmpie și deal','Munte înalt','Mare','Deșert'],a:0,h:'Am învățat până acum, ex. 2a.',e:'Câmpie și deal. La munte apar și foioase, și conifere.'},
+   {t:'mcq',tags:['Rec U3','Pădure'],d:'Pădure',q:'Pinul este un arbore întâlnit în pădurile de...',o:['Conifere','Foioase','Ferigi','Arbuști'],a:0,h:'Ace, nu frunze late.',e:'Conifere.'},
+   {t:'mcq',tags:['Rec U3','Pădure'],d:'Pădure',q:'Căprioara se găsește în pădurile de...',o:['Foioase și conifere','Doar conifere','Doar foioase','Doar în deșert'],a:0,h:'Am învățat până acum, ex. 2c.',e:'Foioase și conifere.'},
+   {t:'sort',tags:['Rec U3','Pădure'],d:'Test 2: arbori',q:'Sortează arborii: conifere sau foioase?',items:[['Brad','s'],['Arțar','n'],['Salcâm','n'],['Stejar','n'],['Molid','s'],['Tei','n'],['Fag','n'],['Pin','s'],['Mesteacăn','n']],labels:{s:'Conifere',n:'Foioase'},h:'Ace sau frunze late.',e:'Conifere: brad, molid, pin. Foioase: arțar, salcâm, stejar, tei, fag, mesteacăn.'},
+   {t:'mcq',tags:['Rec U3','Râu'],d:'Test 2',q:'Apa râului de munte curge ... este ... și bogată în oxigen.',o:['repede; limpede','încet; tulbure','repede; tulbure','încet; limpede'],a:0,h:'Test 2, ex. 5.',e:'Apa râului de munte curge repede, este limpede și bogată în oxigen.'},
+   {t:'mcq',tags:['Rec U3','Râu'],d:'Antrenament',q:'Care cuvinte din textul lui Vlahuță arată că e un râu de câmpie?',o:['Sălcii, rațe sălbatice, canal drept, luciul apei','Stânci, torent','Dune, cactus','Zăpadă, pinguini'],a:0,h:'Ex. 3 din Test 1.',e:'Păduri de sălcii pe maluri, rațe sălbatice, luciul apei, canal drept.'},
+   {t:'order',tags:['Rec U3','Râu'],d:'Cine pe cine mănâncă?',q:'Pune în ordine un lanț de hrănire dintr-un râu.',items:['Larve de insecte','Păstrăv','Vidră'],h:'Cine e mâncat de cine.',e:'Larve de insecte → păstrăv → vidră.'},
+   {t:'mcq',tags:['Rec U3','Mare'],d:'Mare',q:'Până la ce adâncime pot fi întâlnite aproape toate viețuitoarele marine?',o:['200 m','10 m','5 000 m','O sută de kilometri'],a:0,h:'Recapitulare: marea.',e:'Aproximativ 200 m.'},
+   {t:'mcq',tags:['Rec U3','Mare'],d:'Relații',q:'Cine e verigă într-un lanț de hrănire marin: alge → crustaceu → scrumbie → ?',o:['Câine-de-mare','Cactus','Ciocârlie','Stejar'],a:0,h:'Prădătorul.',e:'Câinele-de-mare, care se hrănește cu pești ca scrumbia.'},
+   {t:'mcq',tags:['Rec U3','Deșert'],d:'Test 2',q:'Deșerturile pot fi de ... (alege setul corect)',o:['Nisip, pietriș, sare, gheață','Doar nisip','Apă, iarbă, pădure','Doar gheață'],a:0,h:'Test 2, ex. 5.',e:'De nisip, de pietriș, de sare sau de gheață.'},
+   {t:'mcq',tags:['Rec U3','Deșert'],d:'Deșert',q:'Cum se numesc ochiurile de apă din jurul cărora crește vegetația într-un deșert de nisip?',o:['Oaze','Dune','Bălți de munte','Fiorduri'],a:0,h:'Verdele din deșert.',e:'Oaze.'},
+   {t:'sort',tags:['Rec U3','Deșert'],d:'Medii',q:'Sortează: viețuitoare de deșert sau de pădure?',items:[['Cămila','s'],['Veverița','n'],['Cactusul','s'],['Ursul','n'],['Șopârla','s'],['Căprioara','n']],labels:{s:'Deșert',n:'Pădure'},h:'Nisip sau copaci.',e:'Deșert: cămila, cactusul, șopârla. Pădure: veverița, ursul, căprioara.'},
+   {t:'mcq',tags:['Rec U3','Cub'],d:'Cubul mediilor',q:'Care dintre acestea NU face parte dintre mediile de viață din cubul manualului?',o:['Orașul','Pădurea','Deșertul','Marea'],a:0,h:'Pădure, deșert, mare, râu, pajiște.',e:'Orașul. Cele din cub sunt: pădurea, deșertul, marea, râul și pajiștea.'},
+   {t:'mcq',tags:['Rec U3','Hrană'],d:'Cine pe cine?',q:'Iepurii și căprioarele sunt animale erbivore. De cine sunt mâncate în pădure?',o:['De lupi (carnivori)','De ierburi','De pești','De cactuși'],a:0,h:'Prădători.',e:'De lupi și alte animale carnivore.'},
+   {t:'mcq',tags:['Rec U3','Hrană'],d:'Cine pe cine?',q:'Ce hrană are ursul?',o:['Plante și animale: e omnivor','Doar iarbă','Doar pește','Doar insecte'],a:0,h:'Omni = toate.',e:'Ursul e omnivor.'},
+   {t:'mcq',tags:['Rec U3','Sănătate'],d:'Test 2',q:'Un exemplu de igienă este...',o:['Spălatul pe mâini înainte de masă','Sărit coarda','Un măr pe zi','Programul de somn'],a:0,h:'Test 2, ex. 6.',e:'Spălatul pe mâini. Exemple: dietă echilibrată: legume și fructe; mișcare: joaca în aer liber.'},
+   {t:'mcq',tags:['Rec U3','Sănătate'],d:'Test 2',q:'Un exemplu de mișcare potrivit este...',o:['O oră de joacă în aer liber','Stat toată ziua în casă','Culcatul la 2 noaptea','Mâncat dulciuri'],a:0,h:'Test 2, ex. 6.',e:'O oră de joacă în aer liber, înot, alergat.'},
+   {t:'mcq',tags:['Rec U3','Sănătate'],d:'Alimentație',q:'Care regim ne ajută imunitatea?',o:['Bogat în fructe, legume, brânzeturi, pește și carne','Doar dulciuri','Doar grăsimi','Doar băuturi cu zahăr'],a:0,h:'Lecția 7.',e:'Un regim echilibrat: fructe, legume, lactate, pește, carne.'},
+   {t:'mcq',tags:['Rec U3','Sănătate'],d:'Vitamine',q:'Fără ce vitamină oasele devin mai puțin rezistente?',o:['Vitamina D','Vitamina G','Vitamina Z','Niciuna'],a:0,h:'Produsă la soare.',e:'Vitamina D, produsă de corp în prezența razelor solare.'},
+   {t:'mcq',tags:['Rec U3','Proverb'],d:'Provocare',q:'Ce înseamnă „Un măr pe zi ține medicul departe”?',o:['Fructele și o alimentație sănătoasă ne feresc de boli','Mărul e medicament','Medicii sunt periculoși','Trebuie să mănânci doar mere'],a:0,h:'Lecția 7.',e:'Hrana sănătoasă, cu fructe, ne ajută să nu ne îmbolnăvim ușor.'},
+   {t:'num',u:'ani',tags:['Rec U3','Matematică'],d:'Matematică',q:'Un copac tăiat are 40 de inele. Câți ani avea, aproximativ?',a:40,h:'Un inel pe an.',e:'Aproximativ 40 de ani.'},
+   {t:'num',u:'°C',tags:['Rec U3','Matematică'],d:'Matematică',q:'La 100 m: 20 °C. Temperatura scade cu 0,6 °C la 100 m. Câte grade la 1 100 m?',a:14,h:'10 × 0,6 = 6.',e:'20 − 6 = 14 °C.'},
+   {t:'mcq',tags:['Rec U3','Istorie'],d:'Istorie',q:'Ce ajutor a avut Mircea cel Bătrân de la mediul de viață, la Rovine?',o:['Pădurile de stejar și locul mlăștinos','Deșertul','Marea','Peșteri'],a:0,h:'Istorie, unitatea 2.',e:'Pădurile de stejar și mlaștina, care i-au încurcat pe turci.'},
+   {t:'mcq',tags:['Rec U3','Geografie'],d:'Geografie',q:'Regiunea României cu ieșire la Marea Neagră este...',o:['Dobrogea','Banat','Moldova','Oltenia'],a:0,h:'Geografie, lecția 10.',e:'Dobrogea.'},
+   {t:'mcq',tags:['Rec U3','Civică'],d:'Civică',q:'Ce faci ca să protejezi mediile de viață?',o:['Nu arunc gunoaie, nu culeg plante ocrotite, economisesc apa','Las gunoiul la mare','Rup flori de munte','Risipesc apa'],a:0,h:'Responsabilitate.',e:'Respect regulile, nu poluez, nu deranjez animalele și plantele ocrotite.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  /* carduri */
+  var FC=[['Ciclu de viață','Etapele prin care trece o ființă: naștere, hrănire, creștere, dezvoltare, moarte.'],['Mediu de viață','Locul în care trăiește o viețuitoare, cu condițiile lui (apă, lumină, temperatură, hrană).'],['Pajiște de stepă','Pajiște de câmpie, fără păduri; plante iubitoare de căldură.'],['Pajiște de munte','La 1 800–2 500 m: frig, vânt; plante mici cu flori viu colorate.'],['Păduri de foioase','Arbori cu frunze căzătoare (stejar, fag, arțar, tei): câmpie și deal.'],['Păduri de conifere','Arbori cu ace (pin, molid, brad): munte; rămân verzi iarna.'],['Erbivor / carnivor / omnivor','Mănâncă plante / animale / ambele.'],['Râu de munte','Apă rapidă, limpede, rece, bogată în oxigen; bolovani și pietriș.'],['Râu de câmpie','Apă lentă, tulbure, mai puțin oxigen; nisip și mâl.'],['Mare','Întindere mare de apă stătătoare, adâncă și sărată.'],['Deșert','Teren cu puține vietăți: nisip, pietriș, sare sau gheață.'],['Oază','Ochi de apă în deșertul de nisip, în jurul căruia crește vegetație.'],['Adaptare','Trăsătură care ajută o ființă să trăiască în mediul ei.'],['Relații de hrănire','Cine pe cine mănâncă într-un mediu de viață.']];
+  var fg=document.getElementById('fc-grid');
+  FC.forEach(function(c){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.innerHTML='<b>'+c[0]+'</b>';var o=false;b.onclick=function(){o=!o;b.setAttribute('aria-pressed',o);b.innerHTML='<b>'+c[0]+'</b>'+(o?'<span>'+c[1]+'</span>':'');};fg.appendChild(b);});
+  /* date medii */
+  var ENV=[
+   ['🌾 Pajiște de stepă','câmpie și regiuni joase','în general puțină; plante rezistente la secetă','lucernă, trifoi, cicoare','prepeliță, ciocârlie, uliu, iepure, popândău','plante iubitoare de căldură și rezistente la secetă'],
+   ['🏔️ Pajiște de munte','1 800–2 500 m, frig, vânt','apă din zăpezi și ploi','floarea-de-colț, garofița-de-munte, brândușe','capră-neagră, acvilă, viperă, vultur, șopârlă','plante mici cu flori viu colorate; animale cu culori închise'],
+   ['🌳 Pădure de foioase','câmpie și deal','umezeală din frunziș și sol','stejar, fag, arțar, tei, ierburi, arbuști','iepuri, vulpi, căprioare, șerpi, ciocănitori, privighetori','copaci cu frunze căzătoare, care se refac primăvara'],
+   ['🌲 Pădure de conifere','munte','umed și răcoros; zăpadă iarna','pin, molid, brad, afin, zmeur, ferigi, mușchi','veverițe, cerbi, jderi, lupi, urși','ace verzi tot anul, care rețin puțină apă'],
+   ['🏞️ Râu de munte','munte, pante mari','apă rapidă, limpede, rece','alge verzi, mușchi de apă','păstrăv, vidră, melci, mierlă, broaște verzi','corp alungit și puternic la pești; apă bogată în oxigen'],
+   ['🌊 Râu de câmpie','câmpie','apă lentă, tulbure, mai caldă vara','stuf, papură, salcie, lintiță','crap, scoici, broaște, șerpi, rațe','păsări cu picioare palmate; plante cu rădăcini în mâl'],
+   ['🐟 Marea','întindere mare, adâncă','apă sărată','alge marine (până la 200–500 m)','delfini, scrumbii, meduze, crabi, rechini','pești cu organe luminoase în adâncuri; ochi mari sau tentacule'],
+   ['🏜️ Deșert de nisip','întinderi de nisip și dune','foarte puțină; oaze','cactus, plante cu spini','cămilă, șopârlă, șoarece-pigmeu','corp deschis la culoare; rezervă de apă; copite late'],
+   ['🧊 Deșert de gheață','Antarctica și polul','apă înghețată','aproape deloc','pinguin, cormoran cu ochi albaștri, focă','strat de grăsime și pene dese']
+  ];
+  var ca=document.getElementById('cp-a'),cb=document.getElementById('cp-b');
+  ENV.forEach(function(e,i){[ca,cb].forEach(function(s,j){var o=document.createElement('option');o.value=i;o.textContent=e[0];if((j===0&&i===1)||(j===1&&i===7))o.selected=true;s.appendChild(o);});});
+  function cp(){var a=ENV[+ca.value],b=ENV[+cb.value];var R=[['Relief și loc',1],['Apă',2],['Plante',3],['Animale',4],['Adaptări',5]];
+    document.getElementById('cp-t').innerHTML='<tr><th></th><th>'+a[0]+'</th><th>'+b[0]+'</th></tr>'+R.map(function(r){return '<tr><td><b>'+r[0]+'</b></td><td>'+a[r[1]]+'</td><td>'+b[r[1]]+'</td></tr>';}).join('');
+    document.getElementById('cp-o').innerHTML=a[0]===b[0]?'Ai ales același mediu de două ori. Alege două medii diferite.':'Gândește-te: ce e diferit la apă și temperatură? Ce adaptări diferă? Ce au în comun cele două medii?';}
+  ca.onchange=cp;cb.onchange=cp;cp();
+  /* cub 3D */
+  var FACES=[['🌳','Pădurea','#3E8E4A','Păduri de foioase la deal și câmpie, de conifere la munte. Plante: stejar, brad, afin. Animale: lup, cerb, veveriță, urs, ciocănitoare.'],['🏜️','Deșertul','#E39A4A','Nisip, pietriș, sare sau gheață. Plante: cactus. Animale: cămilă, șopârlă, pinguin (în Antarctica).'],['🌊','Marea','#2F6FD6','Apă sărată, adâncă. Alge, scrumbie, delfin, meduză, crab, rechin.'],['🏞️','Râul','#5BB6E8','Apă curgătoare: la munte rece și iute, la câmpie lentă și tulbure. Păstrăv, crap, vidră, stuf.'],['🌼','Pajiștea','#8CD08F','Pajiște de stepă (lucernă, ciocârlie) sau de munte (floarea-de-colț, capră-neagră).'],['🌍','Medii de viață','#8E4A82','Locurile în care trăiesc plantele și animalele, cu hrană, apă, lumină și adăpost. Oamenii trăiesc în toate și au grijă de ele.']];
+  var cube,T,ctx,rc,mouse;
+  function tex(f){var cv=document.createElement('canvas');cv.width=cv.height=256;var c=cv.getContext('2d');c.fillStyle=f[2];c.fillRect(0,0,256,256);c.strokeStyle='#fff';c.lineWidth=10;c.strokeRect(5,5,246,246);c.font='110px serif';c.textAlign='center';c.textBaseline='middle';c.fillText(f[0],128,110);c.font='800 34px "Baloo 2", system-ui, sans-serif';c.fillStyle='#fff';c.fillText(f[1],128,205);return new T.CanvasTexture(cv);}
+  Caiet.scena3d('cb3',{background:0xEAF6FF,camera:[3.2,2.4,4.2],minDistance:3.5,maxDistance:9,setup:function(T_,scene,cam,c){
+    T=T_;ctx=c;scene.add(new T.AmbientLight(0xffffff,.9));var L=new T.DirectionalLight(0xffffff,.5);L.position.set(3,5,4);scene.add(L);
+    var mats=FACES.map(function(f){return new T.MeshBasicMaterial({map:tex(f)});});
+    cube=new T.Mesh(new T.BoxGeometry(2.2,2.2,2.2),mats);scene.add(cube);
+    var e=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(2.2,2.2,2.2)),new T.LineBasicMaterial({color:0x223}));scene.add(e);
+    c.controls.autoRotate=true;c.controls.autoRotateSpeed=2.2;c.controls.enablePan=false;
+    rc=new T.Raycaster();mouse=new T.Vector2();var dn=null,el=c.renderer.domElement;
+    el.addEventListener('pointerdown',function(ev){dn=[ev.clientX,ev.clientY];});
+    el.addEventListener('pointerup',function(ev){if(!dn||Math.abs(ev.clientX-dn[0])>5||Math.abs(ev.clientY-dn[1])>5)return;var r=el.getBoundingClientRect();mouse.set((ev.clientX-r.left)/r.width*2-1,-((ev.clientY-r.top)/r.height)*2+1);rc.setFromCamera(mouse,c.camera);var h=rc.intersectObject(cube)[0];
+      if(h){var k=Math.floor(h.faceIndex/2),f=FACES[k];document.getElementById('cb-info').innerHTML='<b>'+f[0]+' '+f[1]+'</b> · '+f[3];c.controls.autoRotate=false;}});
+  }});
+  /* lanțuri */
+  var CH={
+   pa:['🌾 Pajiște',[['iarba','🌱 Iarbă',[]],['lacusta','🦗 Lăcustă',['iarba']],['prepelita','🐦 Prepeliță',['lacusta']],['uliu','🦅 Uliu',['prepelita']]]],
+   pd:['🌳 Pădure',[['plante','🌿 Plante',[]],['iepure','🐇 Iepure',['plante']],['vulpe','🦊 Vulpe',['iepure']],['lup','🐺 Lup',['vulpe','iepure']]]],
+   ra:['🏞️ Râu',[['alge','🌿 Alge',[]],['larve','🐛 Larve de insecte',['alge']],['pastrav','🐟 Păstrăv',['larve']],['vidra','🦦 Vidră',['pastrav']]]],
+   ma:['🌊 Mare',[['alge','🌿 Alge',[]],['crust','🦐 Crustaceu',['alge']],['scrumbie','🐟 Scrumbie',['crust']],['caine','🦈 Câine-de-mare',['scrumbie']]]]
+  };
+  var lnK='pd',rm={},le=document.getElementById('ln-env'),lb=document.getElementById('ln-btns');
+  function ln(){var ORG=CH[lnK][1],st={};ORG.forEach(function(o){if(rm[o[0]]){st[o[0]]='gone';return;}var f=o[2];if(!f.length){st[o[0]]='ok';return;}var gone=f.filter(function(x){return rm[x]||st[x]==='gone';}).length;st[o[0]]=gone===f.length?'gone':(gone>0||f.some(function(x){return st[x]==='low';}))?'low':'ok';});
+    ORG.forEach(function(o){if(!rm[o[0]]&&st[o[0]]==='ok'){var pr=ORG.filter(function(p){return p[2].indexOf(o[0])>=0&&rm[p[0]];}).length;if(pr>0)st[o[0]]='up';}});
+    var lab={ok:'în echilibru',low:'are mai puțină hrană: scade',gone:'fără hrană sau scoasă: dispare',up:'nu mai e mâncată de cineva: crește'};
+    document.getElementById('ln-chain').innerHTML=ORG.map(function(o,i){return (i?'<span aria-hidden="true">➜</span>':'')+'<span class="o '+(st[o[0]]==='gone'?'gone':st[o[0]]==='low'?'low':st[o[0]]==='up'?'up':'')+'">'+o[1]+'</span>';}).join('');
+    var any=Object.keys(rm).some(function(k){return rm[k];});
+    document.getElementById('ln-info').innerHTML=any?ORG.filter(function(o){return !rm[o[0]];}).map(function(o){return '<b>'+o[1]+'</b>: '+lab[st[o[0]]];}).join('<br>'):'Totul e în echilibru. Apasă pe o viețuitoare ca s-o „scoți”.';
+    lb.innerHTML='';ORG.forEach(function(o){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',!!rm[o[0]]);b.textContent=o[1];b.onclick=function(){rm[o[0]]=!rm[o[0]];ln();};lb.appendChild(b);});}
+  Object.keys(CH).forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===lnK?'true':'false');b.textContent=CH[k][0];b.onclick=function(){lnK=k;rm={};le.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});ln();};le.appendChild(b);});
+  document.getElementById('ln-r').onclick=function(){rm={};ln();};ln();
+  /* puzzle */
+  var PZ={po:['🍊 Portocalul',['Sămânță','Plantă tânără','Floare','Fruct cu semințe']],br:['🐸 Broasca',['Ouă în apă','Mormoloc','Broscuță','Broască adultă']],fl:['🦋 Fluturele',['Ou','Larvă','Crisalidă','Fluture']]};
+  var pzK='po',pzSeq=[],pzOrd;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function pzDraw(){var pcs=document.getElementById('pz-pcs');pcs.innerHTML='';pzOrd.forEach(function(p){var b=document.createElement('button');b.type='button';b.textContent=p;if(pzSeq.indexOf(p)>=0)b.className='used';b.onclick=function(){if(pzSeq.indexOf(p)<0){pzSeq.push(p);pzDraw();}};pcs.appendChild(b);});
+    document.getElementById('pz-seq').innerHTML=pzSeq.length?pzSeq.map(function(p,i){return '<span>'+(i+1)+'. '+p+'</span>';}).join(''):'<span style="border:none;background:none;color:var(--soft)">Apasă pe piese, în ordine.</span>';}
+  function pzReset(){pzSeq=[];pzOrd=shuffle(PZ[pzK][1]);document.getElementById('pz-info').textContent='';pzDraw();}
+  var ps=document.getElementById('pz-sel');Object.keys(PZ).forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===pzK?'true':'false');b.textContent=PZ[k][0];b.onclick=function(){pzK=k;ps.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});pzReset();};ps.appendChild(b);});
+  document.getElementById('pz-r').onclick=pzReset;
+  document.getElementById('pz-c').onclick=function(){var right=PZ[pzK][1],ok=pzSeq.length===right.length&&pzSeq.every(function(p,i){return p===right[i];});document.getElementById('pz-info').innerHTML=ok?'✅ Corect! '+right.join(' → ')+'.':(pzSeq.length<right.length?'Mai ai de pus piese: '+pzSeq.length+' din '+right.length+'.':'🔎 Nu e chiar așa. Gândește-te: care e prima etapă? Care apare imediat după? Ordinea corectă: apasă „De la capăt”.');};
+  pzReset();
+  /* alimente */
+  var FA=[['🥦 Broccoli',1],['🍎 Măr',1],['🥕 Morcov',1],['🥛 Lapte',1],['🐟 Pește',1],['🥚 Ou',1],['🍞 Pâine integrală',1],['🫘 Fasole',1],['🍬 Bomboane',0],['🍰 Tort cu cremă',0],['🍟 Cartofi prăjiți',0],['🥤 Suc cu zahăr',0]];
+  var fl={},fa=document.getElementById('fa-chips');
+  function faUp(){var good=FA.filter(function(f,i){return fl[i]&&f[1];}).map(function(f){return f[0];}),bad=FA.filter(function(f,i){return fl[i]&&!f[1];}).map(function(f){return f[0];});
+    document.getElementById('fa-out').innerHTML='<h3 style="margin-top:0">📋 Fișa mea</h3><p><b>Pentru o dietă sănătoasă:</b> '+(good.join(', ')||'<i>încă nimic</i>')+'</p>'+(bad.length?'<p style="color:var(--red)"><b>Atenție: se mănâncă rar:</b> '+bad.join(', ')+'. Ele nu sunt interzise, dar nu ar trebui să fie baza meniului zilnic.</p>':'')+'<p class="sursa">Adaug fișa la portofoliu.</p>';}
+  FA.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=f[0];b.onclick=function(){fl[i]=!fl[i];b.setAttribute('aria-pressed',!!fl[i]);faUp();};fa.appendChild(b);});faUp();
+  /* proiect */
+  var pm=document.getElementById('pj-m');ENV.forEach(function(e,i){var o=document.createElement('option');o.value=i;o.textContent=e[0];pm.appendChild(o);});
+  var TASKS=['Săptămâna 1: adun informații și imagini despre mediul ales (enciclopedii, reviste, site-uri recomandate)','Săptămâna 2: aleg doar informațiile și imaginile cele mai reprezentative','Săptămâna 2: fac posterul pe o coală A4','Săptămâna 3: exersez acasă prezentarea','Respect tema proiectului în întregime','Mă încadrez în termenul de predare și în timpul de prezentare','Informațiile și imaginile sunt reprezentative pentru temă'];
+  var pk=document.getElementById('pj-ck');TASKS.forEach(function(t,i){var l=document.createElement('label');l.innerHTML='<input type="checkbox" id="pjc'+i+'"><span>'+t+'</span>';l.querySelector('input').onchange=pjUp;pk.appendChild(l);});
+  function pjUp(){var n=pk.querySelectorAll('input:checked').length;document.getElementById('pj-bar').style.width=(n/TASKS.length*100)+'%';var e=ENV[+pm.value];document.getElementById('pj-out').innerHTML='🎯 Mediul ales: <b>'+e[0]+'</b>. Pe poster: unde se află ('+e[1]+'), apa ('+e[2]+'), plante ('+e[3]+'), animale ('+e[4]+'), adaptări ('+e[5]+'). Ai bifat <b>'+n+'</b> din '+TASKS.length+'.';}
+  pm.onchange=pjUp;pjUp();
+  /* autoevaluare */
+  var EX=['Am Recapitulat: Ex. 1 (adevărat/fals)','Ex. 2 (fișa etapelor omului)','Ex. 3 (ciclul broaștei)','Ex. 4 (pajiști și râuri)','Ex. 5 (cubul mediilor)','Ex. 6 (cine pe cine mănâncă)','Ex. 7 (fișa alimentelor)'],ev=document.getElementById('ev-list');
+  EX.forEach(function(t,i){var s=document.createElement('div');s.className='s';s.textContent=t.replace('Am Recapitulat: ','');var sel=document.createElement('select');sel.id='evs'+i;sel.setAttribute('aria-label','Nivel: '+s.textContent);sel.innerHTML='<option value="3" selected>●●● Foarte bine</option><option value="2">●● Bine</option><option value="1">● Suficient</option><option value="0">Mai exersez</option>';sel.onchange=evc;ev.appendChild(s);ev.appendChild(sel);});
+  function evc(){var c={3:0,2:0,1:0,0:0};EX.forEach(function(t,i){c[document.getElementById('evs'+i).value]++;});document.getElementById('ev-out').innerHTML='Foarte bine la <b>'+c[3]+'</b>, bine la <b>'+c[2]+'</b>, suficient la <b>'+c[1]+'</b>'+(c[0]?', iar la <b>'+c[0]+'</b> mai ai de exersat':'')+'. '+(c[3]>=5?'🏆 Rezultat foarte bun!':c[3]+c[2]>=5?'Bine! Reia exercițiile mai slabe.':'Reia lecțiile și încearcă din nou.');}evc();
+  /* linia valorică */
+  var ARG={
+   padure:'<b>Argumente „pădurile”:</b><br>• Adăpostesc mai mult de jumătate din plantele și animalele de pe Terra.<br>• Țin pământul și apa, deci și râurile depind de ele.<br>• Produc oxigen.',
+   ape:'<b>Argumente „apele”:</b><br>• Toate ființele au nevoie de apă curată.<br>• Râurile ajung la mări, iar poluarea face drumul împreună cu apa.<br>• Apa e un mediu de viață pentru multe specii.',
+   toate:'<b>Toate la fel de importante:</b><br>• Mediile sunt legate: pădurea ține apa, râul o duce la mare, pajiștea hrănește animalele.<br>• Dacă protejezi un mediu, îi ajuți și pe ceilalți.<br>• Alege o acțiune pentru fiecare mediu și spune cine ar trebui s-o facă.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

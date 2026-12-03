@@ -18,7 +18,7 @@ Caiet.CUPRINS=[
     {f:'istorie/unitatea-2/lectia-3-statele-medievale.html',l:'Lecția 3',t:'Întemeietorii statelor medievale românești',d:'Gelu, Dragoș, Basarab și Dobrotici: formațiuni prestatale, lupta de la Posada și cele patru state medievale.'},
     {f:'istorie/unitatea-2/lectia-4-mircea-cel-batran.html',l:'Lecția 4',t:'Mircea cel Bătrân (1386–1418)',d:'Titulatura domnului, lupta de la Rovine, cruciada de la Nicopole, cetățile și diplomația.'},
     {f:'istorie/unitatea-2/lectia-5-vlad-tepes.html',l:'Lecția 5',t:'Vlad Țepeș (1448, 1456–1462, 1476)',d:'Domn aspru și temut: atacul de noapte din 1462, boierii, izvoarele prietenoase și dușmănoase și linia valorică.'}]}]},
- {id:'stiinte',name:'Științe ale naturii',emoji:'🔬',desc:'Lumea vie și Pământul: Sistemul Solar, ziua și noaptea, anotimpurile, viețuitoarele, fosilele și omul.',color:'var(--green)',tint:'var(--tint-green)',units:[
+ {id:'stiinte',name:'Științe ale naturii',emoji:'🔬',desc:'Lumea vie și Pământul: Sistemul Solar, anotimpurile, fosilele, ciclurile de viață, mediile de viață și sănătatea omului.',color:'var(--green)',tint:'var(--tint-green)',units:[
    {u:'Unitatea 1. Am învățat în clasa a III-a',items:[
     {f:'stiinte/unitatea-1/recapitulare.html',l:'Toată unitatea',t:'Am învățat în clasa a III-a',d:'Lumea vie, stările și transformările corpurilor, masă și greutate, plus quiz.',r:1}]},
    {u:'Unitatea 2. Științe ale Pământului',items:[
@@ -28,7 +28,16 @@ Caiet.CUPRINS=[
     {f:'stiinte/unitatea-2/lectia-4-ritmurile-vietuitoarelor.html',l:'Lecția 4',t:'Ritmuri cotidiene și anuale ale activităților viețuitoarelor',d:'Diurne și nocturne, viața de-a lungul anului, migrația și hibernarea.'},
     {f:'stiinte/unitatea-2/lectia-5-fosilele.html',l:'Lecția 5',t:'Mărturii ale vieții din trecut: fosilele',d:'Dinozauri și mamuți pe axa timpului; ce a aflat știința între timp.'},
     {f:'stiinte/unitatea-2/lectia-6-influenta-omului.html',l:'Lecția 6',t:'Influența omului asupra mediului de viață',d:'De la folosire la distrugere; cine apără natura și cum poți ajuta.'},
-    {f:'stiinte/unitatea-2/recapitulare.html',l:'Toată unitatea',t:'Pământul, mediu de viață',d:'Recapitularea lecțiilor 1–6 și un quiz cu 14 misiuni.',r:1}]}]},
+    {f:'stiinte/unitatea-2/recapitulare.html',l:'Toată unitatea',t:'Pământul, mediu de viață',d:'Recapitularea lecțiilor 1–6 și un quiz cu 14 misiuni.',r:1}]},
+   {u:'Unitatea 3. Științe ale vieții',items:[
+    {f:'stiinte/unitatea-3/lectia-1-cicluri-de-viata.html',l:'Lecția 1',t:'Cicluri de viață în lumea vie',d:'Familia și moștenirea, ciclurile omului, plantei, broaștei, fluturelui și găinii, creșterea în timp.'},
+    {f:'stiinte/unitatea-3/lectia-2-pajistea.html',l:'Lecția 2',t:'Medii de viață – pajiștea',d:'Stepă și munte, altitudinea și temperatura, solul și rețeaua de hrănire.'},
+    {f:'stiinte/unitatea-3/lectia-3-padurea.html',l:'Lecția 3',t:'Medii de viață – pădurea',d:'Pădurea în 3D, de-a lungul anului, etajele pădurii, rețeaua trofică și inelele copacilor.'},
+    {f:'stiinte/unitatea-3/lectia-4-raul.html',l:'Lecția 4',t:'Medii de viață – râul',d:'De la izvor la câmpie: viteză, oxigen, temperatură și viețuitoare, rețeaua din râu.'},
+    {f:'stiinte/unitatea-3/lectia-5-marea.html',l:'Lecția 5',t:'Medii de viață – marea',d:'Coborâm sub valuri, Marea Neagră pe hartă și ce se întâmplă dacă dispare o verigă.'},
+    {f:'stiinte/unitatea-3/lectia-6-desertul.html',l:'Lecția 6',t:'Medii de viață – deșertul',d:'Deșerturi pe harta lumii, zi și noapte în Sahara, experimentul culorilor și adaptările.'},
+    {f:'stiinte/unitatea-3/lectia-7-sanatate.html',l:'Lecția 7',t:'Omul – menținerea stării de sănătate',d:'Piramida alimentelor, programul zilei pe 24 de ore, apa și vitaminele, meniul clasei.'},
+    {f:'stiinte/unitatea-3/recapitulare.html',l:'Toată unitatea',t:'Viața în toate mediile',d:'Cubul mediilor de viață în 3D, lanțuri de hrănire, puzzle de cicluri și un quiz final cu 37 de misiuni.',r:1}]}]},
  {id:'geografie',name:'Geografie',emoji:'🧭',desc:'Orizontul local: orientarea, planul și harta, relieful, apele, populația, timpul și anotimpurile.',color:'var(--blue)',tint:'var(--tint-blue)',units:[
    {u:'Unitatea 1. Elemente de geografie a orizontului local și apropiat',items:[
     {f:'geografie/unitatea-1/lectia-1-clasa-scoala-cartierul.html',l:'Lecția 1',t:'Clasa, școala, cartierul, localitatea',d:'Orizontul apropiat; sat, oraș și cartier; clădirile de pe drumul spre școală.'},

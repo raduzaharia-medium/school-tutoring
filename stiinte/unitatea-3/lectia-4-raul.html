@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medii de viață – râul</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.nd{cursor:pointer}
+.nd:focus{outline:3px solid var(--blue);outline-offset:2px}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.txt span.w{cursor:pointer;border-radius:6px;padding:0 .1em}
+.txt span.w:hover{background:var(--tint-yellow)}
+.txt span.w.on{background:var(--tint-yellow);outline:2px solid #C9862A}
+.txt span.w.ok{background:var(--tint-green);outline:2px solid var(--green)}
+.txt span.w.miss{background:var(--tint-red);outline:2px solid var(--red)}
+.txt{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:12px 16px;line-height:1.7}
+@keyframes flow{to{stroke-dashoffset:-40}}
+.flow{animation:flow 1.2s linear infinite}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+.sp{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.sp span{background:var(--paper);border:2px solid var(--line);border-radius:99px;padding:.1em .7em;font-weight:700}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 4 · manual pp. 46–47</p>
+   <h1>Medii de viață – râul</h1>
+   <p class="lead">Un pârâu rece și iute dintre bolovani, un râu leneș printre sălcii. Cine trăiește în apa curgătoare și cum se schimbă viața de la izvor la câmpie?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#CFE8FF"/>
+   <path d="M10 110 L70 60 L110 100 L150 50 L210 110 V210 H10Z" fill="#8A7A66"/>
+   <path d="M110 100 q-24 40 4 70 t40 40 H66 q-26 -30 4 -70 t40 -40Z" fill="#2F6FD6"/>
+   <path d="M10 190 H210 V210 H10Z" fill="#6FBF73"/>
+   <text x="150" y="190" font-size="24">🐟</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce este un râu?</h2>
+  <div class="box" style="border-color:var(--yellow)"><p style="margin:0">„râu, râuri: apă curgătoare permanentă, formată din unirea mai multor pâraie și care se varsă într-un fluviu, în alt râu, într-un lac.” <b>DEX</b></p></div>
+  <div class="grid g3" style="margin-top:12px">
+   <div class="box"><span class="emo">🏔️</span><h3>La munte</h3><p>Râul curge repede printre bolovani; apa e rece și limpede.</p></div>
+   <div class="box"><span class="emo">🌾</span><h3>La câmpie</h3><p>Râul curge încet, apa e mai caldă vara și mai tulbure.</p></div>
+   <div class="box"><span class="emo">🐟</span><h3>Pentru viață</h3><p>Râurile sunt mediu de viață pentru pești, broaște, insecte, păsări, vidre și plante.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: cum se deosebește viața din râul de munte de cea din râul de câmpie?</div>
+  <div class="tip y" style="margin-top:12px">🗺️ <b>Ce vom face:</b> pe harta fizică a țării, găsim județul în care locuim și un râu care trece prin el sau prin județele vecine, apoi realizăm o fișă cu imagini și informații despre râul ales, pentru portofoliu.</div>
+ </div>
+</section>
+
+<!-- 3 CURSUL -->
+<section class="slide" aria-label="De la izvor la vărsare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Studiu · de-a lungul râului</span>
+  <h2>De la munte la câmpie</h2>
+  <p>Mută glisorul de la <b>izvor</b> (munte) spre <b>vărsare</b> (câmpie). Ce se schimbă: viteza apei, temperatura, oxigenul, fundul albiei și viețuitoarele?</p>
+  <div class="ctrl"><span style="font-weight:800">🏔️ Izvor</span><input id="rv-s" type="range" min="0" max="100" value="10" aria-label="Poziția pe râu"><span style="font-weight:800">🌾 Câmpie</span></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 220" role="img" aria-label="Profilul unui râu">
+   <rect x="2" y="2" width="516" height="216" rx="10" fill="#CFE8FF"/>
+   <path d="M2 40 L120 70 q150 60 250 100 L518 180 V218 H2Z" fill="#9AAF6B"/>
+   <path d="M2 40 L90 60 L130 110 q100 50 260 82 L518 190" fill="none" stroke="#2F6FD6" stroke-width="10" stroke-linecap="round" class="flow" stroke-dasharray="14 10"/>
+   <circle id="rv-dot" cx="60" cy="50" r="9" fill="#E2433A" stroke="#fff" stroke-width="3"/>
+   <text x="12" y="28" font-size="13" font-weight="800" fill="#1b4d2a">izvor, munte</text><text x="440" y="212" font-size="13" font-weight="800" fill="#1b4d2a">câmpie</text>
+  </svg></div>
+  <div class="fig-wrap"><div id="rv-bar"></div></div>
+  <div class="map-info" id="rv-info" aria-live="polite"></div>
+  <div class="sp" id="rv-sp"></div>
+ </div>
+</section>
+
+<!-- 4 ADAPTARI -->
+<section class="slide" aria-label="Adaptări la viața în apă">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Aplicare · picioarele puilor</span>
+  <h2>Care pui poate înota?</h2>
+  <p>Manualul îți arată piciorușele a doi pui. Observă bine, apoi alege.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 240" role="img" aria-label="Doi pui și picioarele lor">
+   <rect x="2" y="2" width="516" height="236" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <g><text x="130" y="30" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">Puiul A</text><text x="130" y="85" text-anchor="middle" font-size="46">🐥</text>
+    <g stroke="#E39A4A" stroke-width="6" stroke-linecap="round" fill="none"><path d="M100 150 v30 M100 180 l-22 14 M100 180 l0 20 M100 180 l22 14"/><path d="M160 150 v30 M160 180 l-22 14 M160 180 l0 20 M160 180 l22 14"/></g><text x="130" y="228" text-anchor="middle" font-size="12" fill="var(--ink)">degete libere, cu gheare</text></g>
+   <g><text x="390" y="30" text-anchor="middle" font-size="15" font-weight="800" fill="var(--ink)">Puiul B</text><text x="390" y="85" text-anchor="middle" font-size="46">🦆</text>
+    <g fill="#F2A33A" stroke="#C9862A" stroke-width="3"><path d="M340 175 l-26 22 q26 8 52 0Z"/><path d="M420 175 l-26 22 q26 8 52 0Z"/></g><g stroke="#C9862A" stroke-width="4" stroke-linecap="round"><path d="M360 150 v25"/><path d="M440 150 v25"/></g><text x="390" y="228" text-anchor="middle" font-size="12" fill="var(--ink)">degete unite printr-o membrană</text></g>
+  </svg></div>
+  <div class="ctrl" id="ad-ch"><button type="button" data-a="A">Puiul A</button><button type="button" data-a="B">Puiul B</button></div>
+  <div class="map-info" id="ad-info" aria-live="polite">Alege puiul care va putea înota.</div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Știai că penele rațelor sunt acoperite cu un strat subțire de grăsime, care le protejează de umezeală?</p></div>
+   <div><span class="lab">🌍 Context</span><p>O <b>adaptare</b> e o trăsătură care ajută o ființă să trăiască în mediul ei: picioarele palmate ale rațelor, corpul alungit al peștilor, branhiile. Peștii respiră oxigenul dizolvat în apă, de aceea râurile de munte, reci și agitate, sunt bogate în oxigen.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 RETEA -->
+<section class="slide" aria-label="Rețeaua trofică din râu">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Aplicare · relații de hrănire</span>
+  <h2>Cine pe cine mănâncă în râu?</h2>
+  <p>Multe insecte, ca libelulele și țânțarii, își încep viața în apă. Insectele sunt hrană pentru păsări, păstrăv și broască, iar acestea sunt vânate de vidre sau de șerpi. Apasă pe o viețuitoare.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 330" role="img" aria-label="Rețea trofică de râu" id="wb-svg"></svg></div>
+  <div class="map-info" id="wb-info" aria-live="polite">Apasă pe un nod.</div>
+  <div class="tip y">🦋 <b>Legătura cu lecția 1:</b> libelula depune ouă în apă; din ele ies larve care trăiesc în apă, apoi larva iese pe tulpini și devine libelulă adultă: un ciclu de viață între două medii.</div>
+ </div>
+</section>
+
+<!-- 6 TEXT VLAHUTA -->
+<section class="slide" aria-label="Antrenament: textul lui Vlahuță">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Antrenament · text de Alexandru Vlahuță</span>
+  <h2>Ce râu e descris aici?</h2>
+  <p>Citește fragmentul din „România pitorească” și apasă pe cuvintele care te-au ajutat să-ți dai seama că e un <b>râu de câmpie</b>. Apoi apasă „Verifică”.</p>
+  <div class="txt" id="vh-t"></div>
+  <div class="ctrl"><button type="button" id="vh-c">Verifică</button><button type="button" id="vh-r">↺ Șterge</button></div>
+  <div class="map-info" id="vh-info" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Barajele: ajută sau strică râurile?</h2>
+  <p>Un baraj oprește apa unui râu și produce electricitate, dar schimbă viața din râu. Peștii nu mai pot urca spre izvor, iar apa din spatele barajului se încălzește. Merită?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="da">Barajele sunt utile</button>
+   <button type="button" aria-pressed="false" data-k="nu">Strică prea mult râurile</button>
+   <button type="button" aria-pressed="false" data-k="ind">Depinde / nehotărât</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, ne gândim și la nevoile oamenilor, și la cele ale viețuitoarelor, folosim „eu cred că... pentru că...”. La final, încercăm să găsim o soluție care ajută pe amândoi.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Geografie ↔ Istorie ↔ Matematică ↔ Română ↔ Civică ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Geografie: izvor, curs, vărsare</summary><p>La geografie (lecția 6) ai învățat elementele unui râu: izvorul, cursul și gura de vărsare. Râurile izvorăsc din munți și coboară spre dealuri și câmpie. Pe hartă, sunt linii albastre. Caută râul care trece prin județul tău.</p></details>
+  <details class="pd"><summary>Istorie: Dunărea și Delta</summary><p>Dunărea a fost granița Imperiului Roman și a Dobrogei medievale; podul de la Drobeta a fost construit pe ea (unitatea 2). Dunărea e un fluviu: strânge apele multor râuri și se varsă în Marea Neagră, în Delta Dunării.</p></details>
+  <details class="pd"><summary>Matematică: viteza apei</summary><p>Viteza = distanța : timpul. Dacă o frunză parcurge 30 m în 10 secunde, viteza ei e 3 m pe secundă. Râul de munte e mai rapid decât cel de câmpie. Cum ai putea măsura viteza râului din apropierea ta, cu un băț și un ceas?</p></details>
+  <details class="pd"><summary>Română: Vlahuță și literatura despre ape</summary><p>Alexandru Vlahuță descrie Delta și râurile în „România pitorească”. Observă cuvintele care creează imagini: „luciul apei”, „păduri seculare de sălcii”. Scrie și tu un paragraf despre un râu, cu cinci cuvinte alese.</p></details>
+  <details class="pd"><summary>Educație civică: apă curată pentru toți</summary><p>Poluarea unui râu afectează și pe cei de jos. Gunoiul din râu ajunge la fluviu și la mare. E o responsabilitate comună să nu poluăm: respectă regulile și strânge deșeurile când mergi la un râu.</p></details>
+  <details class="pd"><summary>Artă: râuri în culori</summary><p>Desenează un râu de munte (alb, albastru-închis, pietre) și unul de câmpie (verde-gălbui, nuferi, stuf). Cum arăți mișcarea apei? Cum arăți că apa e mai limpede sau mai tulbure?</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🏔️</span><p><b>Râul de munte</b>: apă rapidă, limpede, rece, bogată în oxigen; bolovani și pietriș; păstrăv, vidră, mierlă.</p></div>
+   <div class="box" style="border-color:var(--green)"><span class="emo">🌾</span><p><b>Râul de câmpie</b>: apă lentă, tulbure, cu mai puțin oxigen; nisip și mâl; crap, stuf, papură, lintiță.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">🔗</span><p>În râu se stabilesc <b>relații de hrănire</b>: insecte → păstrăv, broască → vidră, șarpe.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Lecția 5, „Medii de viață – marea”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L4'],d:'Vocabular',q:'Ce este un râu?',o:['O apă curgătoare permanentă, formată din unirea mai multor pâraie','O apă stătătoare','Un deșert','O mare'],a:0,h:'Din DEX.',e:'O apă curgătoare permanentă, formată din unirea mai multor pâraie, care se varsă într-un fluviu, alt râu sau lac.'},
+   {t:'mcq',tags:['U3 L4'],d:'Râu de munte',q:'Cum este apa unui râu de munte?',o:['Rapidă, limpede, rece, bogată în oxigen','Lentă, tulbure, caldă, săracă în oxigen','Sărată','Înghețată vara'],a:0,h:'Curge printre bolovani.',e:'Curge repede, e limpede, rece și bogată în oxigen.'},
+   {t:'mcq',tags:['U3 L4'],d:'Râu de câmpie',q:'Cum este apa unui râu de câmpie?',o:['Lentă, mai tulbure, cu mai puțin oxigen','Rapidă și rece','Sărată','Fără viață'],a:0,h:'Opusul râului de munte.',e:'Curge încet, e mai tulbure, are mai puțin oxigen. Vara e caldă, iarna rece.'},
+   {t:'sort',tags:['U3 L4'],d:'Munte sau câmpie?',q:'Sortează viețuitoarele: râu de munte sau de câmpie?',items:[['Păstrăvul','s'],['Crapul','n'],['Vidra','s'],['Stuful','n'],['Mierla','s'],['Lintița','n']],labels:{s:'Râu de munte',n:'Râu de câmpie'},h:'Ape reci vs ape lente.',e:'Munte: păstrăv, vidră, mierlă. Câmpie: crap, stuf, lintiță.'},
+   {t:'mcq',tags:['U3 L4'],d:'Albia',q:'Ce găsim în albia unui râu de munte?',o:['Bolovani și pietriș','Nisip și mâl','Doar gheață','Doar frunze'],a:0,h:'Apa iute spală tot ce e mărunt.',e:'Bolovani și pietriș. În râul de câmpie găsim nisip și mâl.'},
+   {t:'mcq',tags:['U3 L4'],d:'Adaptare',q:'Care pui va putea înota și de ce?',o:['Cel cu degetele unite printr-o membrană (puiul de rață)','Cel cu gheare libere','Amândoi la fel','Niciunul'],a:0,h:'Membrana ca o vâslă.',e:'Cel cu picioare palmate: membrana dintre degete funcționează ca o vâslă.'},
+   {t:'mcq',tags:['U3 L4'],d:'Știai că',q:'De ce nu se udă penele rațelor?',o:['Sunt acoperite cu un strat subțire de grăsime','Sunt foarte lungi','Sunt de plastic','Rățele nu se ating de apă'],a:0,h:'Din „Știai că...”.',e:'Au un strat subțire de grăsime, care le protejează de umezeală.'},
+   {t:'order',tags:['U3 L4'],d:'Lanț trofic',q:'Pune în ordine un lanț de hrănire din râu.',items:['Larve de insecte','Păstrăv','Vidră'],h:'Cine mănâncă pe cine.',e:'Larve de insecte → păstrăv → vidră. Fiecare e hrana celui următor.'},
+   {t:'mcq',tags:['U3 L4'],d:'Relații',q:'Care dintre acestea sunt dușmani naturali ai broaștelor?',o:['Șerpii și vidrele','Peștii mici','Plantele','Libelulele'],a:0,h:'Prădători.',e:'Șerpii și vidrele vânează broaște, pești și alte animale mici.'},
+   {t:'mcq',tags:['U3 L4','Română'],d:'Antrenament',q:'Care cuvinte din textul lui Vlahuță arată că e un râu de câmpie?',o:['Păduri de sălcii, canal drept, raţe sălbatice, luciul apei','Stânci, torent, zăpadă','Cactusi, dune','Gheață, pinguini'],a:0,h:'Sălcii, stuf, rațe.',e:'Sălcii pe maluri, rațe sălbatice, apă cu „luciu”, canal drept: toate sunt semne de câmpie.'},
+   {t:'num',u:'m/s',tags:['U3 L4','Matematică'],d:'Matematică',q:'O frunză parcurge 30 m în 10 secunde. Care e viteza ei?',a:3,h:'Distanța : timpul.',e:'30 : 10 = 3 m pe secundă.'},
+   {t:'mcq',tags:['U3 L4','Geografie'],d:'Geografie',q:'Elementele unui râu sunt...',o:['Izvorul, cursul și gura de vărsare','Culmea, versantul, creasta','Titlul, scara, legenda','Dealul, câmpia, muntele'],a:0,h:'Lecția 6 de geografie.',e:'Izvorul, cursul și gura de vărsare.'},
+   {t:'mcq',tags:['U3 L4','Istorie'],d:'Istorie',q:'Dunărea este un fluviu care se varsă în...',o:['Marea Neagră','Marea Mediterană','Oceanul Atlantic','Marea Baltică'],a:0,h:'Delta Dunării.',e:'În Marea Neagră, prin Delta Dunării.'},
+   {t:'mcq',tags:['U3 L4','Civică'],d:'Civică',q:'Cum poți ajuta un râu să rămână curat?',o:['Să nu arunci gunoi în el sau pe mal și să strângi deșeurile','Să arunci doar hârtia','Să bei apă din el','Să-l acoperi'],a:0,h:'Responsabilitate.',e:'Să nu arunci deșeuri și să le strângi. Poluarea merge cu apa spre alții.'},
+   {t:'mcq',tags:['U3 L4'],d:'Gândire',q:'De ce sunt râurile de munte bogate în oxigen?',o:['Pentru că apa e rece și agitată, iar oxigenul se dizolvă în ea','Pentru că au mulți copaci','Pentru că sunt adânci','Pentru că sunt lungi'],a:0,h:'Apa rece și agitată.',e:'Apa rece și în mișcare reține mai mult oxigen. Peștii, ca păstrăvul, au nevoie de el.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function E(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  /* curs */
+  function lerp(a,b,t){return a+(b-a)*t;}
+  var dotPts=[[60,50],[90,62],[130,110],[260,160],[390,192],[490,196]];
+  function dotAt(t){var n=dotPts.length-1,x=t*n,i=Math.min(n-1,Math.floor(x)),f=x-i;return [lerp(dotPts[i][0],dotPts[i+1][0],f),lerp(dotPts[i][1],dotPts[i+1][1],f)];}
+  function rvSet(){var t=+document.getElementById('rv-s').value/100,p=dotAt(t),d=document.getElementById('rv-dot');d.setAttribute('cx',p[0]);d.setAttribute('cy',p[1]);
+    var speed=Math.round(lerp(100,10,t)),temp=lerp(6,22,t),ox=Math.round(lerp(100,35,t)),clear=Math.round(lerp(100,30,t));
+    Caiet.bare('rv-bar',{items:[{label:'Viteza apei',value:speed,text:speed>66?'foarte rapidă':speed>33?'moderată':'lentă',color:'#2F6FD6'},{label:'Temperatura apei (vara)',value:Math.round(temp*4),text:Math.round(temp)+' °C aprox.',color:'#E2433A'},{label:'Oxigen dizolvat',value:ox,text:ox>66?'mult':ox>40?'mediu':'mai puțin',color:'#2E9D52'},{label:'Limpezimea apei',value:clear,text:clear>66?'limpede':clear>45?'puțin tulbure':'tulbure',color:'#8E4A82'}],max:100,source:'valori orientative, la scară relativă'});
+    var zone=t<.34?['Râu de munte','Apă rapidă, limpede, rece, bogată în oxigen. Albia are bolovani și pietriș.',['Păstrăv','Vidră','Melci','Viermi','Crustacee','Broaște verzi','Mierlă','Codobatură','Alge verzi','Mușchi de apă']]:t<.67?['Râu de deal','Apa curge mai încet, se încălzește. Apar nisip și pietriș mărunt, plante pe maluri.',['Clean','Mreană','Pietriș cu larve de insecte','Salcie','Rață sălbatică']]:['Râu de câmpie','Apă lentă, tulbure, cu mai puțin oxigen. Albia are nisip și mâl. Vara e caldă, iarna rece. Pâlcuri de stuf, papură, rogoz, salcie, plop.',['Crap','Scoici','Melci','Larve de insecte','Broaște','Șerpi','Prepeliță','Potârniche','Alge','Lintiță','Iarba-broaștei','Stuf','Papură']];
+    document.getElementById('rv-info').innerHTML='📍 <b>'+zone[0]+'</b> · '+zone[1];document.getElementById('rv-sp').innerHTML=zone[2].map(function(x){return '<span>'+x+'</span>';}).join('');}
+  document.getElementById('rv-s').oninput=rvSet;rvSet();
+  /* adaptări */
+  document.querySelectorAll('#ad-ch button').forEach(function(b){b.onclick=function(){var ok=b.getAttribute('data-a')==='B';document.getElementById('ad-info').innerHTML=ok?'✅ <b>Puiul B (de rață).</b> Degetele unite prin membrană fac din picior o „vâslă”: împing multă apă la înot. Penele cu grăsime nu se udă.':'🔎 <b>Puiul A (de pasăre de uscat)</b> are degetele libere, cu gheare, bune pentru scormonit pământul, nu pentru înot. Încearcă puiul B.';};});
+  /* rețea */
+  var NODES=[['alge','🌿','Alge, plante acvatice',70,270],['larve','🐛','Larve de insecte, țânțari',70,150],['libelula','🦟','Libelulă adultă',70,50],['viermi','🪱','Viermi, melci',190,280],['broasca','🐸','Broască',210,160],['pastrav','🐟','Păstrăv',330,260],['pasari','🐦','Păsări (mierla)',250,50],['sarpe','🐍','Șarpe',390,140],['vidra','🦦','Vidră',470,250]];
+  var EDG=[['alge','larve'],['alge','viermi'],['larve','libelula'],['larve','broasca'],['larve','pastrav'],['viermi','pastrav'],['libelula','pasari'],['libelula','broasca'],['larve','pasari'],['broasca','sarpe'],['broasca','vidra'],['pastrav','vidra'],['pastrav','sarpe'],['sarpe','vidra']];
+  var wb=document.getElementById('wb-svg'),sel=null;
+  function nm(id){return NODES.filter(function(n){return n[0]===id;})[0];}
+  function wbDraw(){wb.innerHTML='';E('rect',{x:2,y:2,width:516,height:326,rx:10,fill:'var(--paper)',stroke:'var(--line)','stroke-width':2},wb);
+    var df=E('defs',{},wb);[['ar','#bbb'],['ar2','#E2433A']].forEach(function(m){var mk=E('marker',{id:m[0],markerWidth:10,markerHeight:10,refX:8,refY:5,orient:'auto'},df);E('path',{d:'M0 0 L10 5 L0 10Z',fill:m[1]},mk);});
+    EDG.forEach(function(e){var a=nm(e[0]),b=nm(e[1]),hi=sel&&(e[0]===sel||e[1]===sel),dx=b[3]-a[3],dy=b[4]-a[4],L=Math.sqrt(dx*dx+dy*dy)||1,ux=dx/L,uy=dy/L;
+      E('line',{x1:a[3]+ux*26,y1:a[4]+uy*26,x2:b[3]-ux*30,y2:b[4]-uy*30,stroke:hi?'#E2433A':'#bbb','stroke-width':hi?4:2,'marker-end':'url(#'+(hi?'ar2':'ar')+')',opacity:sel&&!hi?.3:1},wb);});
+    NODES.forEach(function(n){var g=E('g',{'class':'nd',tabindex:0,role:'button','aria-label':n[2]},wb);var on=sel===n[0];E('circle',{cx:n[3],cy:n[4],r:26,fill:on?'#FFF3C4':'#fff',stroke:on?'#E2433A':'#2F6FD6','stroke-width':on?5:3},g);E('text',{x:n[3],y:n[4]+9,'text-anchor':'middle','font-size':'26'},g).textContent=n[1];E('text',{x:n[3],y:n[4]+42,'text-anchor':'middle','font-size':'11','font-weight':'800',fill:'var(--ink)'},g).textContent=n[2];
+      var act=function(){sel=sel===n[0]?null:n[0];wbDraw();wbInfo();};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});}
+  function wbInfo(){var i=document.getElementById('wb-info');if(!sel){i.textContent='Apasă pe un nod.';return;}var n=nm(sel),eats=EDG.filter(function(e){return e[1]===sel;}).map(function(e){return nm(e[0])[2];}),eaten=EDG.filter(function(e){return e[0]===sel;}).map(function(e){return nm(e[1])[2];});
+    i.innerHTML='<b>'+n[1]+' '+n[2]+'</b><br>Mănâncă: '+(eats.join(', ')||'<i>își face hrana din lumină (producător)</i>')+'<br>Este mâncat de: '+(eaten.join(', ')||'<i>nimeni în această rețea (la vârf)</i>');}
+  wbDraw();wbInfo();
+  /* text Vlahuță */
+  var TXT='Încet, de o parte și de alta, se dezvălesc malurile plecate sub păduri de sălcii. Stoluri de rațe sălbatice își fâlfâie aripele greoaie pe deasupra apei. În urma noastră, pe luciul apei, tremură vine albastre și roșii. Păduri seculare de sălcii întunecă malurile. Intrăm într-un canal drept. De-o parte și de alta, copacii, înșirați ca pe-o alee, se văd răsturnați în apă. Stoluri de grauri se vântură-n aer ca o pulbere vânătă.';
+  var CLUE={'sălcii':1,'rațe':1,'luciul':1,'canal':1,'drept':1,'grauri':1,'Încet':1,'malurile':1};
+  var vt=document.getElementById('vh-t');
+  TXT.split(' ').forEach(function(w,i){var core=w.replace(/[.,;:!?]/g,'').replace(/ț/g,'ț'),sp=document.createElement('span');sp.className='w';sp.textContent=w;sp.setAttribute('data-c',core);sp.setAttribute('role','button');sp.tabIndex=0;var tg=function(){sp.classList.toggle('on');};sp.onclick=tg;sp.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}};vt.appendChild(sp);vt.appendChild(document.createTextNode(' '));});
+  document.getElementById('vh-c').onclick=function(){var ok=0,wrong=0,hit={};vt.querySelectorAll('.w').forEach(function(s){var c=s.getAttribute('data-c'),on=s.classList.contains('on'),clue=!!CLUE[c];s.classList.remove('ok','miss');if(on&&clue){s.classList.remove('on');s.classList.add('ok');ok++;}else if(on&&!clue){wrong++;}else if(!on&&clue){s.classList.add('miss');}});
+    document.getElementById('vh-info').innerHTML='Ai găsit <b>'+ok+'</b> indicii bune (verde). Cele cu roșu sunt indicii pe care le-ai ratat. Indicii de câmpie: <b>apă lentă („încet”), maluri cu sălcii, rațe sălbatice, „luciul apei”, canal drept, grauri</b>. La munte ai fi citit despre stânci, bolovani și apă iute.';};
+  document.getElementById('vh-r').onclick=function(){vt.querySelectorAll('.w').forEach(function(s){s.classList.remove('on','ok','miss');});document.getElementById('vh-info').textContent='';};
+  /* linia valorică */
+  var ARG={
+   da:'<b>Argumente „barajele sunt utile”:</b><br>• Produc electricitate fără a arde cărbune sau gaze.<br>• Rețin apa și ajută la prevenirea inundațiilor.<br>• Pot furniza apă pentru oraș și pentru irigații.',
+   nu:'<b>Argumente „strică prea mult”:</b><br>• Peștii migratori nu mai pot trece și unele specii pot dispărea.<br>• Râul de sub baraj primește mai puțină apă și mai puțin nisip.<br>• Pământul inundat de lac dispare, cu sate sau păduri.',
+   ind:'<b>Gândește-te:</b><br>• Ce se pierde, ce se câștigă? Pentru cine?<br>• Se pot face „scări pentru pești” sau lăsa apă suficientă să curgă în râu?<br>• Care ar fi un loc în care un baraj e mai puțin dăunător?'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

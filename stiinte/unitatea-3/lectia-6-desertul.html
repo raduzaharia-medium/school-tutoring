@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medii de viață – deșertul</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:10px 0}
+.fc button{font:inherit;text-align:left;min-height:5.2em;cursor:pointer;background:var(--paper);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:10px 14px}
+.fc button b{display:block;font-family:var(--display)}
+.fc button[aria-pressed="true"]{background:var(--tint-yellow);border-color:#C9862A}
+.exp{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:10px 0}
+.exp .sq{width:130px;height:130px;border-radius:14px;border:3px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:1.3em;transition:background .3s}
+@media (prefers-reduced-motion:reduce){.exp .sq{transition:none}}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 6 · manual pp. 50–51</p>
+   <h1>Medii de viață – deșertul</h1>
+   <p class="lead">Dune arse de soare, dar și întinderi de gheață fără sfârșit. Ce au în comun deșerturile fierbinți și cele reci, și cum supraviețuiesc cactusul, cămila și pinguinul?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#FBE7B5"/>
+   <circle cx="170" cy="46" r="20" fill="#F6C431"/>
+   <path d="M10 170 q40 -50 80 -10 t80 -10 q30 10 40 20 V210 H10Z" fill="#E7C27A"/>
+   <path d="M10 190 q50 -30 100 0 t100 -10 V210 H10Z" fill="#D9A95A"/>
+   <text x="70" y="150" font-size="30">🌵</text><text x="140" y="160" font-size="30">🐪</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce este un deșert?</h2>
+  <div class="box" style="border-color:var(--yellow)"><p style="margin:0">„deșert, deșerturi: (despre terenuri, țări) lipsit de vietăți și de vegetație; pustiu.” <b>DEX</b></p></div>
+  <div class="grid g4" style="margin-top:12px">
+   <div class="box"><span class="emo">🏜️</span><h3>De nisip</h3><p>Dune, oaze, ziua foarte cald, noaptea foarte frig.</p></div>
+   <div class="box"><span class="emo">🪨</span><h3>De pietriș</h3><p>Terenuri acoperite cu pietre.</p></div>
+   <div class="box"><span class="emo">🧂</span><h3>De sare</h3><p>Câmpii albe, acoperite cu sare.</p></div>
+   <div class="box"><span class="emo">🧊</span><h3>De gheață</h3><p>Frig tot timpul; vegetația aproape lipsește.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: ce fel de condiții de viață au deșerturile și cum se adaptează ființele vii?</div>
+  <div class="tip y" style="margin-top:12px">📍 <b>Ce vom face:</b> o fișă de portofoliu „Deșertul Sahara”: unde se află, ce viețuitoare are, ce temperaturi, dacă există apă.</div>
+ </div>
+</section>
+
+<!-- 3 HARTA LUMII -->
+<section class="slide" aria-label="Deșerturile lumii">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">🗺️ Documentare · trei deșerturi</span>
+  <h2>Unde sunt deșerturile?</h2>
+  <p>Peste un sfert din suprafața planetei e acoperită de deșerturi. Alege un deșert. Pe hartă sunt colorate țările pe care se întinde (aproximativ).</p>
+  <div class="legend-chips" id="ds-chips"></div>
+  <div class="fig-wrap"><div id="ds-map"></div></div>
+  <div class="map-info" id="ds-info" aria-live="polite"></div>
+  <div class="fig-wrap" style="margin-top:10px"><div id="ds-bar"></div></div>
+ </div>
+</section>
+
+<!-- 4 TEMPERATURA -->
+<section class="slide" aria-label="Zi și noapte în deșertul de nisip">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Studiu · deșertul de nisip</span>
+  <h2>Ziua arde, noaptea îngheață</h2>
+  <p>În deșertul de nisip e foarte cald ziua și foarte frig noaptea, pentru că nisipul se încălzește repede, dar nu are nori sau plante care să rețină căldura. Mută glisorul pe ore (un exemplu orientativ).</p>
+  <div class="ctrl"><span style="font-weight:800">🕛 Ora</span><input id="td-h" type="range" min="0" max="23" value="14" aria-label="Ora"></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 240" role="img" aria-label="Temperatura în deșert pe parcursul zilei">
+   <rect x="2" y="2" width="516" height="236" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <g id="td-g"></g><path id="td-p" fill="none" stroke="#E2433A" stroke-width="4"/><circle id="td-d" r="8" fill="#2F6FD6"/>
+  </svg></div>
+  <div class="map-info" id="td-info" aria-live="polite"></div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>În zonele acoperite cu nisip, ziua este foarte cald, iar noaptea foarte frig. Vânturile formează valuri de nisip, numite dune. Vegetația crește în jurul ochiurilor de apă numite oaze.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Valorile din grafic sunt un <b>exemplu orientativ</b>. În deșerturi reale, diferența dintre zi și noapte poate trece de 30 de grade. Mulți dintre locuitori fac activități noaptea sau în zori, ca să evite căldura.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 EXPERIMENT -->
+<section class="slide" aria-label="Experiment: culori și căldură">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Experiment · de ce corpul deschis?</span>
+  <h2>Culoarea deschisă sau cea închisă?</h2>
+  <p>Manualul întreabă: de ce au corpul deschis la culoare viețuitoarele din deșerturile de nisip? Pune două cartonașe, unul alb și unul negru, în soare și măsoară temperatura. Mută glisorul pe timpul petrecut la soare (model simplificat).</p>
+  <div class="ctrl"><span style="font-weight:800">☀️ 0 min</span><input id="ex-t" type="range" min="0" max="30" value="10" aria-label="Minute la soare"><span style="font-weight:800">30 min</span></div>
+  <div class="exp"><div class="sq" id="ex-w" style="background:#fff;color:#222"></div><div class="sq" id="ex-b" style="background:#222;color:#fff"></div></div>
+  <div class="map-info" id="ex-info" aria-live="polite"></div>
+  <div class="grid g2" style="margin-top:10px">
+   <div class="box"><span class="emo">🏜️</span><h3>În deșertul fierbinte</h3><p>Culorile <b>deschise</b> reflectă lumina și se încălzesc mai puțin; ajută la camuflaj pe nisip. Animalele rămân mai răcoroase.</p></div>
+   <div class="box"><span class="emo">🏔️</span><h3>Pe munte, la frig</h3><p>Ai văzut la pajiști că animalele cu culori <b>închise</b> captează mai bine razele soarelui, ca să se încălzească.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 ADAPTARI -->
+<section class="slide" aria-label="Adaptări">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Studiu · cum supraviețuiesc?</span>
+  <h2>Adaptările viețuitoarelor</h2>
+  <p>Apasă pe o viețuitoare, mai întâi spune tu ce o ajută.</p>
+  <div class="fc" id="ad-grid"></div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Dromaderul poate străbate deșertul multe zile fără să se adape. Stomacul său este un rezervor de apă. Copitele late îl ajută să nu se afunde în nisip.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Atenție: cocoașa cămilei conține <b>grăsime</b>, nu apă. Dromaderul rezistă fără apă pentru că pierde foarte puțină apă, își ține temperatura corpului să varieze și poate bea o cantitate mare dintr-o dată. Aici manualul simplifică.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Antarctica: doar pentru știință?</h2>
+  <p>Antarctica este cel mai rece și mai uscat deșert și acoperă un continent întreg. Prin tratate internaționale, ea e folosită mai ales pentru cercetare, iar exploatarea resurselor (de exemplu minerale) e interzisă. Ar trebui să rămână așa?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="stiinta">Doar pentru știință</button>
+   <button type="button" aria-pressed="false" data-k="resurse">Să putem exploata resursele</button>
+   <button type="button" aria-pressed="false" data-k="ind">Încă nu m-am hotărât</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, ne gândim și la generațiile viitoare, folosim „eu cred că... pentru că...”. La final, formulăm o regulă pentru un loc care nu aparține unei singure țări.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Geografie ↔ Istorie ↔ Matematică ↔ Română ↔ Civică ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Geografie: continente, climă, hărți</summary><p>Sahara e în Africa, Gobi în Asia, Atacama în America de Sud, Antarctica e un continent întreg. Tot ce învățăm despre latitudine, hărți și anotimpuri ajută la a înțelege unde sunt deșerturile.</p></details>
+  <details class="pd"><summary>Istorie: caravane, Egiptul și Nilul</summary><p>Egiptul antic s-a dezvoltat pe malurile Nilului, înconjurat de deșert. Caravanele de cămile au legat oaze și orașe. Ai întâlnit și Egiptul în lecția despre popoare.</p></details>
+  <details class="pd"><summary>Matematică: variația temperaturii</summary><p>Dacă ziua sunt 40 °C, iar noaptea 10 °C, diferența e 40 − 10 = 30 °C. Alcătuiește un grafic cu temperaturile din trei ore ale unei zile.</p></details>
+  <details class="pd"><summary>Română: ghicitori și povești din deșert</summary><p>Citește un fragment din „Micul Prinț”, în care aviatorul se rătăcește în deșert. Ce simte? De ce are nevoie? Scrie o scrisoare către un prieten din deșert.</p></details>
+  <details class="pd"><summary>Educație civică: cooperare pentru ape rare</summary><p>Unde apa e rară, oamenii trebuie să o împartă cu grijă. A nu risipi apa e o responsabilitate față de ceilalți, și acasă. Cum economisești apa în fiecare zi?</p></details>
+  <details class="pd"><summary>Artă: culorile deșertului</summary><p>Folosește galben, portocaliu și maro pentru dune, albastru pentru ochiul de apă (oaza) și alb pentru gheață. Desenează un deșert de nisip și unul de gheață și compară paletele de culori.</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--yellow)"><span class="emo">🏜️</span><p>Deșerturile pot fi de <b>nisip, pietriș, sare sau gheață</b> și acoperă peste un sfert din suprafața planetei.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">🌡️</span><p>În deșertul de nisip e <b>foarte cald ziua și foarte frig noaptea</b>; dunele se formează din vânt; plantele cresc la oaze.</p></div>
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🐧</span><p>Viețuitoarele au <b>adaptări</b>: cactusul reține apa, cămila nu se afundă în nisip, pinguinul are grăsime groasă.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Lecția 7, „Omul – menținerea stării de sănătate”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script src="../../assets/harti/lume.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L6'],d:'Vocabular',q:'Ce este un deșert, după DEX?',o:['Un teren lipsit de vietăți și vegetație, pustiu','O pădure deasă','O mare','O pajiște'],a:0,h:'Pustiu.',e:'Un teren lipsit de vietăți și de vegetație; pustiu.'},
+   {t:'mcq',tags:['U3 L6'],d:'Tipuri',q:'Care NU este un tip de deșert?',o:['De apă dulce','De nisip','De sare','De gheață'],a:0,h:'Nisip, pietriș, sare, gheață.',e:'De apă dulce nu e un tip de deșert. Cele patru: nisip, pietriș, sare, gheață.'},
+   {t:'mcq',tags:['U3 L6'],d:'Suprafață',q:'Cât din suprafața planetei acoperă deșerturile?',o:['Peste un sfert','Sub un procent','Jumătate','Tot'],a:0,h:'Studiu.',e:'Peste un sfert din suprafața planetei.'},
+   {t:'mcq',tags:['U3 L6'],d:'Temperatură',q:'Cum e vremea într-un deșert de nisip?',o:['Ziua foarte cald, noaptea foarte frig','Frig tot timpul','Cald tot timpul','Mereu ploaie'],a:0,h:'Nisipul se încălzește și se răcește repede.',e:'Ziua foarte cald, noaptea foarte frig.'},
+   {t:'mcq',tags:['U3 L6'],d:'Vocabular',q:'Cum se numesc valurile de nisip formate de vânt?',o:['Dune','Oaze','Stânci','Peșteri'],a:0,h:'Nisip în valuri.',e:'Dune. Ochiurile de apă din jurul cărora crește vegetație se numesc oaze.'},
+   {t:'mcq',tags:['U3 L6'],d:'Vocabular',q:'Ce este o oază?',o:['Un ochi de apă în jurul căruia crește vegetație','O dună mare','O stâncă','Un animal'],a:0,h:'Viață în deșert.',e:'Un ochi de apă din deșert, în jurul căruia cresc plante și trăiesc viețuitoare.'},
+   {t:'mcq',tags:['U3 L6'],d:'Adevărat sau fals',q:'„În deșerturile de gheață întâlnim oaze.” Este...',o:['Adevărat','Fals'],a:1,h:'Oaze: ochiuri de apă în nisip.',e:'Fals. Oazele sunt în deșerturile de nisip.'},
+   {t:'mcq',tags:['U3 L6'],d:'Adevărat sau fals',q:'„Pinguinul are un strat gros de grăsime care îl apără de frig.” Este...',o:['Adevărat','Fals'],a:0,h:'Antarctica.',e:'Adevărat. Pinguinii au grăsime și pene dese.'},
+   {t:'sort',tags:['U3 L6'],d:'Fierbinte sau rece?',q:'Sortează viețuitoarele: deșert fierbinte sau deșert rece?',items:[['Cămila','s'],['Pinguinul','n'],['Cactusul','s'],['Cormoranul cu ochi albaștri','n'],['Șopârla','s'],['Focile','n']],labels:{s:'Deșert fierbinte',n:'Deșert rece'},h:'Nisip sau gheață.',e:'Fierbinte: cămila, cactusul, șopârla. Rece: pinguinul, cormoranul, focile.'},
+   {t:'mcq',tags:['U3 L6'],d:'Adaptare',q:'Cum își poate păstra cactusul apa?',o:['Frunze transformate în spini, trunchi care depozitează apă, rădăcini lungi','Frunze mari, late','Nu are rădăcini','Își schimbă locul'],a:0,h:'Spini.',e:'Frunzele în formă de spini reduc pierderea de apă, trunchiul depozitează apă, iar rădăcinile lungi găsesc apa din sol.'},
+   {t:'mcq',tags:['U3 L6'],d:'Adaptare',q:'De ce au copitele late dromaderul?',o:['Ca să nu se afunde în nisip','Ca să alerge pe gheață','Ca să sape fântâni','Ca să urce în copaci'],a:0,h:'Nisipul e moale.',e:'Copitele late distribuie greutatea și îl ajută să nu se afunde în nisip.'},
+   {t:'mcq',tags:['U3 L6'],d:'Experiment',q:'De ce au multe animale din deșertul de nisip corpul deschis la culoare?',o:['Se încălzesc mai puțin la soare și se camuflează pe nisip','Ca să se vadă mai bine','Ca să fie mai grele','Din întâmplare'],a:0,h:'Experimentul alb–negru.',e:'Culorile deschise reflectă lumina și se încălzesc mai puțin. Sunt și un bun camuflaj.'},
+   {t:'num',u:'°C',tags:['U3 L6','Matematică'],d:'Matematică',q:'Ziua în deșert sunt 40 °C, noaptea 10 °C. Care e diferența?',a:30,h:'40 − 10.',e:'30 °C. Variația mare de temperatură e specifică deșertului de nisip.'},
+   {t:'mcq',tags:['U3 L6','Geografie'],d:'Geografie',q:'Pe ce continent se află deșertul Sahara?',o:['Africa','Asia','America de Sud','Europa'],a:0,h:'Nordul unui continent.',e:'Africa. Gobi e în Asia, Atacama în America de Sud.'},
+   {t:'mcq',tags:['U3 L6'],d:'Provocare',q:'Care e cel mai rece și mai uscat deșert, care acoperă un continent întreg?',o:['Antarctica','Sahara','Gobi','Atacama'],a:0,h:'Un deșert de gheață.',e:'Antarctica, care acoperă continentul cu același nume.'},
+   {t:'mcq',tags:['U3 L6','Civică'],d:'Civică',q:'De ce e important să nu risipim apa, chiar dacă la noi nu e deșert?',o:['Apa e o resursă limitată și trebuie împărțită cu ceilalți','Pentru că nu avem robinete','Pentru că ploaia e interzisă','Nu e important'],a:0,h:'Responsabilitate.',e:'Apa curată e o resursă limitată; economisind, avem și noi, și cei de după noi.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  /* hartă deșerturi */
+  var DS=[
+   ['🏜️ Sahara (Africa)','#E39A4A',['012','434','818','478','466','562','729','504','788','148'],[{lon:12,lat:24,text:'SAHARA'}],'Cel mai mare deșert fierbinte: peste 9 milioane km². Ziua foarte cald, noaptea frig, dune și oaze.'],
+   ['🏜️ Gobi (Asia)','#C9862A',['496','156'],[{lon:105,lat:42,text:'GOBI'}],'Deșert în Mongolia și China, cu ierni foarte reci și veri calde. Are nisip, dar și mult pietriș.'],
+   ['🏜️ Atacama (America de Sud)','#8E4A82',['152'],[{lon:-69,lat:-23,text:'ATACAMA'}],'Printre cele mai uscate locuri de pe Pământ. În unele zone aproape că nu plouă ani la rând.'],
+   ['🧊 Antarctica','#2F6FD6',[],[],'Cel mai rece și mai uscat deșert, acoperit de gheață: un continent întreg, la Polul Sud. Nu apare pe această hartă (e prea la sud), dar o vezi pe globul pământesc.']
+  ];
+  var dsel=0,dc=document.getElementById('ds-chips');
+  function dsDraw(){var d=DS[dsel];Caiet.harta('ds-map',{map:'lume',label:'Deșerturile lumii',fill:function(z){return d[2].indexOf(z.id)>=0?d[1]:'#E7E2D2';},points:d[3].map(function(p){return {lon:p.lon,lat:p.lat,text:p.text,color:'#222',r:4};})});
+    document.getElementById('ds-info').innerHTML='<b>'+d[0]+'</b> · '+d[4];}
+  DS.forEach(function(d,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===0?'true':'false');b.textContent=d[0];b.onclick=function(){dsel=i;dc.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});dsDraw();};dc.appendChild(b);});dsDraw();
+  Caiet.bare('ds-bar',{items:[{label:'Antarctica',value:14.2,text:'~14 mil. km²',color:'#2F6FD6'},{label:'Sahara',value:9.2,text:'~9 mil. km²',color:'#E39A4A'},{label:'Gobi',value:1.3,text:'~1,3 mil. km²',color:'#C9862A'},{label:'Atacama',value:0.1,text:'~0,1 mil. km²',color:'#8E4A82'}],max:15,source:'valori aproximative; suprafețe în milioane de km²'});
+  /* temperatură */
+  var TD=[11,10,9,8,8,9,13,19,25,31,36,39,41,42,41,39,35,30,24,20,17,14,13,12];
+  function gx(h){return 40+h/23*450;}function gy(t){return 200-(t-0)/(45-0)*170;}
+  var g='';[0,10,20,30,40].forEach(function(t){g+='<line x1="40" x2="490" y1="'+gy(t)+'" y2="'+gy(t)+'" stroke="var(--line)"/><text x="34" y="'+(gy(t)+4)+'" text-anchor="end" font-size="11" fill="var(--ink)">'+t+' °C</text>';});[0,6,12,18,23].forEach(function(h){g+='<text x="'+gx(h)+'" y="222" text-anchor="middle" font-size="11" fill="var(--ink)">'+h+':00</text>';});
+  document.getElementById('td-g').innerHTML=g;
+  var pp='';TD.forEach(function(t,h){pp+=(h?'L':'M')+gx(h).toFixed(1)+' '+gy(t).toFixed(1)+' ';});document.getElementById('td-p').setAttribute('d',pp);
+  var th=document.getElementById('td-h');function tdSet(){var h=+th.value,t=TD[h];var d=document.getElementById('td-d');d.setAttribute('cx',gx(h));d.setAttribute('cy',gy(t));
+    document.getElementById('td-info').innerHTML='🕑 La <b>'+h+':00</b>: aproximativ <b>'+t+' °C</b> '+(t>=35?'🥵 foarte cald: animalele stau la umbră sau în galerii.':t<=12?'🥶 răcoare, aproape frig: animalele ies la vânătoare noaptea.':'🙂 temperatura se schimbă rapid.');}
+  th.oninput=tdSet;tdSet();
+  /* experiment */
+  var ex=document.getElementById('ex-t');function exSet(){var t=+ex.value,w=Math.round(20+12*(1-Math.exp(-t/9))),b=Math.round(20+30*(1-Math.exp(-t/9)));document.getElementById('ex-w').textContent=w+' °C';document.getElementById('ex-b').textContent=b+' °C';
+    document.getElementById('ex-info').innerHTML='După <b>'+t+' minute</b> la soare: cartonașul alb are aproximativ <b>'+w+' °C</b>, iar cel negru <b>'+b+' °C</b>: diferență de <b>'+(b-w)+'</b> grade. Închis la culoare = absoarbe mai multă lumină și se încălzește mai tare. (model simplificat; într-un experiment real, rezultatele depind de soare și de materiale)';}
+  ex.oninput=exSet;exSet();
+  /* adaptări */
+  var AD=[['🌵 Cactusul','Frunzele sunt transformate în spini: pierd puțină apă și îl apără de animale. Trunchiul depozitează apă, iar rădăcinile lungi caută apa din sol.'],['🐪 Dromaderul','Copitele late nu se afundă în nisip. Rezistă multe zile fără apă, pentru că pierde puțină apă și poate bea mult dintr-o dată. Cocoașa conține grăsime.'],['🦎 Șopârla','Stă ascunsă ziua în umbră sau sub nisip și iese în orele mai răcoroase. Culori deschise, camuflaj.'],['🐭 Șoarecele-pigmeu','Trăiește în galerii sub pământ ziua, iese noaptea. Își ia apa din semințe și plante.'],['🐧 Pinguinul','În Antarctica, are un strat gros de grăsime și pene dese, care îl apără de frig și vânt.'],['🐦 Cormoranul cu ochi albaștri','Pasăre de la Polul Sud, cu pene și grăsime, adaptată la frig și vânturi puternice.']];
+  var ag=document.getElementById('ad-grid');
+  AD.forEach(function(a){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.innerHTML='<b>'+a[0]+'</b>';var o=false;b.onclick=function(){o=!o;b.setAttribute('aria-pressed',o);b.innerHTML='<b>'+a[0]+'</b>'+(o?'<span>'+a[1]+'</span>':'');};ag.appendChild(b);});
+  /* linia valorică */
+  var ARG={
+   stiinta:'<b>Argumente „doar pentru știință”:</b><br>• E un loc aproape neatins: poate rămâne așa pentru cei de după noi.<br>• Gheața conține informații despre clima de acum mii de ani.<br>• O accidentare cu petrol sau altă poluare ar fi foarte greu de reparat în frig.',
+   resurse:'<b>Argumente „să exploatăm resursele”:</b><br>• Resursele pot fi foarte utile pentru oameni.<br>• Tehnologia poate face exploatarea mai sigură.<br>• Statele mari spun că au nevoie de energie și minerale.',
+   ind:'<b>Gândește-te:</b><br>• Cui aparține Antarctica? Cine decide?<br>• Ce ai pierde dacă strici un loc unic? Ce ai câștiga?<br>• Ai putea propune reguli sigure pentru cercetare?'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

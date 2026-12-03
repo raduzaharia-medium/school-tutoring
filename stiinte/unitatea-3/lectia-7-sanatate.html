@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Omul – menținerea stării de sănătate</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.pyr{display:grid;gap:6px;margin:10px 0;max-width:560px;margin-left:auto;margin-right:auto}
+.pyr button{font:inherit;text-align:left;cursor:pointer;border:3px solid var(--line);border-radius:14px;padding:.5em .8em;color:var(--ink);min-height:3em}
+.pyr button b{display:block}
+.pyr .t5{width:50%;margin:0 auto;background:#F9D6E6}.pyr .t4{width:68%;margin:0 auto;background:#F9C9C0}.pyr .t3{width:80%;margin:0 auto;background:#DDE8FA}.pyr .t2{width:92%;margin:0 auto;background:#D4F0D8}.pyr .t1{width:100%;margin:0 auto;background:#FBEFC8}
+.pyr .it{display:inline-block;margin:.15em .25em 0 0;padding:0 .5em;border-radius:99px;background:var(--paper);border:2px solid var(--line);font-size:.9em;font-weight:700}
+.pyr .it.ok{border-color:var(--green)}.pyr .it.no{border-color:var(--red)}
+.fd{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.fd button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.3em .9em;cursor:pointer}
+.fd button[aria-pressed="true"]{background:var(--tint-yellow);border-color:#C9862A}
+.fd button[disabled]{opacity:.35;cursor:default}
+.dp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+@media (max-width:700px){.dp{grid-template-columns:1fr}}
+.rg{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;margin:6px 0}
+.rg input[type=range]{width:100%;accent-color:var(--green)}
+.gl{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.gl button{font:inherit;font-size:1.8em;border:2px solid var(--line);background:var(--paper);border-radius:12px;padding:.1em .3em;cursor:pointer;opacity:.45}
+.gl button[aria-pressed="true"]{opacity:1;background:var(--tint-blue);border-color:var(--blue)}
+.mn{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:10px 0}
+.mn .box h3{margin-top:0}
+.mn label{display:block;font-weight:800;margin-top:.4em}
+.mn input{font:inherit;width:100%;padding:.25em .45em;border-radius:10px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 7 · manual pp. 52–53</p>
+   <h1>Omul – menținerea stării de sănătate</h1>
+   <p class="lead">Ce mâncăm, cât ne mișcăm, cât dormim și cât timp petrecem afară? Hrana devine energie, mișcarea ne întărește oasele, iar apa îl ajută pe cel mai „înfometat” organ: creierul.</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#E1F4E7"/>
+   <path d="M110 40 l60 140 H50Z" fill="#fff" stroke="#2E9D52" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M80 120 H140 M95 80 H125" stroke="#2E9D52" stroke-width="4"/>
+   <text x="110" y="168" text-anchor="middle" font-size="22">🌾</text><text x="110" y="128" text-anchor="middle" font-size="20">🥦🍎</text><text x="110" y="93" text-anchor="middle" font-size="18">🥛🐟</text><text x="110" y="64" text-anchor="middle" font-size="16">🍬</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce ne ține sănătoși?</h2>
+  <div class="grid g3">
+   <div class="box"><span class="emo">🍎</span><h3>Alimentația</h3><p>Hrana ne dă energie și vitamine. Ce, cât și cum mâncăm contează.</p></div>
+   <div class="box"><span class="emo">🏊</span><h3>Mișcarea</h3><p>Înotul, alergatul, joaca în aer liber ne întăresc mușchii și oasele.</p></div>
+   <div class="box"><span class="emo">😴</span><h3>Odihna și apa</h3><p>Somnul, apa și un program echilibrat ajută creierul și corpul.</p></div>
+  </div>
+  <div class="tip g" style="margin-top:12px">💧 <b>Știai că?</b> Aproape <b>trei sferturi din creierul nostru</b> e format din apă, iar lipsa apei afectează memoria și puterea de concentrare. Vitamina <b>D</b> e produsă de corp în prezența razelor solare și ne ajută oasele să fie rezistente.</div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: ce face un program zilnic echilibrat, pentru ca eu să mă simt sănătos și vesel?</div>
+  <div class="tip y" style="margin-top:12px">📋 <b>Ce vom face:</b> „Meniul clasei voastre”: pentru micul dejun, prânz și cină răspundem la întrebările <b>Ce, Cât, Cum mâncăm?</b></div>
+ </div>
+</section>
+
+<!-- 3 PIRAMIDA -->
+<section class="slide" aria-label="Piramida alimentelor">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Aplicare · piramida alimentelor</span>
+  <h2>Construiește-ți piramida</h2>
+  <p>La bază sunt alimentele de care avem nevoie <b>cel mai des</b>, în vârf cele pe care le mâncăm <b>rar</b>. Alege un aliment, apoi apasă pe etajul unde crezi că se potrivește. Apoi „Verifică”.</p>
+  <div class="fd" id="py-foods"></div>
+  <div class="pyr" id="py-tiers"></div>
+  <div class="ctrl"><button type="button" id="py-c">Verifică</button><button type="button" id="py-r">↺ De la capăt</button></div>
+  <div class="map-info" id="py-info" aria-live="polite">Alege un aliment.</div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Un regim bogat în fructe, legume, brânzeturi, pește și carne ne întărește imunitatea. Consumul exagerat de grăsimi și dulciuri ne obosește organismul.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Piramida e un model: mărimea fiecărui etaj arată ce ar trebui să mâncăm mai mult sau mai puțin. Alimentele „din vârf” nu sunt interzise, dar se mănâncă rar și în cantități mici. Medicul sau nutriționistul poate da sfaturi pentru fiecare copil.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 4 ZIUA -->
+<section class="slide" aria-label="Programul zilei">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Iată ce cred eu! · programul zilei</span>
+  <h2>O zi are 24 de ore</h2>
+  <p>Alege cât timp petreci pe zi cu fiecare activitate. Restul zilei merge la „alte activități” (mese, drum, joacă în casă). Vezi ce spune graficul.</p>
+  <div class="dp">
+   <div>
+    <div class="rg"><label for="dz-so">😴 Somn</label><input id="dz-so" type="range" min="6" max="12" step="0.5" value="9.5"><b id="dz-so-v"></b></div>
+    <div class="rg"><label for="dz-sc">🏫 Școală</label><input id="dz-sc" type="range" min="0" max="8" step="0.5" value="5"><b id="dz-sc-v"></b></div>
+    <div class="rg"><label for="dz-te">📚 Teme și citit</label><input id="dz-te" type="range" min="0" max="4" step="0.5" value="1.5"><b id="dz-te-v"></b></div>
+    <div class="rg"><label for="dz-mi">🏃 Mișcare, în aer liber</label><input id="dz-mi" type="range" min="0" max="4" step="0.5" value="1.5"><b id="dz-mi-v"></b></div>
+    <div class="rg"><label for="dz-ec">📱 Ecrane (TV, telefon, jocuri)</label><input id="dz-ec" type="range" min="0" max="6" step="0.5" value="2"><b id="dz-ec-v"></b></div>
+   </div>
+   <div class="fig-wrap fig"><svg viewBox="0 0 260 260" role="img" aria-label="Programul zilei" style="max-width:260px"><g id="dz-pie"></g><circle cx="130" cy="130" r="48" fill="var(--paper)"/><text x="130" y="126" text-anchor="middle" font-size="22" font-weight="800" fill="var(--ink)">24 h</text><text x="130" y="146" text-anchor="middle" font-size="12" fill="var(--ink)">într-o zi</text></svg></div>
+  </div>
+  <div class="map-info" id="dz-info" aria-live="polite"></div>
+  <details class="pd"><summary>✉️ Scrisoare către familie (tema din manual)</summary><p>Scrie o scrisoare în care prezinți: părerea ta despre programul zilnic al fiecăruia, punctele bune și cele mai puțin bune, schimbările pe care le propui. Apoi discută cu familia ta. Recomandările de aici sunt <b>generale</b>: un medic sau învățătorul pot adapta sfatul pentru tine.</p></details>
+ </div>
+</section>
+
+<!-- 5 APA -->
+<section class="slide" aria-label="Apa și vitaminele">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Cercetare · apă, vitamine, soare</span>
+  <h2>Apa și vitaminele</h2>
+  <h3>Câte pahare de apă bei într-o zi?</h3>
+  <p>Apasă pe pahare (un pahar de aproximativ 200 ml).</p>
+  <div class="gl" id="wt-g"></div>
+  <div class="map-info" id="wt-info" aria-live="polite"></div>
+  <h3 style="margin-top:14px">Vitaminele din alimente</h3>
+  <div class="minbtns" id="vt-btns"></div>
+  <div class="box" id="vt-info" aria-live="polite"></div>
+  <div class="tip y">☀️ <b>Vitamina D</b> se produce în piele când stai la lumina soarelui, fără să te arzi: de aceea e bine să te joci afară. Fără ea, oasele sunt mai puțin rezistente.</div>
+ </div>
+</section>
+
+<!-- 6 MENIUL -->
+<section class="slide" aria-label="Meniul clasei">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Proiect · Meniul clasei voastre</span>
+  <h2>Ce, Cât, Cum mâncăm?</h2>
+  <p>Fiecare echipă pregătește un meniu: micul dejun, masa de prânz sau cea de seară. Completează întrebările (nu se salvează nimic).</p>
+  <div class="mn">
+   <div class="box"><h3>🥣 Ce mâncăm?</h3><label for="mn-1">Mic dejun</label><input id="mn-1" value="Ovăz cu lapte și fructe"><label for="mn-2">Prânz</label><input id="mn-2" value="Ciorbă, pui cu legume, un măr"><label for="mn-3">Seară</label><input id="mn-3" value="Salată, brânză, o felie de pâine"></div>
+   <div class="box"><h3>⚖️ Cât mâncăm?</h3><label for="mn-4">Porție</label><input id="mn-4" value="Cât ne ajunge, fără să rămânem flămânzi sau prea sătui"><label for="mn-5">Gustări</label><input id="mn-5" value="Un fruct, nuci sau iaurt"></div>
+   <div class="box"><h3>🍽️ Cum mâncăm?</h3><label for="mn-6">Obiceiuri</label><input id="mn-6" value="La masă, împreună, fără ecrane, mestecând încet"><label for="mn-7">Igienă</label><input id="mn-7" value="Ne spălăm pe mâini înainte de masă"></div>
+  </div>
+  <div class="box" id="mn-out" style="border-color:var(--yellow)"></div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Dulciuri la școală: da sau nu?</h2>
+  <p>Unele școli au interzis dulciurile și băuturile cu zahăr în cantină și în automate. Altele le permit. Ce ar trebui să facă școala ta?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="nu">Să fie limitate la școală</button>
+   <button type="button" aria-pressed="false" data-k="da">Fiecare să aleagă singur</button>
+   <button type="button" aria-pressed="false" data-k="amb">Alimente sănătoase, cu dulciuri rare</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, nu comentăm greutatea sau obiceiurile colegilor, folosim „eu cred că... pentru că...”. La final, propunem un meniu de gustări pentru clasa noastră.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Istorie ↔ Geografie ↔ Matematică ↔ Română ↔ Civică ↔ Ed. fizică</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Istorie: Hipocrate, Olimpia și „minte sănătoasă”</summary><p>Hipocrate, „părintele medicinei”, spunea că hrana și mișcarea ne țin sănătoși (istorie, lecția 1, unitatea 2). La Jocurile Olimpice din Antichitate, sportul era o cinstire a corpului. Proverbul „Minte sănătoasă în corp sănătos” vine din latină („mens sana in corpore sano”).</p></details>
+  <details class="pd"><summary>Geografie: ce cresc câmpiile, dealurile, apele</summary><p>Alimentele vin din locuri diferite: cereale și legume din câmpii, fructe și struguri de la deal, pește din râuri și din mare, lapte și brânză din zonele de munte și de deal. Relieful influențează ce mâncăm.</p></details>
+  <details class="pd"><summary>Matematică: adunări, procente, ore</summary><p>Programul zilei însumează 24 de ore. Dacă somnul ia 10 h și școala 5 h, au trecut 15 h. Câte ore rămân? Calculează ce parte din zi e somnul: 10 : 24 ≈ 42%.</p></details>
+  <details class="pd"><summary>Română: proverbe și ghicitori</summary><p>Explică proverbele: „Minte sănătoasă în corp sănătos” și „Un măr pe zi ține medicul departe”. Ghicitoarea din manual: „Tortul, untul, fripturica, laptele și sălățica stau frumos în frig și ger, pitulate-n...” Răspuns: <b>frigider</b>.</p></details>
+  <details class="pd"><summary>Educație civică: responsabilitate și grijă</summary><p>Sănătatea ta e și responsabilitatea ta: te speli pe mâini, te odihnești, faci mișcare. Dar ai nevoie și de solidaritate: familia te ajută, tu îi ajuți pe ei. Poți invita un coleg la joacă afară.</p></details>
+  <details class="pd"><summary>Educație fizică: mișcare pentru oase și mușchi</summary><p>Alergatul, săritul, înotul, jocurile în aer liber antrenează mușchii și întăresc oasele. Alege o activitate pe care o faci cu plăcere și încearcă să o faci zilnic.</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--green)"><span class="emo">🍎</span><p>Hrana se transformă în <b>energie</b>. Un regim cu fructe, legume, lactate, pește și carne întărește <b>imunitatea</b>.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">🍬</span><p>Prea multe <b>grăsimi și dulciuri</b> ne obosesc organismul și îngreunează lupta cu microbii.</p></div>
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🏃</span><p><b>Mișcarea în aer liber</b> antrenează mușchii și întărește oasele; apa și somnul ajută creierul.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> recapitularea și evaluarea Unității 3, cu testul final.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L7'],d:'Alimentație',q:'În ce se transformă hrana pe care o consumăm?',o:['În energie pentru toate organele','În aer','În apă','În nimic'],a:0,h:'Studiu.',e:'În energia de care toate organele au nevoie pentru o bună funcționare.'},
+   {t:'mcq',tags:['U3 L7'],d:'Creier',q:'Care este cel mai „înfometat” organ al corpului?',o:['Creierul','Piciorul','Ficatul','Pielea'],a:0,h:'Folosește multă energie.',e:'Creierul. O alimentație bogată în vitamine îl ajută să se concentreze.'},
+   {t:'mcq',tags:['U3 L7'],d:'Apa',q:'Cât din creierul nostru e format din apă?',o:['Aproape trei sferturi','Un sfert','Deloc','Jumătate din jumătate'],a:0,h:'Observare, punctul 4.',e:'Aproape trei sferturi. Lipsa apei afectează memoria și puterea de concentrare.'},
+   {t:'mcq',tags:['U3 L7'],d:'Vitamina D',q:'Cum se produce vitamina D în corp?',o:['În prezența razelor solare','În frigider','Din apă','Din zahăr'],a:0,h:'Teme de gândire, b.',e:'În prezența razelor solare. Fără ea, oasele sunt mai puțin rezistente.'},
+   {t:'sort',tags:['U3 L7'],d:'Piramida',q:'Sortează alimentele: de mâncat des sau rar?',items:[['Legume și fructe','s'],['Prăjituri cu cremă','n'],['Pâine integrală','s'],['Chipsuri','n'],['Lactate (iaurt)','s'],['Băuturi cu zahăr','n']],labels:{s:'Des, în cantități potrivite',n:'Rar, în cantități mici'},h:'Baza piramidei vs vârful ei.',e:'Des: legume și fructe, pâine, lactate. Rar: dulciuri, chipsuri, băuturi cu zahăr.'},
+   {t:'mcq',tags:['U3 L7'],d:'Piramida',q:'Ce se află în vârful piramidei alimentelor?',o:['Grăsimile și dulciurile, în cantități mici','Cerealele, în cantități mari','Legumele și fructele','Apa'],a:0,h:'Se mănâncă rar.',e:'Grăsimile și dulciurile. Se mănâncă rar și puțin.'},
+   {t:'mcq',tags:['U3 L7'],d:'Efectele',q:'Ce poate provoca consumul exagerat de grăsimi și dulciuri?',o:['Oboseală și o luptă mai grea cu microbii și bolile','Mai multă energie constantă','Oase mai tari','Nimic'],a:0,h:'Studiu.',e:'Obosește organismul și îi îngreunează lupta cu microbii și bolile.'},
+   {t:'mcq',tags:['U3 L7'],d:'Mișcare',q:'Cum ajută mișcarea în aer liber corpul?',o:['Antrenează mușchii și întărește oasele','Nu ajută','Face oasele fragile','Ne face doar obosiți'],a:0,h:'Studiu.',e:'Ne antrenează mușchii, ne întărește oasele și ne face să ne simțim bine, sănătoși și veseli.'},
+   {t:'mcq',tags:['U3 L7'],d:'Proverb',q:'Ce înseamnă „Minte sănătoasă în corp sănătos”?',o:['Gândirea e mai bună dacă și corpul e sănătos și invers','Corpul nu contează','Doar mintea contează','Că doar sportivii învață'],a:0,h:'Mens sana in corpore sano.',e:'Mintea și corpul se ajută reciproc: un corp îngrijit, o minte limpede.'},
+   {t:'mcq',tags:['U3 L7'],d:'Ghicitoare',q:'„Tortul, untul, fripturica, laptele și sălățica stau frumos în frig și ger, pitulate-n...” Care e răspunsul?',o:['Frigider','Dulap','Cuptor','Sertar'],a:0,h:'Aici stă mâncarea la rece.',e:'Frigider, unde alimentele se păstrează la rece, ca să nu se strice.'},
+   {t:'num',u:'h',tags:['U3 L7','Matematică'],d:'Matematică',q:'Somn 10 h, școală 5 h, teme 2 h, mișcare 1 h, ecrane 2 h. Câte ore rămân din 24 pentru alte activități?',a:4,h:'Adună cele cinci (20) și scade din 24.',e:'24 − 20 = 4 h. Se adună totul la 24.'},
+   {t:'mcq',tags:['U3 L7','Istorie'],d:'Istorie',q:'Cine a fost Hipocrate?',o:['Un medic grec, „părintele medicinei”','Un domn al Moldovei','Un rege dac','Un explorator'],a:0,h:'Lecția 1 de istorie.',e:'Un medic grec din Antichitate, numit „părintele medicinei”.'},
+   {t:'mcq',tags:['U3 L7','Geografie'],d:'Geografie',q:'Ce aliment provine, de obicei, din râuri sau din mare?',o:['Peștele','Grâul','Fasolea','Mărul'],a:0,h:'Ape.',e:'Peștele. Cerealele vin din câmpii, fructele de la deal.'},
+   {t:'mcq',tags:['U3 L7','Civică'],d:'Civică',q:'Cine e responsabil pentru sănătatea ta?',o:['Tu și familia ta, împreună, cu sprijinul medicului și al școlii','Doar medicul','Nimeni','Doar profesorul'],a:0,h:'Responsabilitate și solidaritate.',e:'Tu (spălat pe mâini, odihnă, mișcare) și cei din jur, care te sprijină.'},
+   {t:'mcq',tags:['U3 L7'],d:'Gândire',q:'De ce nu e bine să stai tot timpul în fața ecranului?',o:['Pentru că nu te miști, nu dormi destul și îți obosești ochii','Pentru că ecranul se strică','Pentru că nu e voie','Pentru că devii mai înalt'],a:0,h:'Echilibru.',e:'Mișcarea și somnul sunt necesare; ecranul prea mult ia din timpul lor și obosește ochii.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function E(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  /* piramida */
+  var FOODS=[['🍞 Pâine',1],['🍚 Orez',1],['🍝 Paste',1],['🥦 Broccoli',2],['🍎 Măr',2],['🥕 Morcov',2],['🥛 Lapte',3],['🧀 Brânză',3],['🥚 Ou',4],['🐟 Pește',4],['🍗 Carne',4],['🫘 Fasole',4],['🍬 Bomboane',5],['🍰 Tort',5],['🍟 Cartofi prăjiți',5],['🧈 Unt',5]];
+  var TIERS=[[5,'Vârf: grăsimi și dulciuri, rar','t5'],[4,'Carne, pește, ouă, leguminoase','t4'],[3,'Lactate (lapte, brânză, iaurt)','t3'],[2,'Legume și fructe','t2'],[1,'Bază: cereale și derivate','t1']];
+  var place={},selF=null,fe=document.getElementById('py-foods'),te=document.getElementById('py-tiers');
+  function pyDraw(){fe.innerHTML='';FOODS.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',selF===i?'true':'false');b.textContent=f[0];if(place[i]!==undefined)b.disabled=true;b.onclick=function(){selF=i;pyDraw();document.getElementById('py-info').innerHTML='Ai ales <b>'+f[0]+'</b>. Apasă pe etajul potrivit.';};fe.appendChild(b);});
+    te.innerHTML='';TIERS.forEach(function(t){var b=document.createElement('button');b.type='button';b.className=t[2];var items=FOODS.map(function(f,i){return place[i]===t[0]?'<span class="it" data-i="'+i+'">'+f[0]+'</span>':'';}).join('');b.innerHTML='<b>'+t[1]+'</b>'+items;
+      b.onclick=function(){if(selF===null)return;place[selF]=t[0];selF=null;pyDraw();document.getElementById('py-info').textContent='Pus. Alege alt aliment sau apasă „Verifică”.';};te.appendChild(b);});}
+  pyDraw();
+  document.getElementById('py-c').onclick=function(){var ok=0,tot=0,bad=[];FOODS.forEach(function(f,i){if(place[i]===undefined)return;tot++;if(place[i]===f[1])ok++;else bad.push(f[0]+' → etajul corect: '+TIERS.filter(function(t){return t[0]===f[1];})[0][1].split(':')[0]);});
+    te.querySelectorAll('.it').forEach(function(s){var i=+s.getAttribute('data-i');s.classList.add(place[i]===FOODS[i][1]?'ok':'no');});
+    document.getElementById('py-info').innerHTML=tot?('Ai pus '+tot+' alimente; corecte: <b>'+ok+'</b>.'+(bad.length?'<br>De corectat: '+bad.join('; ')+'.':' 🏆 Toate sunt la locul lor!')):'Pune mai întâi câteva alimente.';};
+  document.getElementById('py-r').onclick=function(){place={};selF=null;pyDraw();document.getElementById('py-info').textContent='Alege un aliment.';};
+  /* ziua */
+  var ID=[['so','Somn','#6B4BC4'],['sc','Școală','#2F6FD6'],['te','Teme și citit','#2E9D52'],['mi','Mișcare','#E39A4A'],['ec','Ecrane','#E2433A']];
+  function dz(){var v={},sum=0;ID.forEach(function(r){v[r[0]]=+document.getElementById('dz-'+r[0]).value;document.getElementById('dz-'+r[0]+'-v').textContent=v[r[0]].toLocaleString('ro-RO')+' h';sum+=v[r[0]];});
+    var other=24-sum,over=other<0,pie=document.getElementById('dz-pie');pie.innerHTML='';var ang=-Math.PI/2,items=ID.map(function(r){return [r[1],v[r[0]],r[2]];});if(!over)items.push(['Alte activități',other,'#BBB']);
+    var tot=items.reduce(function(a,x){return a+x[1];},0);items.forEach(function(x){if(x[1]<=0)return;var a2=ang+(x[1]/tot)*Math.PI*2,large=(a2-ang)>Math.PI?1:0,R=110,cx=130,cy=130;E('path',{d:'M'+cx+' '+cy+' L'+(cx+R*Math.cos(ang))+' '+(cy+R*Math.sin(ang))+' A'+R+' '+R+' 0 '+large+' 1 '+(cx+R*Math.cos(a2))+' '+(cy+R*Math.sin(a2))+'Z',fill:x[2],stroke:'#fff','stroke-width':2},pie);ang=a2;});
+    var tips=[];if(over)tips.push('⚠️ Ai trecut de 24 de ore! Scade din una dintre activități.');else tips.push('Pentru alte activități (mese, drum, joacă în casă) rămân <b>'+other.toLocaleString('ro-RO')+' h</b>.');
+    tips.push(v.so>=9?'😴 Somn: '+v.so.toLocaleString('ro-RO')+' h, în intervalul recomandat în general copiilor de școală mică (aproximativ 9–12 h).':'😴 Somnul de '+v.so.toLocaleString('ro-RO')+' h e mai puțin decât recomandă în general specialiștii pentru copii (aproximativ 9–12 h).');
+    tips.push(v.mi>=1?'🏃 Mișcare: '+v.mi.toLocaleString('ro-RO')+' h, cel puțin cât recomandă OMS pentru copii (aproximativ o oră pe zi).':'🏃 Încearcă să te miști cel puțin o oră pe zi (alergat, joacă, sport).');
+    tips.push(v.ec<=2?'📱 Ecrane: '+v.ec.toLocaleString('ro-RO')+' h, în limita sfaturilor obișnuite (aproximativ cel mult 2 h de timp liber).':'📱 Ecrane: '+v.ec.toLocaleString('ro-RO')+' h, mai mult decât se recomandă de obicei (aproximativ cel mult 2 h de timp liber).');
+    document.getElementById('dz-info').innerHTML=tips.join('<br>');}
+  ID.forEach(function(r){document.getElementById('dz-'+r[0]).oninput=dz;});dz();
+  /* apa */
+  var wg=document.getElementById('wt-g');function wt(){var n=wg.querySelectorAll('[aria-pressed="true"]').length,l=n*0.2;document.getElementById('wt-info').innerHTML='💧 Ai bifat <b>'+n+'</b> pahare, adică aproximativ <b>'+l.toLocaleString('ro-RO',{maximumFractionDigits:1})+' litri</b>. '+(n>=6?'Foarte bine! Copiii au nevoie, în general, de aproximativ 1,2–1,5 litri de lichide pe zi (și de mai mult când e cald sau faci sport).':'Încearcă să bei apă regulat pe parcursul zilei, nu doar când ți-e sete.');}
+  for(var i=0;i<8;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Pahar '+(i+1));b.textContent='🥛';b.onclick=(function(b){return function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');wt();};})(b);wg.appendChild(b);}wt();
+  var VT=[['Vitamina A','Bună pentru vedere și piele. În morcovi, dovleac, ouă, ficat.'],['Vitamina C','Ajută imunitatea. În portocale, lămâi, ardei, kiwi, varză.'],['Vitamina D','Întărește oasele. O produce pielea la soare; mai e în pește gras și ouă.'],['Calciu (mineral)','Oase și dinți puternici. În lapte, brânză, iaurt.'],['Fibre','Ajută digestia. În cereale integrale, legume și fructe.']];
+  var vb2=document.getElementById('vt-btns'),vi=document.getElementById('vt-info');
+  VT.forEach(function(v){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=v[0];b.onclick=function(){vb2.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vi.innerHTML='<h3 style="margin-top:0">'+v[0]+'</h3><p style="margin:0">'+v[1]+'</p>';};vb2.appendChild(b);});vb2.firstChild.click();
+  /* meniu */
+  function mn(){var g=function(i){return (document.getElementById('mn-'+i).value||'...').replace(/</g,'&lt;');};document.getElementById('mn-out').innerHTML='<h3 style="margin-top:0">📋 Meniul echipei</h3><p><b>Ce:</b> mic dejun — '+g(1)+'; prânz — '+g(2)+'; seară — '+g(3)+'.<br><b>Cât:</b> '+g(4)+'. Gustări: '+g(5)+'.<br><b>Cum:</b> '+g(6)+'. '+g(7)+'.</p>';}
+  for(var i=1;i<=7;i++)document.getElementById('mn-'+i).oninput=mn;mn();
+  /* linia valorică */
+  var ARG={
+   nu:'<b>Argumente „să fie limitate”:</b><br>• Zahărul în exces strică dinții și poate duce la îngrășare.<br>• Dacă dulciurile sunt la îndemână, e greu să alegi altceva.<br>• Școala ar trebui să dea un exemplu bun.',
+   da:'<b>Argumente „fiecare să aleagă”:</b><br>• Copiii învață să aleagă dacă au libertate, cu sfaturi.<br>• A interzice poate face dulciurile și mai dorite.<br>• Familia decide ce mănâncă copilul.',
+   amb:'<b>Argumente „alimente sănătoase, cu dulciuri rare”:</b><br>• Gustări bune (fructe, iaurt, nuci) disponibile și atractive.<br>• Dulciuri doar la ocazii speciale, nu în fiecare zi.<br>• Educație: cum citim etichetele, ce înseamnă „prea mult zahăr”.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

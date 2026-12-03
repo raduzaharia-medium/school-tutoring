@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medii de viață – pajiștea</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.sel button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.3em .8em;cursor:pointer}
+.sel button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.nd{cursor:pointer}
+.nd:focus{outline:3px solid var(--blue);outline-offset:2px}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.tblwrap table{width:100%;border-collapse:collapse}
+.tblwrap th,.tblwrap td{border:2px solid var(--line);padding:.4em .6em;text-align:left;vertical-align:top}
+.tblwrap th{background:var(--tint-yellow)}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 2 · manual pp. 40–41</p>
+   <h1>Medii de viață – pajiștea</h1>
+   <p class="lead">Iarbă deasă, flori de culori vii, ciocârlii, iepuri și capre-negre. Cine trăiește în pajiște, ce mănâncă și cum rezistă vântului, secetei sau frigului?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#CFE8FF"/>
+   <circle cx="170" cy="46" r="14" fill="#F6C431"/>
+   <path d="M10 170 q60 -40 110 -10 t90 -10 V210 H10Z" fill="#6FBF73"/>
+   <g stroke="#2E9D52" stroke-width="3" stroke-linecap="round"><path d="M40 190 v-24 M60 192 v-20 M80 188 v-22 M140 192 v-24 M160 190 v-20 M180 192 v-22"/></g>
+   <g><circle cx="40" cy="162" r="6" fill="#E2433A"/><circle cx="80" cy="164" r="6" fill="#F6C431"/><circle cx="140" cy="160" r="6" fill="#8E4A82"/><circle cx="180" cy="162" r="6" fill="#fff" stroke="#999"/></g>
+   <text x="110" y="110" text-anchor="middle" font-size="26">🐇</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce este o pajiște?</h2>
+  <div class="box" style="border-color:var(--yellow)"><p style="margin:0">„pajiște, pajiști: loc acoperit cu iarbă (măruntă și deasă), folosită ca nutreț sau pentru pășunat.” <b>DEX</b></p></div>
+  <div class="grid g3" style="margin-top:12px">
+   <div class="box"><span class="emo">🌾</span><h3>La câmpie</h3><p>Pajiști întinse, fără copaci: <b>pajiști de stepă</b>.</p></div>
+   <div class="box"><span class="emo">🏞️</span><h3>La deal</h3><p>Poieni și coline cu iarbă, între păduri.</p></div>
+   <div class="box"><span class="emo">🏔️</span><h3>La munte</h3><p>Pajiști la înălțimi mari: <b>pajiști de munte</b>.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: cine trăiește în pajiști și cum se deosebesc pajiștile de câmpie de cele de munte?</div>
+  <div class="tip y" style="margin-top:12px">🔬 <b>Teme de gândire:</b> pajiștea e un mediu de viață la munte, la deal și la câmpie. Din cauza omului, pajiștile naturale sunt tot mai puține, iar plante și animale, ca floarea-de-colț și capra-neagră, sunt amenințate.</div>
+ </div>
+</section>
+
+<!-- 3 SCENA -->
+<section class="slide" aria-label="Pajiștea de stepă și de munte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Studiu · două feluri de pajiști</span>
+  <h2>Stepă sau munte?</h2>
+  <p>Alege tipul de pajiște. Apasă pe plante și animale ca să afli cum trăiesc.</p>
+  <div class="sel" id="pj-sel"><button type="button" aria-pressed="true" data-k="st">🌾 Pajiște de stepă</button><button type="button" aria-pressed="false" data-k="mu">🏔️ Pajiște de munte</button></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 280" role="img" aria-label="Scenă de pajiște" id="pj-svg"></svg></div>
+  <div class="map-info" id="pj-info" aria-live="polite">Apasă pe o viețuitoare.</div>
+ </div>
+</section>
+
+<!-- 4 ALTITUDINE -->
+<section class="slide" aria-label="Altitudine și clima pajiștii">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Studiu · de ce arată altfel?</span>
+  <h2>De la câmpie la 2 500 m</h2>
+  <p>Pajiștile de stepă sunt la <b>câmpie și în regiunile joase</b>. Pajiștile de munte sunt la <b>1 800–2 500 m</b>. Mută glisorul ca să vezi ce se schimbă cu înălțimea.</p>
+  <div class="ctrl"><span style="font-weight:800">⬇ 0 m</span><input id="al-a" type="range" min="0" max="2500" step="50" value="100" aria-label="Altitudinea"><span style="font-weight:800">⬆ 2 500 m</span></div>
+  <div class="fig-wrap"><div id="al-bar"></div></div>
+  <div class="map-info" id="al-info" aria-live="polite"></div>
+  <div class="tblwrap scroll" style="margin-top:10px"><table>
+   <tr><th></th><th>Pajiște de stepă</th><th>Pajiște de munte</th></tr>
+   <tr><td><b>Temperatura</b></td><td>mai ridicată, iubitoare de căldură</td><td>scăzută, cu vânturi puternice</td></tr>
+   <tr><td><b>Plante</b></td><td>lucernă, trifoi, cicoare; rezistente la secetă</td><td>floarea-de-colț, garofița-de-munte, brândușe; talie mică, flori viu colorate</td></tr>
+   <tr><td><b>Animale</b></td><td>prepeliță, ciocârlie, uliu, potârniche, popândău, iepure</td><td>capra-neagră, acvilă-de-munte, viperă, vultur, șopârlă; culori închise</td></tr>
+   <tr><td><b>Copaci</b></td><td>în general lipsesc</td><td>lipsesc la altitudini mari</td></tr>
+  </table></div>
+ </div>
+</section>
+
+<!-- 5 SOLUL -->
+<section class="slide" aria-label="Solul pajiștii">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Studiu · sub iarbă</span>
+  <h2>Ce se întâmplă în sol?</h2>
+  <p>Solul unei pajiști este <b>afânat</b> și <b>bogat în substanțe minerale</b>. Aici trăiesc multe viețuitoare mici. Apasă pe straturi.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 280" role="img" aria-label="Secțiune prin sol">
+   <rect x="2" y="2" width="516" height="276" rx="10" fill="#CFE8FF"/>
+   <g class="nd" id="so-a" tabindex="0" role="button" aria-label="Iarbă"><rect x="2" y="60" width="516" height="40" fill="#6FBF73"/><g stroke="#2E9D52" stroke-width="4" stroke-linecap="round"><path d="M30 60 v-30 M60 60 v-24 M90 60 v-32 M150 60 v-28 M210 60 v-30 M280 60 v-26 M360 60 v-30 M420 60 v-24 M480 60 v-30"/></g><text x="10" y="88" font-size="13" font-weight="800" fill="#1b4d2a">iarbă și flori</text></g>
+   <g class="nd" id="so-b" tabindex="0" role="button" aria-label="Sol cu humus"><rect x="2" y="100" width="516" height="60" fill="#5A3A22"/><text x="10" y="134" font-size="13" font-weight="800" fill="#fff">humus (rămășițe de plante)</text><text x="380" y="124" font-size="20">🍄</text><text x="450" y="140" font-size="20">🦠</text></g>
+   <g class="nd" id="so-c" tabindex="0" role="button" aria-label="Sol afânat cu râme"><rect x="2" y="160" width="516" height="120" fill="#8A5A2B"/><path d="M70 200 q20 -20 40 0 t40 0" fill="none" stroke="#E9A0A0" stroke-width="8" stroke-linecap="round"/><path d="M300 230 q20 -20 40 0 t40 0" fill="none" stroke="#E9A0A0" stroke-width="8" stroke-linecap="round"/><text x="10" y="262" font-size="13" font-weight="800" fill="#fff">sol afânat, cu substanțe minerale</text></g>
+  </svg></div>
+  <div class="map-info" id="so-info" aria-live="polite">Apasă pe un strat.</div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>În sol se găsesc bacterii, ciuperci, alge, râme.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Râmele și ciupercile sunt <b>descompunători</b>: transformă frunzele și organismele moarte în hrană pentru plante. Fără ei, pajiștea ar fi acoperită de resturi, iar solul ar fi sărac.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 RETEA -->
+<section class="slide" aria-label="Cine pe cine mănâncă">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Aplicare · relații de hrănire</span>
+  <h2>Cine pe cine mănâncă în pajiște?</h2>
+  <p>Săgețile arată „cine este mâncat de cine”. Apasă pe o viețuitoare: vezi ce <b>mănâncă</b> și de cine e <b>mâncată</b>.</p>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 320" role="img" aria-label="Rețea trofică de pajiște" id="wb-svg"></svg></div>
+  <div class="map-info" id="wb-info" aria-live="polite">Apasă pe un nod.</div>
+  <div class="tip y">🧠 <b>Provocare:</b> cum s-ar schimba rețeaua dacă am scoate toate prepelițele? Cine ar avea mai puțină hrană? Cine ar avea mai multă?</div>
+ </div>
+</section>
+
+<!-- 7 AMENINTARI -->
+<section class="slide" aria-label="Amenințări și protejare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Aplicare · activități ale omului</span>
+  <h2>Ce amenință pajiștile?</h2>
+  <p>Apasă pe o activitate ca să vezi cum poate afecta viețuitoarele din pajiști.</p>
+  <div class="minbtns" id="am-btns"></div>
+  <div class="box" id="am-info" aria-live="polite"></div>
+  <div class="tip y">🌼 <b>Floarea-de-colț</b> și <b>capra-neagră</b> sunt specii ocrotite. Nu culege flori de munte și nu deranja animalele sălbatice. Informează-te ce arii protejate sunt în județul tău.</div>
+ </div>
+</section>
+
+<!-- 8 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Pășunat și cosit sau pajiște lăsată în pace?</h2>
+  <p>Oamenii folosesc pajiștile: pășunează oi și vaci și coșesc fânul. Un pășunat moderat și cositul pot păstra pajiștea deschisă, dar prea mult pășunat o strică. Ce părere ai: lăsăm pajiștea în pace sau o folosim cu grijă?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="pace">O lăsăm complet în pace</button>
+   <button type="button" aria-pressed="false" data-k="folosim">O folosim cu grijă</button>
+   <button type="button" aria-pressed="false" data-k="ind">Încă nu m-am hotărât</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, respectăm și părerea celor care trăiesc din păstorit, folosim „eu cred că... pentru că...”. La final, formulăm o regulă pentru folosirea pajiștilor.</div>
+ </div>
+</section>
+
+<!-- 9 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Geografie ↔ Matematică ↔ Istorie ↔ Română ↔ Civică ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Geografie: altitudine, relief, vegetație</summary><p>La geografie (lecția 6) ai învățat că vegetația se schimbă cu înălțimea: pajiști alpine, păduri, câmpii. Pajiștea de stepă e în câmpie (sub 300 m), cea de munte e la peste 1 800 m. Temperatura scade cu aproximativ 0,6 °C la fiecare 100 m.</p></details>
+  <details class="pd"><summary>Matematică: temperatura la altitudine</summary><p>Dacă la 100 m sunt 20 °C, la 2 000 m temperatura scade cu 19 × 0,6 ≈ 11 °C: aproximativ 9 °C. Poți calcula diferența de temperatură dintre stepă și pajiștea de munte.</p></details>
+  <details class="pd"><summary>Istorie: păstoritul</summary><p>Păstoritul e una dintre cele mai vechi ocupații. Dacii creșteau animale (lecția 2, istorie, unitatea 2), iar pajiștile de munte erau pășuni pentru turme. Și azi ciobanii urcă la munte vara.</p></details>
+  <details class="pd"><summary>Română: ghicitori și legende</summary><p>Caută legende despre floarea-de-colț. Scrie o ghicitoare despre o plantă sau un animal din pajiște, după modelul: „Cine e? ... ”. Citește ghicitoarea colegilor.</p></details>
+  <details class="pd"><summary>Educație civică: protejarea naturii</summary><p>Plantele ocrotite sunt „monumente ale naturii”. A le culege sau a le strica înseamnă a încălca regulile. Ai dreptul la un mediu curat, dar ai și datoria să-l protejezi.</p></details>
+  <details class="pd"><summary>Artă: covorul de flori</summary><p>Desenează o pajiște de munte cu flori de culori vii, apoi o pajiște de stepă. Folosește culorile ca să arăți diferența dintre cele două. Ce culori alegi pentru animale?</p></details>
+ </div>
+</section>
+
+<!-- 10 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 11 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--green)"><span class="emo">🌾</span><p><b>Pajiștile de stepă</b> sunt la câmpie și în regiuni joase, fără păduri; plantele iubesc căldura și rezistă la secetă.</p></div>
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🏔️</span><p><b>Pajiștile de munte</b> sunt la 1 800–2 500 m: frig, vânt, plante mici cu flori viu colorate, animale cu culori închise.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">🛡️</span><p>Omul poate amenința pajiștile. Plantele și animalele ocrotite trebuie <b>protejate</b>.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Lecția 3, „Medii de viață – pădurea”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L2'],d:'Vocabular',q:'Ce este o pajiște?',o:['Un loc acoperit cu iarbă măruntă și deasă, folosit ca nutreț sau pășunat','O pădure deasă','O apă curgătoare','Un deșert'],a:0,h:'Citește definiția din DEX.',e:'Un loc acoperit cu iarbă măruntă și deasă, folosit ca nutreț sau pentru pășunat.'},
+   {t:'mcq',tags:['U3 L2'],d:'Completare',q:'Pajiștile specifice câmpiilor și regiunilor joase se numesc pajiști de...',o:['Stepă','Munte','Pădure','Mlaștină'],a:0,h:'Prima din cele două.',e:'Pajiști de stepă.'},
+   {t:'mcq',tags:['U3 L2'],d:'Completare',q:'Pajiștile de stepă sunt, în general, lipsite de...',o:['Păduri','Iarbă','Insecte','Soare'],a:0,h:'Nu au copaci.',e:'De păduri.'},
+   {t:'mcq',tags:['U3 L2'],d:'Altitudine',q:'La ce înălțimi se întâlnesc pajiștile de munte?',o:['Între 1 800 și 2 500 m','Între 0 și 100 m','Între 300 și 500 m','Sub 50 m'],a:0,h:'Sus de tot.',e:'Între 1 800 și 2 500 m.'},
+   {t:'mcq',tags:['U3 L2'],d:'Adaptare',q:'De ce au flori viu colorate plantele de pe pajiștile de munte?',o:['Din cauza luminii puternice','Din cauza ploii','Din cauza copacilor','Din cauza animalelor'],a:0,h:'Lumina la înălțime.',e:'Din cauza luminii puternice. Plantele sunt și de talie mică, din cauza frigului și vântului.'},
+   {t:'mcq',tags:['U3 L2'],d:'Adaptare',q:'De ce au animalele de munte, de obicei, culori închise?',o:['Ca să capteze razele solare și să se încălzească','Ca să se ascundă de oameni','Din întâmplare','Ca să fie mai grele'],a:0,h:'Temperaturile sunt scăzute.',e:'Culorile închise captează razele solare, deci ajută animalele să se încălzească într-un mediu rece.'},
+   {t:'sort',tags:['U3 L2'],d:'Stepă sau munte?',q:'Sortează viețuitoarele: pajiște de stepă sau de munte?',items:[['Prepelița','s'],['Capra-neagră','n'],['Ciocârlia','s'],['Floarea-de-colț','n'],['Iepurele','s'],['Acvila-de-munte','n']],labels:{s:'Pajiște de stepă',n:'Pajiște de munte'},h:'Câmpie sau înălțimi?',e:'Stepă: prepeliță, ciocârlie, iepure. Munte: capră-neagră, floarea-de-colț, acvila-de-munte.'},
+   {t:'sort',tags:['U3 L2'],d:'Plante',q:'Sortează plantele: stepă sau munte?',items:[['Lucerna','s'],['Garofița-de-munte','n'],['Trifoiul','s'],['Brândușele','n'],['Cicoarea','s'],['Floarea-de-colț','n']],labels:{s:'Pajiște de stepă',n:'Pajiște de munte'},h:'Culese de câmpie sau de munte.',e:'Stepă: lucernă, trifoi, cicoare. Munte: garofița-de-munte, brândușe, floarea-de-colț.'},
+   {t:'mcq',tags:['U3 L2'],d:'Sol',q:'Ce găsim în solul unei pajiști?',o:['Bacterii, ciuperci, alge, râme','Doar nisip','Doar apă','Doar pietre'],a:0,h:'Viața din sol.',e:'Bacterii, ciuperci, alge și râme. Solul e afânat și bogat în substanțe minerale.'},
+   {t:'mcq',tags:['U3 L2'],d:'Relații',q:'Care e lanțul de hrănire corect?',o:['Iarbă → lăcustă → prepeliță → uliu','Uliu → prepeliță → lăcustă → iarbă','Prepeliță → iarbă → uliu','Lăcustă → uliu → iarbă'],a:0,h:'Săgeata arată cine e mâncat de cine.',e:'Iarbă → lăcustă → prepeliță → uliu. Fiecare e hrana celui din dreapta.'},
+   {t:'mcq',tags:['U3 L2'],d:'Gândire',q:'Cum poate fi o activitate a omului o amenințare pentru viețuitoarele pajiștii?',o:['Aratul pajiștilor și construcțiile le micșorează; culesul florilor ocrotite le pune în pericol','Plimbatul cu respect','Plantarea de flori','Cititul'],a:0,h:'Pajiștile sunt tot mai puține.',e:'Prin arat, construcții, supra-pășunat, cules de plante ocrotite, incendii.'},
+   {t:'mcq',tags:['U3 L2'],d:'Protejare',q:'Ce specii de munte sunt ocrotite și amenințate de dispariția pajiștilor?',o:['Floarea-de-colț și capra-neagră','Iepurele și șoarecele','Găina și rața','Câinele și pisica'],a:0,h:'Teme de gândire.',e:'Floarea-de-colț și capra-neagră.'},
+   {t:'num',u:'°C',tags:['U3 L2','Matematică'],d:'Matematică',q:'La 100 m e 20 °C. Temperatura scade cu 0,6 °C la fiecare 100 m. Câte grade sunt la 1 100 m? (10 × 0,6 = 6)',a:14,h:'20 − 6.',e:'14 °C. Cu înălțimea, temperatura scade.'},
+   {t:'mcq',tags:['U3 L2','Geografie'],d:'Geografie',q:'La geografie ai învățat că munții se reprezintă pe hartă cu culoarea...',o:['Maro','Verde','Galben','Albastru'],a:0,h:'Lecția 6, relief.',e:'Maro. Pajiștile de munte sunt la altitudini mari, unde pe hartă e maro.'},
+   {t:'mcq',tags:['U3 L2','Civică'],d:'Civică',q:'Ce ar trebui să faci dacă vezi o floare ocrotită în drumeție?',o:['Să o admiri și să nu o culegi','Să o smulgi pentru buchet','Să o calci','Să o duci acasă'],a:0,h:'Plante protejate.',e:'Să o admiri fără să o culegi. Plantele ocrotite sunt monumente ale naturii.'},
+   {t:'mcq',tags:['U3 L2','Istorie'],d:'Istorie',q:'Care dintre aceste ocupații ale dacilor e legată de pajiști?',o:['Creșterea animalelor','Scrierea de cărți','Construirea de nave','Comerțul cu mătase'],a:0,h:'Lecția 2 de istorie.',e:'Creșterea animalelor (păstoritul), care folosea pajiștile pentru pășunat.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function E(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  /* scena */
+  var SC={
+   st:{sky:'#CFE8FF',gr:'#8CD08F',hill:'#7FC27F',items:[['🌾','Lucernă',70,200,'Plantă de stepă, bună ca nutreț; rădăcini lungi, rezistentă la secetă.'],['☘️','Trifoi',150,230,'Plantă de stepă; hrană pentru iepuri și insecte; fixează azotul în sol.'],['🌼','Cicoare',240,205,'Floare albastră de stepă, rezistentă la secetă și vânt.'],['🐦','Prepeliță',330,215,'Pasăre mică de stepă; trăiește pe sol, mănâncă semințe și insecte.'],['🐇','Iepure',420,230,'Animal erbivor de stepă; mănâncă iarbă și trifoi; fuge repede de pradători.'],['🦅','Uliu',200,100,'Pasăre răpitoare: vânează șoareci, popândăi, păsări mici.'],['🐿️','Popândău',90,120,'Rozător de stepă; trăiește în galerii subterane și mănâncă semințe.'],['🎵','Ciocârlie',410,90,'Pasăre de câmp, cântă în zbor deasupra pajiștii.']],txt:'Pajiștea de stepă e la câmpie. Plantele iubesc căldura și rezistă la secetă; aproape nu sunt copaci.'},
+   mu:{sky:'#BFE3F7',gr:'#6FA86F',hill:'#7DB77D',items:[['🌼','Floarea-de-colț',70,220,'Plantă ocrotită, mică, cu aspect catifelat; crește pe stânci și pajiști alpine.'],['🌸','Garofița-de-munte',150,230,'Plantă de talie mică, cu flori viu colorate din cauza luminii puternice.'],['🌷','Brândușe',240,215,'Flori care apar primăvara, imediat ce se topește zăpada.'],['🐐','Capra-neagră',330,160,'Animal de munte, ocrotit; sare ușor pe stânci. Blana închisă îl ajută să se încălzească.'],['🦅','Acvila-de-munte',200,90,'Pasăre răpitoare de munte; plutește pe curenții de aer.'],['🐍','Vipera',420,230,'Reptilă care se încălzește la soare; trăiește în pajiști și stâncării.'],['🦎','Șopârla',100,140,'Reptilă mică care se ascunde printre pietre și se încălzește la soare.'],['🦅','Vulturul',400,90,'Pasăre mare, se hrănește cu animale moarte sau mici.']],txt:'Pajiștea de munte are frig, vânt puternic și lumină intensă. Plantele sunt mici, cu flori viu colorate.'}
+  };
+  var scK='st',ps=document.getElementById('pj-svg'),pi=document.getElementById('pj-info');
+  function scDraw(){ps.innerHTML='';var d=SC[scK];E('rect',{x:2,y:2,width:516,height:276,rx:10,fill:d.sky},ps);E('circle',{cx:450,cy:40,r:22,fill:'#F6C431'},ps);
+    E('path',{d:'M2 160 q120 -70 260 -20 t256 -30 V278 H2Z',fill:d.hill},ps);E('path',{d:'M2 210 q140 -30 260 0 t256 -10 V278 H2Z',fill:d.gr},ps);
+    if(scK==='mu'){E('path',{d:'M300 140 l50 -80 l40 40 l40 -50 l60 90Z',fill:'#8A7A66',opacity:.85},ps);}
+    d.items.forEach(function(it){var g=E('g',{'class':'nd',tabindex:0,role:'button','aria-label':it[1]},ps);var t=E('text',{x:it[2],y:it[3],'font-size':'34','text-anchor':'middle'},g);t.textContent=it[0];var l=E('text',{x:it[2],y:it[3]+18,'font-size':'11','font-weight':'800','text-anchor':'middle',fill:'#1a1a1a'},g);l.textContent=it[1];
+      var act=function(){pi.innerHTML='<b>'+it[1]+'</b> · '+it[4];};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});
+    pi.innerHTML=d.txt+' Apasă pe o viețuitoare.';}
+  document.querySelectorAll('#pj-sel button').forEach(function(b){b.onclick=function(){scK=b.getAttribute('data-k');document.querySelectorAll('#pj-sel button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});scDraw();};});scDraw();
+  /* altitudine */
+  function zone(a){return a<300?['Câmpie','pajiște de stepă: cald, vegetație iubitoare de căldură, aproape fără copaci']:a<1000?['Deal','poieni între păduri de foioase, pajiști de deal']:a<1800?['Munte, zona pădurilor de conifere','păduri de conifere, cu poieni; pajiștile apar mai sus']:['Munte înalt','pajiște de munte: frig, vânt, plante mici cu flori viu colorate'];}
+  function alSet(){var a=+document.getElementById('al-a').value,t=(20-(a-100)*.006).toFixed(1).replace('.',',');var z=zone(a);
+    Caiet.bare('al-bar',{items:[{label:'Altitudinea',value:a,text:a.toLocaleString('ro-RO')+' m',color:'#A9774A'},{label:'Temperatura (dacă la 100 m: 20 °C)',value:Math.max(0,20-(a-100)*.006),text:t+' °C',color:'#E2433A'}],max:2500,source:'calcul: −0,6 °C la fiecare 100 m (valori orientative)'});
+    document.getElementById('al-info').innerHTML='⛰️ <b>'+z[0]+'</b>: '+z[1]+'.';}
+  document.getElementById('al-a').oninput=alSet;alSet();
+  /* sol */
+  var SO={a:'<b>Iarba și florile</b> sunt producătorii: își fac hrana din lumină, apă și minerale. Rădăcinile lor țin solul.',b:'<b>Humusul</b> se formează din frunze, tulpini și organisme moarte, descompuse de ciuperci și bacterii. E bogat în hrană pentru plante.',c:'<b>Solul afânat</b> e străbătut de râme, care îl amestecă și lasă aer și apă să ajungă la rădăcini. Aici sunt și substanțe minerale.'};
+  ['a','b','c'].forEach(function(k){var g=document.getElementById('so-'+k),act=function(){document.getElementById('so-info').innerHTML=SO[k];};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});
+  /* rețea trofică */
+  var NODES=[['iarba','🌱','Iarbă și trifoi',70,260],['lacusta','🦗','Lăcustă',70,140],['iepure','🐇','Iepure',190,260],['melc','🐌','Melc',190,170],['prepelita','🐦','Prepeliță',260,60],['soparla','🦎','Șopârlă',350,180],['uliu','🦅','Uliu',440,60],['nevastuica','🦡','Nevăstuică',440,200],['vipera','🐍','Viperă',350,270]];
+  var EDG=[['iarba','lacusta'],['iarba','iepure'],['iarba','melc'],['lacusta','prepelita'],['lacusta','soparla'],['melc','prepelita'],['soparla','vipera'],['prepelita','uliu'],['prepelita','nevastuica'],['iepure','uliu'],['iepure','nevastuica'],['soparla','uliu']];
+  var wb=document.getElementById('wb-svg'),sel=null;
+  function nm(id){return NODES.filter(function(n){return n[0]===id;})[0];}
+  function wbDraw(){wb.innerHTML='';E('rect',{x:2,y:2,width:516,height:316,rx:10,fill:'var(--paper)',stroke:'var(--line)','stroke-width':2},wb);
+    var df=E('defs',{},wb);var mk=E('marker',{id:'ar',markerWidth:10,markerHeight:10,refX:8,refY:5,orient:'auto'},df);E('path',{d:'M0 0 L10 5 L0 10Z',fill:'#666'},mk);var mk2=E('marker',{id:'ar2',markerWidth:10,markerHeight:10,refX:8,refY:5,orient:'auto'},df);E('path',{d:'M0 0 L10 5 L0 10Z',fill:'#E2433A'},mk2);
+    EDG.forEach(function(e){var a=nm(e[0]),b=nm(e[1]),hi=sel&&(e[0]===sel||e[1]===sel),dx=b[3]-a[3],dy=b[4]-a[4],L=Math.sqrt(dx*dx+dy*dy)||1,ux=dx/L,uy=dy/L;
+      E('line',{x1:a[3]+ux*26,y1:a[4]+uy*26,x2:b[3]-ux*30,y2:b[4]-uy*30,stroke:hi?'#E2433A':'#bbb','stroke-width':hi?4:2,'marker-end':'url(#'+(hi?'ar2':'ar')+')',opacity:sel&&!hi?.35:1},wb);});
+    NODES.forEach(function(n){var g=E('g',{'class':'nd',tabindex:0,role:'button','aria-label':n[2]},wb);var on=sel===n[0];E('circle',{cx:n[3],cy:n[4],r:26,fill:on?'#FFF3C4':'#fff',stroke:on?'#E2433A':'#2E9D52','stroke-width':on?5:3},g);E('text',{x:n[3],y:n[4]+9,'text-anchor':'middle','font-size':'26'},g).textContent=n[1];E('text',{x:n[3],y:n[4]+42,'text-anchor':'middle','font-size':'11','font-weight':'800',fill:'var(--ink)'},g).textContent=n[2];
+      var act=function(){sel=sel===n[0]?null:n[0];wbDraw();wbInfo();};g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act();}});});}
+  function wbInfo(){var i=document.getElementById('wb-info');if(!sel){i.textContent='Apasă pe un nod.';return;}var n=nm(sel),eats=EDG.filter(function(e){return e[1]===sel;}).map(function(e){return nm(e[0])[2];}),eaten=EDG.filter(function(e){return e[0]===sel;}).map(function(e){return nm(e[1])[2];});
+    i.innerHTML='<b>'+n[1]+' '+n[2]+'</b><br>Mănâncă: '+(eats.join(', ')||'<i>nimic: își face singură hrana din lumină (producător)</i>')+'<br>Este mâncat de: '+(eaten.join(', ')||'<i>nimeni în această rețea (la vârf)</i>');}
+  wbDraw();wbInfo();
+  /* amenințări */
+  var AM=[['🚜 Aratul','Se transformă pajiștea în teren agricol: dispar plantele naturale și animalele care se hrănesc cu ele sau își fac cuib acolo.'],['🐑 Supra-pășunatul','Prea multe animale mănâncă iarba până la rădăcină, solul se erodează, iar plantele rare dispar. Pășunatul moderat poate ajuta.'],['🏗️ Construcțiile','Drumuri, cabane și baze sportive taie pajiștea în bucăți mici și alungă animalele.'],['🌼 Culesul florilor','Floarea-de-colț și alte plante rare culese pentru buchete sau suveniruri dispar din natură.'],['🔥 Incendiile','Arderea ierbii uscate omoară insecte, păsări și mici mamifere și sărăcește solul. E și ilegală.'],['🚙 Poluarea și zgomotul','Gunoaiele, vehiculele și zgomotul deranjează animalele și strică plantele.']];
+  var ab=document.getElementById('am-btns'),ai=document.getElementById('am-info');
+  AM.forEach(function(a){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=a[0];b.onclick=function(){ab.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});ai.innerHTML='<h3 style="margin-top:0">'+a[0]+'</h3><p style="margin:0">'+a[1]+'</p>';};ab.appendChild(b);});ab.firstChild.click();
+  /* linia valorică */
+  var ARG={
+   pace:'<b>Argumente „o lăsăm în pace”:</b><br>• Animalele și plantele rare au liniște și spațiu.<br>• Solul nu e călcat sau erodat de turme.<br>• Pajiștea rămâne naturală, fără intervenția omului.',
+   folosim:'<b>Argumente „o folosim cu grijă”:</b><br>• Pășunatul moderat și cositul păstrează pajiștea deschisă: altfel crește vegetație înaltă și arbuști, iar florile mici dispar.<br>• Familiile de păstori trăiesc din asta, iar fânul hrănește animalele iarna.<br>• Cu reguli, folosirea nu o distruge.',
+   ind:'<b>Gândește-te:</b><br>• Ce se întâmplă cu pajiștea dacă nu o pășunează nimeni ani la rând? Dar dacă e pășunată prea mult?<br>• Cine ar trebui să stabilească regulile: păstorii, specialiștii, autoritățile?<br>• Propune o regulă de „pășunat cu grijă”.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

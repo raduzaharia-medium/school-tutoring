@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Medii de viață – marea</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+.dv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;align-items:start}
+@media (max-width:700px){.dv{grid-template-columns:1fr}}
+.sp{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.sp span{background:var(--paper);border:2px solid var(--line);border-radius:99px;padding:.1em .7em;font-weight:700}
+.cn{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.cn button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.35em .8em;cursor:pointer}
+.cn button[aria-pressed="true"]{background:var(--tint-red);border-color:var(--red);text-decoration:line-through}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.chain .o{border:3px solid var(--green);background:var(--paper);border-radius:14px;padding:.3em .7em;font-weight:800}
+.chain .o.low{border-color:#E39A4A;background:#FFF1DA}
+.chain .o.gone{border-color:var(--red);background:var(--tint-red);opacity:.7}
+.chain .o.up{border-color:var(--blue);background:var(--tint-blue)}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 5 · manual pp. 48–49</p>
+   <h1>Medii de viață – marea</h1>
+   <p class="lead">Adâncă, sărată și plină de viață. Ce trăiește sub valuri, de ce dispar plantele sub o anumită adâncime și cum rupe omul lanțurile de hrănire?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#BFE3F7"/>
+   <path d="M10 70 q30 -10 60 0 t60 0 t80 0 V210 H10Z" fill="#2F6FD6"/>
+   <path d="M10 130 q30 -10 60 0 t60 0 t80 0 V210 H10Z" fill="#1F4FA3"/>
+   <path d="M10 180 q30 -10 60 0 t60 0 t80 0 V210 H10Z" fill="#14336E"/>
+   <text x="60" y="110" font-size="26">🐬</text><text x="140" y="165" font-size="24">🐟</text><text x="100" y="200" font-size="22">🦑</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Ce este o mare?</h2>
+  <div class="box" style="border-color:var(--yellow)"><p style="margin:0">„mare, mări: nume dat vastelor întinderi de apă stătătoare, adânci și sărate, de pe suprafața Pământului.” <b>DEX</b></p></div>
+  <div class="grid g3" style="margin-top:12px">
+   <div class="box"><span class="emo">🧂</span><h3>Sărată</h3><p>Apa mării conține sare, spre deosebire de apa râurilor.</p></div>
+   <div class="box"><span class="emo">🌊</span><h3>Adâncă și întinsă</h3><p>Are o întindere mare, iar fundul ei arată ca uscatul: munți, câmpii, văi adânci.</p></div>
+   <div class="box"><span class="emo">🐠</span><h3>Bogată în viață</h3><p>Alge, pești, scoici, crabi, meduze, delfini și multe altele.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: cum se deosebește marea de râuri și cum se schimbă viața pe măsură ce coborâm?</div>
+  <div class="tip y" style="margin-top:12px">🗂️ <b>Ce vom face:</b> o fișă de portofoliu „Marea Neagră”: găsim marea pe harta lumii, notăm țările învecinate, adăugăm imagini și informații.</div>
+ </div>
+</section>
+
+<!-- 3 ADANCIME -->
+<section class="slide" aria-label="Explorator de adâncimi">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Studiu · coborâm sub valuri</span>
+  <h2>Cum se schimbă viața cu adâncimea?</h2>
+  <p>Mută glisorul în jos. Urmărește <b>lumina</b>, <b>presiunea</b> și ce viețuitoare întâlnești. Aproape toate trăiesc până la <b>200 m</b>, iar la peste <b>500 m</b> nu mai cresc plante.</p>
+  <div class="dv">
+   <div class="fig-wrap fig"><svg viewBox="0 0 220 420" role="img" aria-label="Coloana de apă" style="max-width:220px">
+    <rect x="2" y="2" width="216" height="416" rx="10" fill="#fff"/>
+    <rect x="2" y="30" width="216" height="76" fill="#4F9BEA"/><rect x="2" y="106" width="216" height="64" fill="#2F6FD6"/><rect x="2" y="170" width="216" height="130" fill="#1F4FA3"/><rect x="2" y="300" width="216" height="116" fill="#0E2347"/>
+    <g font-size="11" font-weight="800" fill="#fff"><text x="8" y="24" fill="#222">suprafața</text><text x="8" y="50">0–200 m: zona cu lumină</text><text x="8" y="126">200–500 m: întuneric</text><text x="8" y="190">peste 500 m: fără plante</text><text x="8" y="320">adâncuri</text></g>
+    <g id="dp-g"><text id="dp-d" x="110" y="60" text-anchor="middle" font-size="32">🤿</text></g>
+   </svg></div>
+   <div>
+    <div class="ctrl"><span style="font-weight:800">🌊 0 m</span><input id="dp-a" type="range" min="0" max="1000" step="10" value="50" aria-label="Adâncimea în metri"><span style="font-weight:800">⬇ 1 000 m</span></div>
+    <div class="fig-wrap"><div id="dp-bar"></div></div>
+    <div class="map-info" id="dp-info" aria-live="polite"></div>
+    <div class="sp" id="dp-sp"></div>
+   </div>
+  </div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Dincolo de 200 m, organismele suferă adaptări la întunericul complet și la presiunea mare: ochi atrofiați sau prea mari, antene și tentacule puternice, organe luminoase. La peste 500 m vegetația lipsește complet.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Plantele au nevoie de lumină ca să-și facă hrana; de aceea alge cresc doar în stratul luminat. Presiunea crește cu aproximativ <b>1 atmosferă la fiecare 10 m</b>. În Marea Neagră, apa din adâncuri nu conține oxigen, așa că viața e concentrată în straturile de sus.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 4 MAREA NEAGRA -->
+<section class="slide" aria-label="Marea Neagră">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">🗺️ Portofoliu · Marea Neagră</span>
+  <h2>Țările din jurul Mării Negre</h2>
+  <p>Marea Neagră e marea care scaldă litoralul românesc. Apasă pe o țară de pe hartă sau pe butoane.</p>
+  <div class="legend-chips" id="mn-chips"></div>
+  <div class="fig-wrap"><div id="mn-map"></div></div>
+  <div class="map-info" id="mn-info" aria-live="polite"></div>
+  <div class="tip y">📅 <b>31 octombrie</b> este Ziua Internațională a Mării Negre. Desenează o imagine potrivită pentru această zi.</div>
+ </div>
+</section>
+
+<!-- 5 SALINITATE -->
+<section class="slide" aria-label="Cât de sărată e apa">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Studiu · sărat sau dulce</span>
+  <h2>Cât de sărată e Marea Neagră?</h2>
+  <p>Apa mării conține sare. Cantitatea se măsoară în grame de sare la un litru de apă (aproximativ). Compară apa unui râu, a Mării Negre și a unui ocean.</p>
+  <div class="fig-wrap"><div id="sl-bar"></div></div>
+  <div class="grid g2" style="margin-top:10px">
+   <div class="box"><span class="emo">🌡️</span><h3>Mări calde și mări reci</h3><p>Mările calde au apa la peste <b>23 °C</b>. Există și mări reci, cu temperatura foarte scăzută, care dau viață altor viețuitoare (de exemplu morsa și pinguinii).</p></div>
+   <div class="box"><span class="emo">🔬</span><h3>Experiment de gândire</h3><p>Dacă faci o supă de sare în apa dulce și o încălzești până se evaporă, rămâne sare. Așa se face sarea de mare în saline.</p></div>
+  </div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Marea e o întindere de apă mare, adâncă și sărată.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Marea Neagră e mai puțin sărată decât oceanele, pentru că primește multă apă dulce din marile fluvii, ca Dunărea. Aceste cifre sunt <b>aproximative</b> și variază de la un loc la altul. Sarea se va întoarce la lecțiile despre dizolvare din unitatea 4.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 LANT SI POLUARE -->
+<section class="slide" aria-label="Ce se întâmplă dacă dispare o viețuitoare?">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Aplicare · relațiile de hrănire</span>
+  <h2>Poate omul strica lanțul?</h2>
+  <p>Un lanț de hrănire din Marea Neagră: <b>alge → crustaceu → scrumbie → câine-de-mare</b>, iar nisetrul mănâncă crustacee și pești mici. Apasă pe o viețuitoare ca să o „scoți”, de exemplu prin poluare sau pescuit excesiv.</p>
+  <div class="cn" id="cn-btns"></div>
+  <div class="chain" id="cn-chain" aria-live="polite"></div>
+  <div class="map-info" id="cn-info" aria-live="polite"></div>
+  <div class="ctrl"><button type="button" id="cn-r">↺ Pune totul la loc</button></div>
+  <div class="tip y">🗑️ <b>Notează trei activități ale omului</b> care duc la poluarea apelor marine: gunoaie și plastic aruncate în apă, deversări de petrol de la nave, ape murdare din orașe sau fabrici, îngrășăminte spălate de ploi.</div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Plasticul de pe plajă: cine îl strânge?</h2>
+  <p>Valurile aduc pe plajă sticle, pungi și bucăți de plastic. Unele ajung în stomacul peștilor și al păsărilor. Cine ar trebui să rezolve problema: turiștii, firmele care produc plastic sau statul?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="noi">Fiecare turist</button>
+   <button type="button" aria-pressed="false" data-k="firme">Firmele și statul</button>
+   <button type="button" aria-pressed="false" data-k="amb">Toți împreună</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, nu dăm vina pe persoane, folosim „eu cred că... pentru că...”. La final, alegem trei lucruri pe care le putem face la următoarea excursie la mare.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Geografie ↔ Istorie ↔ Matematică ↔ Română ↔ Civică ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Geografie: Dobrogea, litoral, Delta</summary><p>Dobrogea e regiunea dintre Dunăre și Marea Neagră, singura cu ieșire la mare (geografie, lecția 10). Pe hartă, marea e albastră, iar litoralul e linia unde uscatul întâlnește apa.</p></details>
+  <details class="pd"><summary>Istorie: grecii și marea</summary><p>Grecii antici au navigat pe Marea Neagră și au întemeiat Histria, Tomis și Callatis (unitatea 2, lecția 1). Au făcut comerț pe mare: ulei și vin spre colonii, miere, ceară și pește sărat de la colonii. Marea a fost drum de comerț.</p></details>
+  <details class="pd"><summary>Matematică: adâncime și presiune</summary><p>Presiunea crește cu aproximativ 1 atmosferă la 10 m. La 200 m: 200 : 10 = 20 atmosfere în plus, deci aproximativ 21 în total (cu cea a aerului). La 500 m: 51 atmosfere. Calculează pentru 1 000 m.</p></details>
+  <details class="pd"><summary>Română: dacă ai fi un pește</summary><p>Scrie un text la persoana întâi: „Sunt un delfin din Marea Neagră...”. Descrie ce vezi, ce mănânci, de cine fugi. Folosește cuvintele „valuri”, „adânc”, „sărat”, „bancuri de pești”.</p></details>
+  <details class="pd"><summary>Educație civică: protejarea mării</summary><p>Marea e a tuturor. Aruncatul gunoiului pe plajă sau în apă încalcă regulile și strică mediul de viață. Participă la acțiuni de curățare a plajelor, dacă există în orașul tău.</p></details>
+  <details class="pd"><summary>Artă: desenul pentru Ziua Mării Negre</summary><p>Desenează o scenă pentru 31 octombrie: un delfin, o scrumbie, meduze, alge. Ce culori alegi pentru apa de la suprafață și pentru cea din adâncuri? Cum arăți lumina care se pierde?</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🌊</span><p><b>Marea</b> e o întindere mare de apă, adâncă și sărată. Mările pot fi calde (peste 23 °C) sau reci.</p></div>
+   <div class="box" style="border-color:var(--green)"><span class="emo">🐠</span><p>Aproape toate viețuitoarele marine trăiesc până la <b>200 m</b>. Dincolo, organismele se adaptează la întuneric și presiune. Peste <b>500 m</b> nu mai sunt plante.</p></div>
+   <div class="box" style="border-color:var(--red)"><span class="emo">⚠️</span><p>Omul poate strica lanțurile de hrănire prin <b>poluare</b> și pescuit excesiv. Marea trebuie protejată.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Lecția 6, „Medii de viață – deșertul”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script src="../../assets/harti/europa.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L5'],d:'Vocabular',q:'Ce este o mare?',o:['O vastă întindere de apă stătătoare, adâncă și sărată','O apă curgătoare mică','O pajiște','Un deșert'],a:0,h:'Din DEX.',e:'O vastă întindere de apă stătătoare, adâncă și sărată.'},
+   {t:'mcq',tags:['U3 L5'],d:'Diferențe',q:'Care e o diferență între mare și râu?',o:['Marea e sărată și stătătoare; râul curge','Marea e mai mică','Râul e sărat','Nu există diferențe'],a:0,h:'Apă stătătoare vs curgătoare.',e:'Marea e o apă stătătoare, adâncă și sărată; râul e o apă curgătoare, dulce.'},
+   {t:'mcq',tags:['U3 L5'],d:'Adevărat sau fals',q:'„Pe Pământ există mări calde și mări reci.” Este...',o:['Adevărat','Fals'],a:0,h:'Mările calde: peste 23 °C.',e:'Adevărat. Mările calde au apa la peste 23 °C.'},
+   {t:'mcq',tags:['U3 L5'],d:'Adevărat sau fals',q:'„Fundul mării este ca o uriașă câmpie.” Este...',o:['Adevărat','Fals'],a:1,h:'Teme de gândire.',e:'Fals. Adâncurile mării arată ca uscatul: munți, câmpii, văi adânci.'},
+   {t:'mcq',tags:['U3 L5'],d:'Adâncime',q:'Până la ce adâncime pot fi întâlnite aproape toate viețuitoarele marine?',o:['200 m','10 m','2 000 m','5 000 m'],a:0,h:'Studiu.',e:'Până la aproximativ 200 de metri.'},
+   {t:'mcq',tags:['U3 L5'],d:'Adâncime',q:'La ce adâncime vegetația marină este complet absentă?',o:['Peste 500 m','Peste 10 m','Peste 50 m','Niciodată'],a:0,h:'Fără lumină, fără plante.',e:'La peste 500 m: nu mai ajunge lumină, deci plantele nu pot trăi.'},
+   {t:'mcq',tags:['U3 L5'],d:'Adaptări',q:'Care e o adaptare a animalelor de la mari adâncimi?',o:['Organe luminoase sau ochi foarte mari','Blană groasă','Aripi','Cochilie de pasăre'],a:0,h:'Întuneric complet.',e:'Organe luminoase (pentru hrană), ochi foarte mari sau atrofiați, antene și tentacule dezvoltate.'},
+   {t:'order',tags:['U3 L5'],d:'Lanț trofic',q:'Pune în ordine lanțul de hrănire din Marea Neagră.',items:['Alge','Crustaceu','Scrumbie','Câine-de-mare'],h:'De la producător la prădător.',e:'Alge → crustaceu → scrumbie → câine-de-mare.'},
+   {t:'mcq',tags:['U3 L5'],d:'Poluare',q:'Care e o activitate a omului care poluează apele marine?',o:['Aruncarea plasticului și a petrolului în apă','Plimbarea pe plajă','Scăldatul','Pictatul'],a:0,h:'Gândește-te la deșeuri.',e:'Deșeuri, plastic, petrol de la nave, ape murdare din orașe sau fabrici.'},
+   {t:'mcq',tags:['U3 L5'],d:'Relații',q:'Dacă dispar crustaceele din Marea Neagră, ce se întâmplă cu scrumbia?',o:['Are mai puțină hrană și numărul ei scade','Nimic','Crește mult','Devine algă'],a:0,h:'Lanțul de hrănire.',e:'Are mai puțină hrană, deci scade. Apoi scad și cei care o mănâncă.'},
+   {t:'mcq',tags:['U3 L5'],d:'Data',q:'Când e Ziua Internațională a Mării Negre?',o:['31 octombrie','21 martie','1 iunie','25 decembrie'],a:0,h:'Toamna.',e:'31 octombrie.'},
+   {t:'mcq',tags:['U3 L5','Geografie'],d:'Geografie',q:'Care regiune a României are ieșire la Marea Neagră?',o:['Dobrogea','Banat','Transilvania','Oltenia'],a:0,h:'Geografie, lecția 10.',e:'Dobrogea, regiunea dintre Dunăre și Marea Neagră.'},
+   {t:'mcq',tags:['U3 L5','Istorie'],d:'Istorie',q:'Care colonii au întemeiat grecii pe țărmul Mării Negre, în Dobrogea de azi?',o:['Histria, Tomis și Callatis','Atena, Sparta și Delfi','Roma și Neapole','Marsilia și Siracuza'],a:0,h:'Istorie, unitatea 2, lecția 1.',e:'Histria, Tomis (Constanța) și Callatis (Mangalia).'},
+   {t:'num',u:'atm',tags:['U3 L5','Matematică'],d:'Matematică',q:'Presiunea crește cu aproximativ 1 atmosferă la fiecare 10 m. Cu câte atmosfere crește la 200 m? (200 : 10)',a:20,h:'200 împărțit la 10.',e:'Cu 20 de atmosfere (aprox.), în plus față de presiunea de la suprafață.'},
+   {t:'mcq',tags:['U3 L5','Civică'],d:'Civică',q:'Ce poți face la mare ca să ajuți mediul?',o:['Să strângi deșeurile și să nu arunci nimic pe plajă','Să lași gunoiul','Să arunci pungile în apă','Să iei scoici și corali în cantități mari'],a:0,h:'Responsabilitate.',e:'Să strângi deșeurile și să le arunci la coș. Marea e a tuturor.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  /* adâncime */
+  function layer(d){if(d<=200)return ['Zona luminată (0–200 m)','Multă lumină, plante (alge), cei mai mulți pești. Viața e bogată.',['Alge marine','Scrumbie','Delfin','Meduză','Crab','Scoici']];
+    if(d<=500)return ['Zona de întuneric (200–500 m)','Lumină aproape deloc; temperatura scade. Animalele au ochi foarte mari sau organe luminoase.',['Pești cu ochi mari','Calmar','Creveți de adâncime']];
+    return ['Adâncurile (peste 500 m)','Întuneric complet, frig, presiune mare. Nu mai cresc plante. Unele animale își fac „lumină” proprie ca să-și găsească hrana.',['Pește-pescar cu „felinar”','Meduze de adâncime','Viermi marini']];}
+  function dpSet(){var d=+document.getElementById('dp-a').value,L=layer(d),y=30+d/1000*370;document.getElementById('dp-d').setAttribute('y',y);
+    var light=d<=10?100:d<=200?Math.round(100*Math.exp(-d/60)):0,pr=1+d/10;
+    Caiet.bare('dp-bar',{items:[{label:'Lumina',value:light,text:light>50?'multă':light>5?'puțină':'aproape deloc',color:'#F6C431'},{label:'Presiunea',value:Math.min(100,pr),text:Math.round(pr)+' atmosfere',color:'#8E4A82'},{label:'Temperatura',value:Math.max(8,100-d/12),text:d<30?'cea mai ridicată':d<200?'în scădere':'scăzută',color:'#E2433A'}],max:100,source:'valori orientative (lumina scade rapid cu adâncimea)'});
+    document.getElementById('dp-info').innerHTML='🤿 La <b>'+d.toLocaleString('ro-RO')+' m</b>: <b>'+L[0]+'</b>. '+L[1];document.getElementById('dp-sp').innerHTML=L[2].map(function(x){return '<span>'+x+'</span>';}).join('');}
+  document.getElementById('dp-a').oninput=dpSet;dpSet();
+  /* hartă */
+  var BORD={'642':['România','Litoralul românesc e în Dobrogea: Constanța, Mangalia, Năvodari.'],'100':['Bulgaria','Litoral la sud-vest: orașele Varna și Burgas.'],'792':['Turcia','Litoral lung, la sud, cu Istanbulul la strâmtoarea Bosfor.'],'268':['Georgia','Litoral la est, cu portul Batumi.'],'643':['Rusia','Litoral la nord-est.'],'804':['Ucraina','Litoral la nord, cu portul Odesa.']};
+  var bsel=null,bc=document.getElementById('mn-chips');
+  function mnDraw(){var a=Caiet.proj('europa',20,48.5),b=Caiet.proj('europa',43,39.5);
+    Caiet.harta('mn-map',{map:'europa',label:'Marea Neagră și țările din jur',view:[a[0],a[1],b[0]-a[0],b[1]-a[1]],fill:function(z){return BORD[z.id]?(z.id===bsel?'#E2433A':'#F6D78B'):'#E7E2D2';},
+      points:[{lon:34,lat:43.2,text:'MAREA NEAGRĂ',color:'#2F6FD6',r:0.1}],text:function(z){if(BORD[z.id]){bsel=z.id;setTimeout(mnDraw,0);return '<b>'+BORD[z.id][0]+'</b> · '+BORD[z.id][1];}return '<b>'+z.name+'</b> nu are litoral la Marea Neagră.';},info:'mn-info'});}
+  Object.keys(BORD).forEach(function(id){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=BORD[id][0];b.onclick=function(){bsel=id;bc.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});document.getElementById('mn-info').innerHTML='<b>'+BORD[id][0]+'</b> · '+BORD[id][1];mnDraw();};bc.appendChild(b);});
+  mnDraw();document.getElementById('mn-info').innerHTML='Șase țări au litoral la Marea Neagră: România, Bulgaria, Turcia, Georgia, Rusia și Ucraina.';
+  /* salinitate */
+  Caiet.bare('sl-bar',{items:[{label:'Apă de râu',value:0.5,text:'sub 1 g/l',color:'#2F6FD6'},{label:'Marea Neagră',value:18,text:'~18 g/l',color:'#2E9D52'},{label:'Ocean (în medie)',value:35,text:'~35 g/l',color:'#8E4A82'}],max:40,source:'valori aproximative, în grame de sare la un litru de apă'});
+  /* lanț */
+  var ORG=[['alge','🌿 Alge',[]],['crust','🦐 Crustaceu',['alge']],['scrumbie','🐟 Scrumbie',['crust']],['nisetru','🐠 Nisetru',['crust','scrumbie']],['caine','🦈 Câine-de-mare',['scrumbie']]];
+  var rm={},cb=document.getElementById('cn-btns');
+  function cn(){var st={};ORG.forEach(function(o){if(rm[o[0]]){st[o[0]]='gone';return;}var f=o[2];if(!f.length){st[o[0]]='ok';return;}var gone=f.filter(function(x){return rm[x]||st[x]==='gone';}).length;st[o[0]]=gone===f.length?'gone':gone>0||f.some(function(x){return st[x]==='low';})?'low':'ok';});
+    ORG.forEach(function(o){if(!rm[o[0]]&&st[o[0]]==='ok'){var pred=ORG.filter(function(p){return p[2].indexOf(o[0])>=0&&rm[p[0]];}).length;if(pred>0)st[o[0]]='up';}});
+    var lab={ok:'în echilibru',low:'are mai puțină hrană: scade',gone:'fără hrană sau scoasă: dispare',up:'nu mai e mâncată de cineva: crește'};
+    document.getElementById('cn-chain').innerHTML=ORG.map(function(o,i){return (i?'<span aria-hidden="true">➜</span>':'')+'<span class="o '+(st[o[0]]==='gone'?'gone':st[o[0]]==='low'?'low':st[o[0]]==='up'?'up':'')+'">'+o[1]+'</span>';}).join('');
+    var rem=Object.keys(rm).filter(function(k){return rm[k];});
+    document.getElementById('cn-info').innerHTML=rem.length?ORG.filter(function(o){return !rm[o[0]];}).map(function(o){return '<b>'+o[1]+'</b>: '+lab[st[o[0]]];}).join('<br>'):'Totul e în echilibru. Apasă pe o viețuitoare ca s-o „scoți”.';}
+  ORG.forEach(function(o){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=o[1];b.onclick=function(){rm[o[0]]=!rm[o[0]];b.setAttribute('aria-pressed',!!rm[o[0]]);cn();};cb.appendChild(b);});
+  document.getElementById('cn-r').onclick=function(){rm={};cb.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed','false');});cn();};cn();
+  /* linia valorică */
+  var ARG={
+   noi:'<b>Argumente „fiecare turist”:</b><br>• Plasticul îl aruncăm noi: dacă nu aruncăm, nu mai ajunge în mare.<br>• Un obicei bun se învață de mic: să ridici gunoiul chiar dacă nu e al tău.<br>• Dacă toți turiștii strâng, plajele rămân curate.',
+   firme:'<b>Argumente „firmele și statul”:</b><br>• Firmele produc ambalaje, deci pot folosi materiale reciclabile.<br>• Statul poate face legi, controale și colectare organizată.<br>• Unele deșeuri vin din fluvii și din orașe, nu doar de la turiști.',
+   amb:'<b>Toți împreună:</b><br>• Turiștii strâng, firmele produc mai puțin plastic, statul organizează și verifică.<br>• Dacă un grup nu face nimic, problema rămâne.<br>• Spune ce poți face tu, ce poate face școala ta și ce ar putea face primăria.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>

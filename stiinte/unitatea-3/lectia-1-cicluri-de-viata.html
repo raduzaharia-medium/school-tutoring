@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cicluri de viață în lumea vie</title>
+<link rel="stylesheet" href="../../assets/caiet.css">
+<style>
+.g4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.pd{background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:10px 16px;margin-top:8px}
+.pd summary{cursor:pointer;font-weight:800}
+.pd[open] summary{margin-bottom:6px}
+.pd:last-of-type{border-color:var(--green)}
+.vl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.vl button{font:inherit;font-weight:800;cursor:pointer;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:.4em 1em}
+.vl button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.fig svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.sel button{font:inherit;font-weight:800;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:.3em .8em;cursor:pointer}
+.sel button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.node{cursor:pointer}
+.node:focus{outline:3px solid var(--blue);outline-offset:2px}
+.qday{background:var(--tint-yellow);border-radius:14px;padding:10px 16px;font-weight:800}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+
+<!-- 1 COPERTA -->
+<section class="slide" aria-label="Copertă">
+ <div class="wrap cover">
+  <div>
+   <div class="stripes"><span style="background:var(--purple)"></span><span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--blue)"></span></div>
+   <p style="font-weight:800;color:var(--soft);margin:0">Științe ale naturii · Unitatea 3 · Lecția 1 · manual pp. 38–39</p>
+   <h1>Cicluri de viață în lumea vie</h1>
+   <p class="lead">Un bebeluș devine copil, apoi adult. O sămânță devine floare, iar un ou, un fluture. Toate viețuitoarele se nasc, cresc, dau naștere la urmași și mor. Cum arată ciclul fiecăreia?</p>
+   <p style="color:var(--soft)">Navighezi cu săgețile de jos sau cu tastele ← →.</p>
+  </div>
+  <svg viewBox="0 0 220 220" aria-hidden="true">
+   <rect x="10" y="10" width="200" height="200" rx="20" fill="#E1F4E7"/>
+   <circle cx="110" cy="110" r="64" fill="none" stroke="#2E9D52" stroke-width="6" stroke-dasharray="14 8"/>
+   <circle cx="110" cy="46" r="18" fill="#fff" stroke="#2E9D52" stroke-width="4"/><text x="110" y="53" text-anchor="middle" font-size="20">🥚</text>
+   <circle cx="174" cy="110" r="18" fill="#fff" stroke="#2E9D52" stroke-width="4"/><text x="174" y="117" text-anchor="middle" font-size="20">🐛</text>
+   <circle cx="110" cy="174" r="18" fill="#fff" stroke="#2E9D52" stroke-width="4"/><text x="110" y="181" text-anchor="middle" font-size="20">🛡️</text>
+   <circle cx="46" cy="110" r="18" fill="#fff" stroke="#2E9D52" stroke-width="4"/><text x="46" y="117" text-anchor="middle" font-size="20">🦋</text>
+  </svg>
+ </div>
+</section>
+
+<!-- 2 OBSERVARE -->
+<section class="slide" aria-label="Observare">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Observare</span>
+  <h2>Cum se aseamănă și cum se deosebesc?</h2>
+  <p>Gândește-te la o familie: bunici, părinți, copii. Observă fotografiile din familia ta.</p>
+  <div class="grid g3">
+   <div class="box"><span class="emo">👨‍👩‍👧</span><h3>Părinți și copii</h3><p>Copiii seamănă cu părinții, dar nu sunt la fel.</p></div>
+   <div class="box"><span class="emo">👵</span><h3>Bunici și nepoți</h3><p>Uneori ai trăsături de la bunica sau de la bunicul, nu de la părinți.</p></div>
+   <div class="box"><span class="emo">📈</span><h3>De-a lungul vieții</h3><p>Corpul omului se transformă: copilărie, adolescență, tinerețe, maturitate, bătrânețe.</p></div>
+  </div>
+  <div class="qday" style="margin-top:12px">❓ Întrebarea zilei: cum se aseamănă și cum se deosebesc ființele vii de urmașii lor, și ce etape trec prin viață?</div>
+  <div class="tip y" style="margin-top:12px">🧪 <b>Ce vom face:</b> realizăm arborele genealogic, comparăm fotografii de familie și notăm etapele din ciclul de viață al unor plante și animale.</div>
+ </div>
+</section>
+
+<!-- 3 FAMILIA -->
+<section class="slide" aria-label="Arborele genealogic">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">Cercetare · arborele familiei</span>
+  <h2>Cine seamănă cu cine?</h2>
+  <p>Apasă „Generează o familie nouă”: bunicii sunt aleși la întâmplare, părinții preiau trăsături de la ei, iar copilul de la părinți. Observă că seamănă, dar nu e identic cu nimeni.</p>
+  <div class="ctrl"><button type="button" id="fa-g">🎲 Generează o familie nouă</button></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 330" role="img" aria-label="Arbore genealogic cu trăsături">
+   <rect x="2" y="2" width="516" height="326" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <g id="fa-lines" stroke="#888" stroke-width="3" fill="none"></g><g id="fa-ppl"></g>
+  </svg></div>
+  <div class="map-info" id="fa-info" aria-live="polite"></div>
+  <div class="mc">
+   <div class="m"><span class="lab">📘 Manualul spune</span><p>Omul dă naștere la urmași. Aceștia se aseamănă cu părinții, dar se și deosebesc de ei. Culoarea părului, a ochilor, forma capului pot fi moștenite de la părinți, dar și de la bunici.</p></div>
+   <div><span class="lab">🌍 Context</span><p>Modelul de aici e foarte simplificat: în realitate, moștenirea trăsăturilor e mai complicată, și un copil poate avea trăsături pe care niciun părinte nu le arată, dar le au bunicii sau străbunicii. Știința care studiază asta se numește <b>genetică</b>. Proverbul „Cine vrea să știe cum sunt tatăl și mama să privească la fiul și fiica lor” spune același lucru, în câteva cuvinte.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 4 CICLURI -->
+<section class="slide" aria-label="Ciclurile de viață">
+ <div class="wrap">
+  <span class="badge" style="background:var(--blue)">Studiu · ciclul de viață</span>
+  <h2>Etape, de la naștere la maturitate</h2>
+  <p>Plantele și animalele se nasc, se hrănesc, cresc, se dezvoltă și mor. Aceste etape alcătuiesc <b>ciclul de viață</b>. Alege o ființă, apoi apasă pe etape sau pe „Pornește”.</p>
+  <div class="sel" id="cy-sel"></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 330" role="img" aria-label="Ciclul de viață" id="cy-svg"></svg></div>
+  <div class="ctrl"><button type="button" id="cy-p" aria-pressed="false">▶ Pornește</button></div>
+  <div class="map-info" id="cy-info" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 5 INMULTIRE -->
+<section class="slide" aria-label="Cum se înmulțesc">
+ <div class="wrap">
+  <span class="badge" style="background:var(--red)">Studiu · înmulțirea</span>
+  <h2>Pui, ouă sau semințe?</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--blue)"><span class="emo">🐴</span><h3>Mamiferele</h3><p>Dau naștere la <b>pui</b>, pe care îi hrănesc cu <b>lapte</b> până pot mânca singuri (mânz, vițel, om).</p></div>
+   <div class="box" style="border-color:var(--yellow)"><span class="emo">🐔</span><h3>Păsările</h3><p>Se înmulțesc prin <b>ouă</b>, pe care femelele le <b>clocesc</b>. Din ouă ies puii.</p></div>
+   <div class="box" style="border-color:var(--green)"><span class="emo">🌱</span><h3>Plantele cu flori</h3><p>Se înmulțesc prin <b>semințe</b>. Din sămânță răsare o nouă plantă, care înflorește și face fructe cu semințe.</p></div>
+  </div>
+  <div class="box" style="margin-top:10px"><span class="emo">🦋🐟🐸🦎</span><h3>Insectele, peștii, amfibienii și reptilele</h3><p>Se înmulțesc prin <b>ouă</b>, dar nu le clocesc.</p></div>
+  <div class="tip y">🔍 <b>De ce puii de găină sunt diferiți de mama lor?</b> Puiul de găină are puf galben și e mic, apoi crește și capătă pene, creastă. Se deosebește de mamă la început, dar se aseamănă cu ea la maturitate.</div>
+  <h3 style="margin-top:14px">Creșterea omului</h3>
+  <p>Mută glisorul ca să vezi înălțimea medie la diferite vârste (valori orientative).</p>
+  <div class="ctrl"><span style="font-weight:800">👶 0</span><input id="gr-a" type="range" min="0" max="25" value="10" aria-label="Vârsta în ani"><span style="font-weight:800">🧑 25</span></div>
+  <div class="fig-wrap fig"><svg viewBox="0 0 520 220" role="img" aria-label="Grafic de creștere">
+   <rect x="2" y="2" width="516" height="216" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <g id="gr-grid"></g><path id="gr-p" fill="none" stroke="#2E9D52" stroke-width="4"/><circle id="gr-d" r="8" fill="#E2433A"/>
+  </svg></div>
+  <div class="map-info" id="gr-info" aria-live="polite"></div>
+ </div>
+</section>
+
+<!-- 6 ETAPELE OMULUI -->
+<section class="slide" aria-label="Etapele vieții omului">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Studiu · viața omului</span>
+  <h2>Cum se transformă corpul</h2>
+  <p>Când dimensiunile corpului se măresc, spunem că ființa <b>crește</b>. Etapele vieții omului: copilăria, adolescența, tinerețea, maturitatea și bătrânețea. Apasă pe o etapă.</p>
+  <div class="minbtns" id="om-btns"></div>
+  <div class="box" id="om-info" aria-live="polite"></div>
+  <div class="tip y">📷 <b>Fișă de observație (în perechi):</b> alege fotografii cu două persoane de vârste diferite din familie. Notează asemănările și deosebirile. Compară fișa ta cu a colegului.</div>
+ </div>
+</section>
+
+<!-- 7 DEZBATERE -->
+<section class="slide" aria-label="Dezbatere">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🗣️ Dezbatere · linia valorică</span>
+  <h2>Ce moștenim de la părinți?</h2>
+  <p>Ai aflat că aspectul se moștenește. Dar caracterul, obiceiurile, talentele? Unii spun „ai luat de la tata”. Alții spun că omul se formează prin ce învață și prin ce alege. Tu ce crezi?</p>
+  <div class="vl" id="vl-btns">
+   <button type="button" aria-pressed="false" data-k="tot">Moștenim aproape tot</button>
+   <button type="button" aria-pressed="false" data-k="aspect">Doar aspectul</button>
+   <button type="button" aria-pressed="false" data-k="amb">Și moștenim, și învățăm</button>
+  </div>
+  <div class="box" id="vl-box" aria-live="polite"><p>Apasă pe o poziție ca să vezi ce argumente ar putea folosi un elev. Apoi adaugă-le pe ale tale.</p></div>
+  <div class="tip y">🗣️ <b>Reguli:</b> ascultăm până la capăt, nu comentăm trăsăturile fizice ale colegilor, folosim „eu cred că... pentru că...”. La final, formulăm o concluzie comună.</div>
+ </div>
+</section>
+
+<!-- 8 PUNTE -->
+<section class="slide" aria-label="Punte">
+ <div class="wrap">
+  <span class="badge" style="background:var(--purple)">🌉 Punte · Istorie ↔ Geografie ↔ Matematică ↔ Civică ↔ Română ↔ Artă</span>
+  <h2>Legături cu celelalte materii</h2>
+  <details class="pd"><summary>Istorie: arborele genealogic al domnitorilor</summary><p>Ai văzut un arbore genealogic la istorie: Mircea cel Bătrân → Vlad Dracul → Vlad Țepeș și Radu cel Frumos (unitatea 2, lecția 5). Istoricii folosesc arborii genealogici ca să urmărească cine a urmat pe tron. Și tu ai făcut unul în prima unitate.</p></details>
+  <details class="pd"><summary>Geografie: populația pe grupe de vârstă</summary><p>La geografie ai grupat membrii familiei după vârstă: 0–19, 20–65, peste 65 de ani. Acestea sunt etapele vieții văzute la scara unei comunități: câți copii, câți adulți, câți vârstnici.</p></details>
+  <details class="pd"><summary>Matematică: grafice de creștere</summary><p>Un grafic arată cum se schimbă o mărime în timp. Poți măsura înălțimea ta la fiecare an și vezi cum crești. Calculează cu câți cm ai crescut între două vârste.</p></details>
+  <details class="pd"><summary>Educație civică: respect pentru toate vârstele</summary><p>Fiecare etapă a vieții merită respect: copiii au nevoie de ocrotire, bătrânii de ajutor și atenție. Ai discutat despre bine, altruism și respect la civică.</p></details>
+  <details class="pd"><summary>Română: proverbe și povești despre vârste</summary><p>„Cine vrea să știe cum sunt tatăl și mama să privească la fiul și fiica lor.” „Mărul nu cade departe de pom.” Poți scrie o povestire despre un bunic și un nepot.</p></details>
+  <details class="pd"><summary>Artă: portretul familiei</summary><p>Desenează-ți familia pe trei generații. Observă formele capului, culoarea părului și a ochilor. Ce se repetă? Ce e diferit?</p></details>
+ </div>
+</section>
+
+<!-- 9 MISIUNI -->
+<section class="slide" aria-label="Misiunile">
+ <div class="wrap" style="max-width:920px">
+  <div class="qtop">
+   <span class="badge" style="background:var(--purple);margin:0">Misiunile lecției</span>
+   <span class="score" id="qscore">0 puncte</span>
+  </div>
+  <div class="qprog"><i id="qbar"></i></div>
+  <div id="qhost"></div>
+ </div>
+</section>
+
+<!-- 10 AM INVATAT -->
+<section class="slide" aria-label="Am învățat">
+ <div class="wrap">
+  <span class="badge" style="background:var(--green)">Am învățat</span>
+  <h2>Ce luăm cu noi din lecție</h2>
+  <div class="grid g3">
+   <div class="box" style="border-color:var(--blue)"><span class="emo">👪</span><p>Urmașii se aseamănă cu părinții, dar se și <b>deosebesc</b>. Trăsăturile pot veni și de la bunici.</p></div>
+   <div class="box" style="border-color:var(--green)"><span class="emo">🔄</span><p>Ființele vii <b>se nasc, se hrănesc, cresc, se dezvoltă și mor</b>: acestea sunt etapele <b>ciclului de viață</b>.</p></div>
+   <div class="box" style="border-color:var(--yellow)"><span class="emo">🥚</span><p>Mamiferele nasc pui, păsările și multe alte animale depun <b>ouă</b>, plantele cu flori au <b>semințe</b>.</p></div>
+  </div>
+  <div class="tip y">🔁 <b>Urmează:</b> Lecția 2, „Medii de viață – pajiștea”.</div>
+ </div>
+</section>
+
+</main>
+
+<script src="../../assets/caiet.js"></script>
+<script>
+(function(){
+  var Q=[
+   {t:'mcq',tags:['U3 L1'],d:'Moștenire',q:'Care dintre acestea poate fi moștenit de la părinți sau de la bunici?',o:['Culoarea părului, a ochilor și forma capului','Ce cărți ai citit','Limba pe care o vorbești','Numele ghiozdanului'],a:0,h:'Trăsături fizice.',e:'Culoarea părului, a ochilor, forma capului. Cărțile și limba se învață.'},
+   {t:'mcq',tags:['U3 L1'],d:'Adevărat sau fals',q:'„Între părinți și urmașii lor sunt numai deosebiri.” Este...',o:['Adevărat','Fals'],a:1,h:'Citește „Teme de gândire”.',e:'Fals. Urmașii se aseamănă cu părinții, dar se și deosebesc de ei.'},
+   {t:'order',tags:['U3 L1'],d:'Ciclu de viață',q:'Pune în ordine etapele vieții omului.',items:['Copilăria','Adolescența','Tinerețea','Maturitatea','Bătrânețea'],h:'De la cel mai mic la cel mai în vârstă.',e:'Copilărie → adolescență → tinerețe → maturitate → bătrânețe.'},
+   {t:'order',tags:['U3 L1'],d:'Ciclu de viață',q:'Pune în ordine ciclul de viață al broaștei.',items:['Ouă în apă','Mormoloc','Broscuță','Broască adultă'],h:'Apă, ouă, mormoloc...',e:'Ouă → mormoloc → broscuță → broască adultă.'},
+   {t:'order',tags:['U3 L1'],d:'Ciclu de viață',q:'Pune în ordine ciclul fluturelui.',items:['Ou','Larvă (omidă)','Crisalidă','Fluture'],h:'Metamorfoză.',e:'Ou → larvă → crisalidă → fluture.'},
+   {t:'order',tags:['U3 L1'],d:'Ciclu de viață',q:'Pune în ordine ciclul unei plante cu flori (portocalul).',items:['Sămânță','Plantă tânără','Floare','Fruct cu semințe'],h:'Din sămânță, la sămânță.',e:'Sămânță → plantă → floare → fruct cu semințe.'},
+   {t:'sort',tags:['U3 L1'],d:'Cum se înmulțesc?',q:'Sortează: dau naștere la pui sau depun ouă?',items:[['Calul','s'],['Găina','n'],['Câinele','s'],['Broasca','n'],['Omul','s'],['Fluturele','n']],labels:{s:'Nasc pui',n:'Depun ouă'},h:'Mamifere sau nu.',e:'Nasc pui (mamifere): calul, câinele, omul. Depun ouă: găina, broasca, fluturele.'},
+   {t:'mcq',tags:['U3 L1'],d:'Păsări',q:'Ce fac femelele păsărilor cu ouăle?',o:['Le clocesc','Le mănâncă','Le îngroapă','Le lasă în apă'],a:0,h:'Căldura corpului.',e:'Le clocesc, ca din ouă să iasă puii. Insectele, peștii și reptilele nu clocesc ouăle.'},
+   {t:'mcq',tags:['U3 L1'],d:'Mamifere',q:'Cu ce își hrănesc mamiferele puii la început?',o:['Cu lapte','Cu semințe','Cu insecte','Cu apă'],a:0,h:'Mama.',e:'Cu lapte, până pot să se hrănească singuri.'},
+   {t:'mcq',tags:['U3 L1'],d:'Plante',q:'Cum se înmulțesc plantele cu flori?',o:['Prin semințe','Prin ouă','Prin pui','Prin lapte'],a:0,h:'Din fruct.',e:'Prin semințe. Din sămânța așezată în pământ încolțește o nouă plantă.'},
+   {t:'mcq',tags:['U3 L1'],d:'Gândire',q:'Un pui de găină are puf galben, iar mama lui are pene. Ce înseamnă asta?',o:['Puii se deosebesc de adulți, dar cresc și se aseamănă cu ei','Puiul nu e al găinii','Puii nu cresc','Găinile nu au pui'],a:0,h:'Creșterea.',e:'Puii se deosebesc la început, apoi cresc și capătă trăsăturile adulților.'},
+   {t:'mcq',tags:['U3 L1','Istorie'],d:'Istorie',q:'Într-un arbore genealogic de domnitori, cine e bunicul lui Vlad Țepeș?',o:['Mircea cel Bătrân','Ștefan cel Mare','Basarab I','Decebal'],a:0,h:'Lecția 5 de istorie.',e:'Mircea cel Bătrân. Tatăl său era Vlad Dracul.'},
+   {t:'mcq',tags:['U3 L1','Geografie'],d:'Geografie',q:'La geografie ai grupat oamenii după vârstă. Ce grupă cuprinde copii și adolescenți?',o:['0–19 ani','20–65 ani','peste 65 ani','toți'],a:0,h:'Prima grupă.',e:'Grupa 0–19 ani. Adulții sunt în 20–65, iar vârstnicii peste 65.'},
+   {t:'mcq',tags:['U3 L1','Română'],d:'Proverb',q:'Ce înseamnă „Cine vrea să știe cum sunt tatăl și mama să privească la fiul și fiica lor”?',o:['Copiii seamănă cu părinții lor în multe privințe','Copiii nu seamănă cu nimeni','Părinții seamănă cu bunicii lor','Tatăl e mai înalt'],a:0,h:'Moștenire și educație.',e:'Copiii seamănă cu părinții, în aspect și, adesea, în purtări învățate.'},
+   {t:'mcq',tags:['U3 L1','Civică'],d:'Civică',q:'Cum e bine să te porți cu bunicii și cu persoanele în vârstă?',o:['Cu respect, atenție și ajutor','Să nu le asculți','Să ți se pară plictisitori','Să-i eviți'],a:0,h:'Valorile de la civică.',e:'Cu respect și ajutor. Fiecare etapă a vieții merită prețuire.'}
+  ];
+  Caiet.start({Q:Q});
+})();
+</script>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function E(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  /* familie */
+  var HAIR=[['negru','#2B2B2B'],['șaten','#7B5233'],['blond','#E7C95A'],['roșcat','#C0562B']],EYE=[['căprui','#6B4A2B'],['verzi','#3E8E4A'],['albaștri','#3C7DD9']];
+  function rnd(a){return a[Math.floor(Math.random()*a.length)];}
+  var P,pl=document.getElementById('fa-ppl'),fl=document.getElementById('fa-lines');
+  function person(x,y,p,lbl){var g=E('g',{},pl);E('circle',{cx:x,cy:y,r:26,fill:'#F7D7B5',stroke:'#C9A27A','stroke-width':2},g);E('path',{d:'M'+(x-26)+' '+y+' a26 26 0 0 1 52 0 q-26 -12 -52 0Z',fill:p.h[1]},g);
+    E('circle',{cx:x-10,cy:y+2,r:4,fill:p.e[1]},g);E('circle',{cx:x+10,cy:y+2,r:4,fill:p.e[1]},g);E('path',{d:'M'+(x-8)+' '+(y+14)+' q8 6 16 0',fill:'none',stroke:'#7a3b2e','stroke-width':2},g);
+    var t=E('text',{x:x,y:y+44,'text-anchor':'middle','font-size':'12','font-weight':'800',fill:'var(--ink)'},g);t.textContent=lbl;var t2=E('text',{x:x,y:y+58,'text-anchor':'middle','font-size':'10',fill:'var(--soft)'},g);t2.textContent=p.h[0]+' · ochi '+p.e[0];}
+  function gen(){pl.innerHTML='';fl.innerHTML='';
+    var gp=[0,1,2,3].map(function(){return {h:rnd(HAIR),e:rnd(EYE)};});
+    var mom={h:Math.random()<.5?gp[0].h:gp[1].h,e:Math.random()<.5?gp[0].e:gp[1].e},dad={h:Math.random()<.5?gp[2].h:gp[3].h,e:Math.random()<.5?gp[2].e:gp[3].e};
+    var skip=Math.random()<.35,src=skip?[gp[0],gp[1],gp[2],gp[3]][Math.floor(Math.random()*4)]:null;
+    var ch={h:skip&&Math.random()<.5?src.h:(Math.random()<.5?mom.h:dad.h),e:skip&&Math.random()<.5?src.e:(Math.random()<.5?mom.e:dad.e)};
+    [[110,40],[210,40],[310,40],[410,40]].forEach(function(p,i){person(p[0],p[1],gp[i],['Bunica (mamă)','Bunicul (mamă)','Bunica (tată)','Bunicul (tată)'][i]);});
+    person(160,155,mom,'Mama');person(360,155,dad,'Tata');person(260,270,ch,'Copilul');
+    [[110,66,160,129],[210,66,160,129],[310,66,360,129],[410,66,360,129],[160,181,260,244],[360,181,260,244]].forEach(function(l){E('line',{x1:l[0],y1:l[1],x2:l[2],y2:l[3]},fl);});
+    var fromM=ch.h===mom.h?'mamă':'',fromD=ch.h===dad.h?'tată':'';
+    var all=gp.concat([mom,dad]);var like=all.filter(function(q){return q.h===ch.h&&q.e===ch.e;}).length;
+    document.getElementById('fa-info').innerHTML='Copilul are părul <b>'+ch.h[0]+'</b> și ochii <b>'+ch.e[0]+'</b>. '+(like?'Seamănă în aceeași combinație cu '+like+' persoane din familie.':'Combinația lui nu seamănă exact cu nimeni: e <b>unică</b>, chiar dacă fiecare trăsătură vine de la cineva.')+(skip?' ✨ Uneori o trăsătură „sare” peste o generație și vine de la bunici.':'');}
+  document.getElementById('fa-g').onclick=gen;gen();
+  /* cicluri */
+  var CY={
+   om:{n:'👤 Omul',c:'#2F6FD6',s:[['👶','Bebelușul','Se naște, se hrănește cu lapte, crește repede.'],['🧒','Copilăria','Crește, învață să meargă, să vorbească, merge la școală.'],['🧑‍🎓','Adolescența','Corpul se transformă rapid: pubertatea.'],['🧑','Tinerețea și maturitatea','Adultul lucrează, poate avea copii care vor continua ciclul.'],['🧓','Bătrânețea','Corpul îmbătrânește; ființa trece prin ultima etapă a vieții.']]},
+   pl:{n:'🌱 Planta cu flori',c:'#2E9D52',s:[['🌰','Sămânța','Se așază în pământ și așteaptă condițiile potrivite.'],['🌱','Încolțirea','Din sămânță răsare o plantă tânără.'],['🌿','Creșterea','Planta crește și se dezvoltă până la maturitate.'],['🌸','Floarea','Planta matură înflorește.'],['🍎','Fructul cu semințe','Din floare apare fructul, în care sunt închise semințe noi.']]},
+   br:{n:'🐸 Broasca',c:'#2E9D52',s:[['🫧','Ouăle','Depuse în apă, nu sunt clocite.'],['🐟','Mormolocul','Trăiește în apă, respiră prin branhii, are coadă.'],['🦎','Broscuța','Îi cresc picioarele, coada dispare treptat.'],['🐸','Broasca adultă','Trăiește pe uscat și în apă și depune la rândul ei ouă.']]},
+   fl:{n:'🦋 Fluturele',c:'#8E4A82',s:[['🥚','Oul','Depus de femelă pe o frunză.'],['🐛','Larva (omida)','Mănâncă mult și crește repede.'],['🛡️','Crisalida (pupa)','Se transformă în interior, într-o gogoașă.'],['🦋','Fluturele','Iese din crisalidă, zboară și depune ouă.']]},
+   pu:{n:'🐔 Găina',c:'#C9862A',s:[['🥚','Oul','Femela îl clocește, aproximativ trei săptămâni.'],['🐣','Puiul','Iese din ou cu puf, e mic.'],['🐥','Puiul crescut','Capătă pene și crește.'],['🐔','Găina / cocoșul','Adultul poate depune ouă și continua ciclul.']]},
+   ma:{n:'🐴 Calul (mamifer)',c:'#A9774A',s:[['🤰','Gestația','Puiul se dezvoltă în corpul mamei.'],['🐴','Mânzul','Se naște și bea lapte.'],['🏇','Calul tânăr','Crește, se hrănește singur.'],['🐎','Calul adult','Poate avea la rândul lui pui.']]}
+  };
+  var cyKey='br',cySvg=document.getElementById('cy-svg'),cyInfo=document.getElementById('cy-info'),cyTimer=null,cyAct=0;
+  function cyDraw(){cySvg.innerHTML='';var d=CY[cyKey],n=d.s.length,cx=260,cy=165,R=110;E('rect',{x:2,y:2,width:516,height:326,rx:10,fill:'var(--paper)',stroke:'var(--line)','stroke-width':2},cySvg);
+    E('circle',{cx:cx,cy:cy,r:R,fill:'none',stroke:d.c,'stroke-width':5,'stroke-dasharray':'12 8',opacity:.6},cySvg);var t=E('text',{x:cx,y:cy+6,'text-anchor':'middle','font-size':'16','font-weight':'800',fill:'var(--ink)'},cySvg);t.textContent=d.n;
+    d.s.forEach(function(s,i){var a=(i/n)*Math.PI*2-Math.PI/2,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);var g=E('g',{'class':'node',tabindex:0,role:'button','aria-label':s[1]},cySvg);E('circle',{cx:x,cy:y,r:30,fill:i===cyAct?'#FFF3C4':'#fff',stroke:d.c,'stroke-width':i===cyAct?6:4},g);var e=E('text',{x:x,y:y+10,'text-anchor':'middle','font-size':'28'},g);e.textContent=s[0];
+      var lx=cx+(R+52)*Math.cos(a),ly=cy+(R+50)*Math.sin(a)+4;var lb=E('text',{x:lx,y:ly,'text-anchor':Math.abs(Math.cos(a))<.3?'middle':(Math.cos(a)>0?'start':'end'),'font-size':'12','font-weight':'800',fill:'var(--ink)'},g);lb.textContent=(i+1)+'. '+s[1];
+      var act=function(){cyAct=i;cyDraw();cyInfo.innerHTML='<b>'+(i+1)+'. '+s[1]+'</b> · '+s[2];};g.addEventListener('click',act);g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();act();}});
+      var a2=((i+.5)/n)*Math.PI*2-Math.PI/2;E('text',{x:cx+R*Math.cos(a2)*1.0,y:cy+R*Math.sin(a2)+5,'text-anchor':'middle','font-size':'16',fill:d.c},cySvg).textContent='➜';});
+    cyInfo.innerHTML=cyInfo.innerHTML||'Apasă pe o etapă.';}
+  var cs=document.getElementById('cy-sel');
+  Object.keys(CY).forEach(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===cyKey?'true':'false');b.textContent=CY[k].n;b.onclick=function(){cyKey=k;cyAct=0;cyInfo.innerHTML='';cs.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});cyDraw();};cs.appendChild(b);});
+  cyDraw();
+  var cp=document.getElementById('cy-p');cp.onclick=function(){if(cyTimer){clearInterval(cyTimer);cyTimer=null;cp.setAttribute('aria-pressed','false');cp.textContent='▶ Pornește';return;}cp.setAttribute('aria-pressed','true');cp.textContent='⏸ Oprește';cyTimer=setInterval(function(){var d=CY[cyKey];cyAct=(cyAct+1)%d.s.length;cyDraw();cyInfo.innerHTML='<b>'+(cyAct+1)+'. '+d.s[cyAct][1]+'</b> · '+d.s[cyAct][2];},1800);};
+  /* creștere */
+  var AG=[0,1,3,5,8,10,12,15,18,25],HT=[50,75,95,110,128,138,150,165,172,172];
+  function gx(a){return 50+a/25*450;}function gy(h){return 190-(h-40)/(180-40)*160;}
+  var gg='';[50,100,150].forEach(function(h){gg+='<line x1="50" x2="500" y1="'+gy(h)+'" y2="'+gy(h)+'" stroke="var(--line)"/><text x="44" y="'+(gy(h)+4)+'" text-anchor="end" font-size="11" fill="var(--ink)">'+h+' cm</text>';});[0,5,10,15,20,25].forEach(function(a){gg+='<text x="'+gx(a)+'" y="208" text-anchor="middle" font-size="11" fill="var(--ink)">'+a+'</text>';});
+  document.getElementById('gr-grid').innerHTML=gg+'<text x="500" y="20" text-anchor="end" font-size="11" fill="var(--ink)">vârsta (ani)</text>';
+  function hAt(a){for(var i=1;i<AG.length;i++){if(a<=AG[i]){var t=(a-AG[i-1])/(AG[i]-AG[i-1]);return HT[i-1]+(HT[i]-HT[i-1])*t;}}return HT[HT.length-1];}
+  var pp='';for(var a=0;a<=25;a+=.5){pp+=(a?'L':'M')+gx(a).toFixed(1)+' '+gy(hAt(a)).toFixed(1)+' ';}document.getElementById('gr-p').setAttribute('d',pp);
+  var ga=document.getElementById('gr-a');function grSet(){var a=+ga.value,h=Math.round(hAt(a));var d=document.getElementById('gr-d');d.setAttribute('cx',gx(a));d.setAttribute('cy',gy(h));
+    document.getElementById('gr-info').innerHTML='La <b>'+a+'</b> '+(a===1?'an':'ani')+', înălțimea medie e de aproximativ <b>'+h+' cm</b>. '+(a<=2?'Creșterea e foarte rapidă la început.':a<=15?'Copilul crește constant.':a<18?'Creșterea încetinește spre sfârșitul adolescenței.':'Corpul a ajuns la înălțimea de adult.')+' (valori medii orientative; fiecare om crește în ritmul lui)';}
+  ga.oninput=grSet;grSet();
+  /* etape om */
+  var OM=[['Copilăria','De la naștere la aproximativ 12 ani. Corpul crește repede, înveți să mergi, să vorbești, să citești.'],['Adolescența','Aproximativ între 12 și 18 ani. Corpul și emoțiile se transformă mult, crești în înălțime.'],['Tinerețea','Perioada de după adolescență: omul își alege meseria și își face un drum în viață.'],['Maturitatea','Omul adult lucrează, are grijă de familie și îi crește pe cei mici.'],['Bătrânețea','Corpul se uzează, dar omul are experiență și înțelepciune de împărtășit.']];
+  var ob=document.getElementById('om-btns'),oi=document.getElementById('om-info');
+  OM.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.textContent=o[0];b.onclick=function(){ob.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});oi.innerHTML='<h3 style="margin-top:0">'+o[0]+'</h3><p style="margin:0">'+o[1]+'</p>';};ob.appendChild(b);});ob.firstChild.click();
+  /* linia valorică */
+  var ARG={
+   tot:'<b>Argumente „moștenim aproape tot”:</b><br>• Copiii seamănă adesea cu părinții și la talente, la voce, la mers.<br>• Unele boli și predispoziții se moștenesc.<br>• „Mărul nu cade departe de pom.”',
+   aspect:'<b>Argumente „doar aspectul”:</b><br>• Caracterul și obiceiurile se formează prin ce vezi, ce înveți și ce alegi.<br>• Doi frați pot fi foarte diferiți ca fire.<br>• Limba și manierele nu se moștenesc: se învață.',
+   amb:'<b>Argumentele „și, și”:</b><br>• Moștenim trăsături fizice și unele înclinații, dar mediul și educația le dezvoltă.<br>• Cineva poate moșteni o voce bună, dar tot trebuie să exerseze.<br>• Povestește despre o trăsătură pe care o ai de la familie și una pe care ai învățat-o singur.'
+  };
+  var vb=document.querySelectorAll('#vl-btns button'),vx=document.getElementById('vl-box');
+  vb.forEach(function(b){b.onclick=function(){vb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});vx.innerHTML='<p style="margin:0">'+ARG[b.dataset.k]+'</p>';};});
+})();
+</script>
+</body>
+</html>
